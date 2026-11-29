@@ -27,7 +27,7 @@ order: 100
    **Auto**, 12 needs KDE's "Prefer color accuracy", a few watts, and a connection that carries
    more than 10 bits — the note says when it does not; on Windows **Auto** follows the bit depth set in
    the graphics driver's control panel; 12, and HDR shown on the scRGB surface, skip costly **Error diffusion**), **Output range**, **Output gamut**, **Picture gamma**; **Display refresh**: **Match
-   refresh to content**, **Refresh policy**; **Presentation**: **Lighter presentation**, **Full brightness in fullscreen**.
+   refresh to content**, **Refresh policy**; **Presentation**: **Lighter presentation**, **Full brightness during playback**.
 
 ## Good to know
 
@@ -43,4 +43,6 @@ order: 100
 - A forced **Output gamut** limits an HDR picture to those colours. For SDR it is for a screen
   calibrated to that gamut; where your desktop manages colour itself it does not change SDR, and the
   row says so. **P3 (D65)** is the P3 most screens use.
+- On KDE, **Full brightness during playback** helps when a film looks dark because the desktop
+  dimmed the screen: each film then starts at full brightness, in a window or fullscreen.
 - Nothing is kept until **Save** ([Saving changes](saving.md)), which also switches HDR on or off.

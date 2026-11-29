@@ -31,5 +31,6 @@ without opening its page first.
 - For a title on your Jellyfin server, **Mark as watched** also marks it on the server, so your other
   devices see it.
 - **Scan for new files on the server**: see [New files on a server](../sources/server-scan.md).
-- **Delete file from disk…** permanently removes the file; Kaveo asks you to confirm first.
+- **Delete file from disk…**, or **Delete file from the network folder…** in a
+  [network folder](../sources/network-folders.md), removes it for good once you confirm.
 - A file watched almost to the end is marked as watched automatically.

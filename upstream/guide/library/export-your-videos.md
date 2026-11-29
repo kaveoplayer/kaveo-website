@@ -27,9 +27,11 @@ with it, and a Live Photo's motion goes with its photo.
 
 ## Good to know
 
-- The progress shows at the top of the library. Click the cross beside it to stop: what is already
-  copied stays, and a message says where the copies are.
+- The progress shows at the top of the library; the cross beside it stops: what is copied stays.
 - Nothing is ever replaced: a name already taken gets a number, and a copy already there is not made
   again, so exporting again after a stop adds only what is missing.
-- Private videos and ripped discs are left out, and the message says how many. A folder inside the
-  one you export has a card of its own, and is exported from there.
+- With a network folder in **Sources**, Kaveo asks first: **A folder on this computer…**, or one
+  on a connection — open it, then **Choose this folder**. If that server cannot keep a file's
+  date, a video dated only by it is not exported, and exporting there again adds numbered copies.
+- Private videos and ripped discs are left out, and the message says how many. A folder inside
+  yours is exported from its own card.

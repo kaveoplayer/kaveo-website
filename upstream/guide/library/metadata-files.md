@@ -26,4 +26,8 @@ program.
   you so.
 - Writing happens only when you ask, one title at a time; an episode's file is written from its row,
   not the series card.
+- A title in a network folder gets its NFO file written on the share, when the connection lets you
+  write there. Kaveo replaces its own NFO file there only if the server can say the file has not
+  changed since Kaveo listed it; a replaced file is a new file, with the server's usual owner and
+  permissions.
 - Music's metadata lives in its own audio tags and is left out.

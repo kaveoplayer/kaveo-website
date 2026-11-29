@@ -28,7 +28,8 @@ file to its episode by its name and keeps a copy you can sync, edit or translate
 ## Good to know
 
 - A file already beside the video is never replaced: the copy gets a number, such as
-  *Film.2.ita.srt*.
+  *Film.2.ita.srt*. For a title in a network folder the copy is written on the share, when the
+  connection lets you write there.
 - **Also upload a copy to the server** appears for a Jellyfin title, and is off until you tick it.
 - While a video plays, **Subtitles** › **Load subtitle file…** puts one file on screen at once; you
   can also drop files on the picture.
