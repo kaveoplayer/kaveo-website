@@ -30,7 +30,8 @@ Each track becomes its own file, in its own format, named after its video: *Epis
   beside the video. A network folder's video starts there.
 - Into a [network folder](../sources/network-folders.md), each video's files go when done.
   **Stop** sends nothing more; what arrived stays.
-- **Delete source files after extraction** moves each video to the Trash once each of its chosen
-  subtitles was written and read back. You confirm first, and a video the library holds says so.
-  Without a Trash, Kaveo asks again before deleting for good; **Keep the files** keeps them. Nothing
-  is deleted from a network folder, nor after a send to one.
+- **Delete source files after extraction** moves each video to the Trash once its chosen subtitles
+  were written and read back — in a network folder, read back there. You confirm first; without a
+  Trash, Kaveo asks again before deleting for good.
+- A video in a network folder is deleted permanently from it, after its own question. A stopped
+  run deletes nothing there.

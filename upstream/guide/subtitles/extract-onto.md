@@ -24,3 +24,4 @@ them out of that release's videos and puts each one onto the matching episode of
 - The episode comes from each video's name, such as *Show - 03* or *S01E03*.
 - The track with the most lines of each language is ticked. Tick more to add each as its own subtitle, also saved beside your episode's video.
 - **Delete source files after extraction** moves the other release's videos to the Trash once every ticked track is in the library. You confirm first. Unticked tracks go with their video, but a video with nothing ticked is kept.
+- Onto episodes in a [network folder](../sources/network-folders.md), the copies beside them are read back from the folder first: a video whose copy did not read back is kept, and its row names the copy.

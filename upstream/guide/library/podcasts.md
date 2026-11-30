@@ -27,5 +27,7 @@ Follow podcasts without an account: Kaveo reads each show's RSS feed and lists i
   its connection. While that connection plays something else, the page says the folder waits; if it lists empty, its shows stay until you click **Refresh**.
 - Feeds are checked when Kaveo starts and every six hours; **Refresh** checks now.
 - A feed that stops answering says so; its episodes stay listed and Kaveo keeps asking.
-- Downloads go to the folder set in **Settings › Library › Folders**, on this computer.
+- Downloads go to the folder set in **Settings › Library › Folders**: on this computer, or in a
+  [network folder](../sources/network-folders.md). A network download is made on this computer
+  first, sent and read back, then removed here. Deleting it there is permanent.
 - Speed and chapters work as for any other track.

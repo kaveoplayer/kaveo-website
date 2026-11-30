@@ -35,6 +35,8 @@ library folder, and anything still downloading stays behind.
   cannot link is skipped, not copied.
 - Kaveo never overwrites a file already at the destination; a file it cannot name waits under
   *Need you* instead.
+- A library only on a server takes imports too: each file is deleted here once its copy reads back
+  the same.
 - **Later** closes the window and moves nothing.
 - Tick **Auto** and click **Save** to import with no preview. A file Kaveo cannot identify stays
   behind, and a message offers **Review…**, or **Don't ask again** to stop being told about it.
