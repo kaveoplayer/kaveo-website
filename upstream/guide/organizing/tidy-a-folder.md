@@ -21,7 +21,8 @@ in line, and shows you the list before anything moves.
 3. In the *Normalize library* list, untick a row to leave it out, or use **Select all** /
    **Select none**.
 4. Click **Fix…** beside a row Kaveo read wrong, correct it, then click **Re-plan**.
-5. Click **Apply (moves files on disk)**.
+5. Click **Apply (moves files on disk)**, or **Apply (moves files on the server)** for a network
+   folder.
 
 ## Good to know
 
@@ -29,3 +30,6 @@ in line, and shows you the list before anything moves.
   its card in *Recently played*, and your corrections.
 - A file Kaveo could not place is listed as a conflict with its reason; see
   [Fixing an import](fix-an-import.md) for the ones you can answer.
+- A title in a [network folder](../sources/network-folders.md) is renamed on the server, never
+  over a file of the same name; a subtitle the server refuses stays under its old name. The folder
+  it leaves stays there, even when empty.
