@@ -29,4 +29,6 @@ it somewhere.
 - Syncing, the delay written into the file and an accent fix save again where you saved.
 - Removing a subtitle in Kaveo never deletes a file you saved.
 - For a title in a network folder, **A new file beside the video** writes a new file on the share,
-  numbered if the name is taken. Kaveo does not replace a file there yet: **Save** asks where again.
+  numbered if the name is taken. Then **Save** replaces it only while it is still what Kaveo saved;
+  if someone changed it, Kaveo asks where. The replaced file belongs to the connection's account,
+  without the original's permissions.
