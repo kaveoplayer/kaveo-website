@@ -24,3 +24,4 @@ what you watched or your history on it.
 - **Re-attach** also puts its folders back in their categories. **Start fresh** adds it as a new
   connection.
 - Its password is deleted from your computer's password store; nothing on the server is touched.
+- With a vault set up and locked, Kaveo asks you to unlock it first.
