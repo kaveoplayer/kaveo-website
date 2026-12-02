@@ -12,10 +12,8 @@ one library.
   WebDAV) to a category.
 - [When a network folder can't be reached](network-status.md) — how Kaveo says a NAS or shared
   folder is not answering, and how to read it again.
-- [Removing a network connection](network-remove.md) — remove one, and get back what you watched if
-  you add it again.
-- [When the network drops](network-drops.md) — what Kaveo says when a network folder's server stops
-  answering while a title plays.
+- [Removing a network connection](network-remove.md) — and getting back what you watched.
+- [When the network drops](network-drops.md) — a server that stops answering while a title plays.
 - [Open a network address](network-address.md) — play a file by its SMB or WebDAV address.
 - [Browse a network folder](network-browse.md) — play or add what a share holds.
 - [A network connection's diagnostics](network-diagnostics.md) — why a network folder fails.
@@ -23,5 +21,6 @@ one library.
 - [Blu-ray and DVD disc images](disc-images.md) — play a film kept as a whole disc, on your computer or a server.
 - [Disc menus](disc-menus.md) — play a disc as a player would: its opening, its menus, its titles.
 - [New files on a server](server-scan.md) — make a server list a file you copied there yourself.
+- [Deleting a network folder](network-delete-folder.md) — a series' or season's folder at once.
 - [When a server moves](server-moved.md) — give Kaveo a server's new address, keeping its categories.
 - [Leaving files out](leave-out.md) — keep folders and files out of the library.

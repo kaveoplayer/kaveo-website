@@ -6,8 +6,8 @@ order: 20
 
 ## What it is for
 
-Right-click a card for the everyday actions on that title — play it, tag it, or manage its file —
-without opening its page first.
+Right-click a card for the everyday actions on a title — play, tag, or manage its file — without
+opening its page.
 
 ![A card's right-click menu: Play, Details, list and tag actions, Correct match, Write metadata beside the file, Subtitles, file actions including Exclude from library, and Delete file from disk](../images/library/title-menu-menu.webp)
 
@@ -31,6 +31,7 @@ without opening its page first.
 - For a title on your Jellyfin server, **Mark as watched** also marks it on the server, so your other
   devices see it.
 - **Scan for new files on the server**: see [New files on a server](../sources/server-scan.md).
-- **Delete file from disk…**, or **Delete file from the network folder…** in a
-  [network folder](../sources/network-folders.md), removes it for good once you confirm.
-- A file watched almost to the end is marked as watched automatically.
+- **Delete file from disk…**, **Delete file from the network folder…** or a network series'
+  **Delete folder…** ([Deleting a network folder](../sources/network-delete-folder.md)) removes it
+  for good once you confirm.
+- A file watched almost to the end is marked watched automatically.
