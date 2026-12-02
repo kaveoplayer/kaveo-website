@@ -16,5 +16,7 @@ library at all.
 - [Hiding a folder](hide-a-folder.md) — move a whole folder of your own photos and videos into the
   vault.
 - [Taking a title back out](take-a-title-out.md) — turn a private title back into an ordinary file.
+- [Taking a network title back out](take-a-network-title-out.md) — send a private network title
+  back to its network folder, or to a folder on this computer.
 - [Locking and unlocking](lock.md) — unlock private titles, lock them again, and change the
   password.

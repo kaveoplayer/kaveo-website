@@ -1,0 +1,29 @@
+---
+title: Taking a network title back out
+description: Send a private network title back to its network folder, or to a folder on this computer.
+order: 26
+---
+
+## What it is for
+
+Undo hiding a title that came from a network folder: it becomes an ordinary file again, back on the
+server or on this computer.
+
+## How to use it
+
+1. [Unlock the vault](lock.md), then right-click the title's card and choose
+   **Take out of the vault…**.
+2. Choose **Back to** its network folder, or **A folder on this computer** and click
+   **Choose folder…**. A choice that cannot be used now says why.
+3. Click **Take out**. The top bar shows how far it has got.
+
+## Good to know
+
+- Back on the server it keeps its own name; if another file has that name now, it is numbered, as
+  in *(2)*, and the message says so.
+- Nothing leaves the vault until the copy is checked against what went in. If the check cannot run,
+  it stays private, and Kaveo checks again when the server answers, when the vault is next
+  unlocked, or when you choose **Being taken out — check again** in its menu.
+- If the server cannot be reached, a title kept on this computer can still go to a folder here.
+- If its hidden copy on the server is gone, its menu offers **Forget this hidden title…**, which
+  removes it from the vault for good.
