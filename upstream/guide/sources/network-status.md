@@ -28,3 +28,5 @@ named rather than leaving titles that do not play.
 - A queued [subtitle translation](../subtitles/translation-queue.md) of one of its episodes waits,
   and says why in the queue, while the folder can't be reached, its connection is metered, or a
   title from it is open in the player.
+- A server that refuses a change in one folder stops Kaveo offering changes there for ten minutes;
+  **Test** makes it ask again sooner.
