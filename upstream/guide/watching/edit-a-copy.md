@@ -25,10 +25,10 @@ or replaces the original if you ask. Nothing is re-encoded.
 - A copy starts on the nearest keyframe before your mark, shown in the panel. **Exact start** begins
   on the very frame by re-encoding with your computer's FFmpeg: slower, slightly lossy.
 - Turning works for MOV and MP4, and for any file with **Exact start**.
-- **Save in…** puts the copy in another folder, here or in a network folder.
-- **Replace the original…** puts the edited video in place of the original. It asks first and
-  cannot be undone; files other than MOV and MP4 need free room for a moment.
-- A video in a network folder is edited on this computer, which needs room, without **Exact
-  start**. Replacing it sends it back whole, only if unchanged; the new file belongs to the
-  connection's account.
-- The panel docks under the picture or beside it.
+- **Save in…** saves elsewhere, even in a network folder.
+- **Replace the original…** puts the edit in its place, after asking; it cannot be undone, and files
+  other than MOV and MP4 need free room for a moment.
+- A network folder's video is edited here, which needs room, without **Exact start**. Replacing it
+  sends it back whole, only if unchanged; the new file belongs to the connection's account. With a
+  copy in both places, the playing one is edited and named.
+- The panel docks under or beside the picture.

@@ -25,3 +25,7 @@ what you watched or your history on it.
   connection.
 - Its password is deleted from your computer's password store; nothing on the server is touched.
 - With a vault set up and locked, Kaveo asks you to unlock it first.
+- If a move into the vault on that server was cut short, its unfinished copy and its key are kept;
+  **Re-attach** lets Kaveo settle it.
+- A title kept in the vault on this computer stays there, with its own card while the vault is
+  unlocked.

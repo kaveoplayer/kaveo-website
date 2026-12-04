@@ -6,8 +6,8 @@ order: 26
 
 ## What it is for
 
-Undo hiding a title that came from a network folder: it becomes an ordinary file again, back on the
-server or on this computer.
+Take a network title out of the vault: it becomes an ordinary file again, back on the server or on
+this computer.
 
 ## How to use it
 
@@ -22,8 +22,10 @@ server or on this computer.
 - Back on the server it keeps its own name; if another file has that name now, it is numbered, as
   in *(2)*, and the message says so.
 - Nothing leaves the vault until the copy is checked against what went in. If the check cannot run,
-  it stays private, and Kaveo checks again when the server answers, when the vault is next
+  it stays in the vault, and Kaveo checks again when the server answers, when the vault is next
   unlocked, or when you choose **Being taken out — check again** in its menu.
 - If the server cannot be reached, a title kept on this computer can still go to a folder here.
-- If its hidden copy on the server is gone, its menu offers **Forget this hidden title…**, which
+- If a file stands at its place on the server, it can go to a folder here only. One edited there
+  since is left as it is.
+- If the vault's copy on the server is gone, its menu offers **Forget this title…**, which
   removes it from the vault for good.

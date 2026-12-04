@@ -20,7 +20,7 @@ file.
 ## Good to know
 
 - While a private title is open in the player, even behind another screen, Kaveo refuses the capture
-  and says *No screenshot: this title is hidden*.
+  and says *No screenshot: this title is in the vault*.
 - Each file is named with a number that grows, so the newest screenshot has the largest number.
   Kaveo never replaces a file: a taken name is numbered, as in *(2)*.
 - In HDR the picture is saved as an ordinary picture: white matches your desktop's white, and the

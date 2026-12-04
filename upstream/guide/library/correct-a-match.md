@@ -6,8 +6,8 @@ order: 70
 
 ## What it is for
 
-When a poster or a plot belongs to something else, Kaveo has matched a local title to the wrong film
-or series — correct it by hand.
+When a poster or a plot belongs to something else, Kaveo has matched a title — on this computer or
+in a network folder — to the wrong film or series: correct it by hand.
 
 ![The Correct match dialog open over Sintel's title page, with the search already run and one candidate offered](../images/library/correct-a-match-dialog.webp)
 
@@ -21,5 +21,5 @@ or series — correct it by hand.
 ## Good to know
 
 - The match is pinned, so no later scan can undo it.
-- Only the metadata changes — the file, its name and its place in your library stay put. To see everything a file says about itself, choose **Properties…** from the same menu.
+- Only the metadata changes — the file, its name and its place in your library stay put, and nothing is written to a network folder, so a read-only one is no obstacle. To see everything a file says about itself, choose **Properties…** from the same menu.
 - To hand the decision back to Kaveo, open the same dialog and click **Restore automatic match** — it undoes **No match** too.
