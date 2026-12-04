@@ -33,7 +33,7 @@ with its photo.
 - With a network folder in **Sources**, Kaveo asks first: **A folder on this computer…**, or one
   on a connection — open it, then **Choose this folder**. If that server cannot keep a file's
   date, a video dated only by it is not exported, and exporting there again adds numbered copies.
-- A network folder's photo or video exports the same way, one at a time; not yet a whole network
-  folder.
+- A network folder exports the same way; a file whose only date would be lost is left out and
+  counted.
 - Private videos and ripped discs are left out, and counted. A folder inside yours is exported
   from its own card.

@@ -22,7 +22,7 @@ Each track becomes its own file, in its own format, named after its video: *Epis
 ## Good to know
 
 - Languages start from **Settings › Subtitles**.
-- An existing file is never replaced: the new one is numbered, *Episode.2.it.ass*.
+- An existing file is never replaced: the new one is *Episode.2.it.ass*.
 - Picture subtitles (PGS, VobSub): **Keep original** copies them, **Read as text (OCR)** makes an
   SRT, slowly, with Tesseract (**Settings › Components**).
 - **Also extract attached fonts** puts a styled subtitle's fonts beside it.
@@ -30,8 +30,8 @@ Each track becomes its own file, in its own format, named after its video: *Epis
   beside the video. A network folder's video starts there.
 - Into a [network folder](../sources/network-folders.md), each video's files go when done.
   **Stop** sends nothing more; what arrived stays.
-- **Delete source files after extraction** moves each video to the Trash once its chosen subtitles
-  were written and read back — in a network folder, read back there. You confirm first; without a
-  Trash, Kaveo asks again before deleting for good.
-- A video in a network folder is deleted permanently from it, after its own question. A stopped
-  run deletes nothing there.
+- **Delete source files after extraction** trashes each video once its subtitles were written and
+  read back — on a share, beside a library folder's [mark](../sources/folder-mark.md). You confirm;
+  without a Trash, Kaveo asks again before deleting for good — not after a send outside a library
+  folder.
+- A network folder's video is deleted permanently, after its own question; never after a stop.
