@@ -13,8 +13,14 @@ this computer.
 
 1. [Unlock the vault](lock.md), then right-click the title's card and choose
    **Take out of the vault…**.
+
+![The end of a private network title's card menu: Properties…, Check the vault's copy and Take out of the vault…](../images/private/take-a-network-title-out-menu.webp)
+
 2. Choose **Back to** its network folder, or **A folder on this computer** and click
    **Choose folder…**. A choice that cannot be used now says why.
+
+![The dialog asking to take a file out of the vault, Back to Living room NAS chosen beside A folder on this computer, a note on its name, and Cancel beside Take out](../images/private/take-a-network-title-out-dialog.webp)
+
 3. Click **Take out**. The top bar shows how far it has got.
 
 ## Good to know
