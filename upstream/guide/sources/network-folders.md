@@ -1,13 +1,13 @@
 ---
 title: Network folders
-description: Add a shared folder on a NAS or another computer (SMB or WebDAV) to a category.
+description: Add a shared folder on a NAS or another computer (SMB, WebDAV or SFTP) to a category.
 order: 15
 ---
 
 ## What it is for
 
-Kaveo shows the films, series and music of a shared folder on your network (SMB or WebDAV) in
-one of your categories.
+Kaveo shows the films, series and music of a shared folder on your network in one of your
+categories.
 
 ![The Network folders section of the Sources page: Living room NAS, Online, with Films in Movies holding 2 titles and Series in Series holding 1](../images/sources/network-folders-card.webp)
 
@@ -15,8 +15,8 @@ one of your categories.
 
 ![The Add a network folder dialog at its connection step: Name, Server, Port, Share, User name, Password and Domain, then Test, with Next waiting for a Test that passes](../images/sources/network-folders-form.webp)
 
-1. Click **Sources**, then **Connect a server** and **SMB** or **WebDAV** — or, with an empty
-   library, click **Add a network folder**.
+1. Click **Sources**, then **Connect a server** and **SMB**, **WebDAV** or
+   [**SFTP**](network-sftp.md) — or, with an empty library, click **Add a network folder**.
 2. Fill in **Server**, **Share** (or **Folder on the server**), **User name** and **Password**,
    click **Test**, and answer if Kaveo asks you to trust something. At **It works**, click **Next**.
 3. Open your folder (**Up one folder** goes back), then click **Next**.

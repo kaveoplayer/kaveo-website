@@ -22,13 +22,13 @@ it somewhere.
 ## Good to know
 
 - After the first time, **Save** writes to the same place.
+- A new file names its language and kind: *Film.it.srt*, *Film.it.forced.srt*, *Film.it.sdh.srt*.
+  A taken name gets a number: *Film.2.it.srt*. A server copy is marked forced or SDH too.
 - Overwriting asks first. With **Keep a backup copy** ticked, **Restore the original** in
   **Subtitles** › **Tools** puts the old file back.
-- On a server, Kaveo removes the original and uploads the new file under its name. If the upload
-  fails, the original goes back.
-- Syncing, the delay written into the file and an accent fix save again where you saved.
+- On a server, the original is replaced under its name; if the upload fails, it goes back.
+- Syncing, a written-in delay and an accent fix save again where you saved.
 - Removing a subtitle in Kaveo never deletes a file you saved.
-- For a title in a network folder, **A new file beside the video** writes a new file on the share,
-  numbered if the name is taken. Then **Save** replaces it only while it is still what Kaveo saved;
-  if someone changed it, Kaveo asks where. The replaced file belongs to the connection's account,
+- In a network folder, the new file is written on the share. **Save** replaces it only while it is
+  still what Kaveo saved, else asks where; the file then belongs to the connection's account,
   without the original's permissions.

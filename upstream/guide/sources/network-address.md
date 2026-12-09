@@ -1,6 +1,6 @@
 ---
 title: Open a network address
-description: Play a file from an SMB or WebDAV address given on the command line.
+description: Play a file from an SMB, WebDAV or SFTP address given on the command line.
 order: 19
 ---
 
@@ -20,7 +20,8 @@ without looking for it in your library.
 
 ## Good to know
 
-- SMB and WebDAV addresses work; an SFTP address says Kaveo can't open it yet.
+- SMB, WebDAV and SFTP addresses work. In an SFTP address, a path after *~* starts at your home
+  folder on the server; any other starts at the server's top folder.
 - An address that names a folder, or a file Kaveo can't play, opens [the browser](network-browse.md)
   there.
 - A password written in the address is never kept: the form asks for it.
