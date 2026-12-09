@@ -1,21 +1,21 @@
 ---
 title: Translating a whole series
 description: Queue the subtitles of a film, a season or a series for translation, without playing them.
-order: 62
+order: 61
 ---
 
 ## What it is for
 
-Translate the subtitles of a film, a season or a whole series without opening the video, one
+Translate the subtitles of a film, a season or a series without opening the video, one
 episode at a time.
 
-![The dialog Translate the subtitles of “Sintel”: the film, where its text comes from, the estimate of time and cost, and the Cancel and Translate buttons](../images/subtitles/translation-queue.webp)
+![The dialog Translate the subtitles of “Sintel”: the film, its English track read as dialogue and chosen automatically, the estimate of time and cost, and the Cancel and Translate buttons](../images/subtitles/translation-queue.webp)
 
 ## How to use it
 
 1. Right-click a film, an episode or a series and choose **Subtitles…**. On a film or series page
    it is in **⋯**; a season has its own **Subtitles for this season…**.
-2. Check the episodes, where their text comes from, and the estimate.
+2. Check the episodes, [the tracks to translate](translation-queue-tracks.md) and the estimate.
 3. If some already have a translation, choose **Skip them** or **Translate them again**.
 4. Press **Translate**.
 

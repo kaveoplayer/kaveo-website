@@ -4,11 +4,10 @@ description: Where your titles come from.
 order: 50
 ---
 
-Kaveo gathers titles from folders on your computer and from media servers, and shows them together in
-one library.
+Kaveo gathers titles from your folders and from media servers into one library.
 
 - [Local folders](local-folders.md) — the folders Kaveo scans on this computer.
-- [Network folders](network-folders.md) — add a shared folder (SMB, WebDAV, SFTP) to a category.
+- [Network folders](network-folders.md) — add a shared folder to a category.
 - [When a network folder can't be reached](network-status.md) — what Kaveo says, and how to retry.
 - [Removing a network connection](network-remove.md) — and getting your history back.
 - [When the network drops](network-drops.md) — a server that stops answering while a title plays.
@@ -25,3 +24,4 @@ one library.
 - [When a server moves](server-moved.md) — give Kaveo a server's new address.
 - [Leaving files out](leave-out.md) — keep folders and files out of the library.
 - [An SSH server (SFTP)](network-sftp.md) — its key, and signing in.
+- [An S3 bucket](network-s3.md) — with an access key.

@@ -1,6 +1,6 @@
 ---
 title: Network folders
-description: Add a shared folder on a NAS or another computer (SMB, WebDAV or SFTP) to a category.
+description: Add a shared folder on a NAS or another computer (SMB, WebDAV, SFTP or an S3 bucket) to a category.
 order: 15
 ---
 
