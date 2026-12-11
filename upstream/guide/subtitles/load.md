@@ -30,9 +30,8 @@ pick, or a track you extract, becomes your copy to sync, edit or translate.
 
 - A picture-based track, as on most Blu-rays, cannot be extracted: its row is greyed.
 - Copies, translations too, say what they hold: *Italian — Forced*, *English — SDH*.
+- A picked file is listed once; saved as a new copy, your file returns marked *original*.
 - On a Jellyfin title, the server's files are under **Subtitle files on the server**: click one to play
-  it (later episodes follow its language), or its bin to delete it. Copied one there:
-  [New files on a server](../sources/server-scan.md).
+  it, or its bin to delete it. Copied one there: [New files on a server](../sources/server-scan.md).
 - A private title plays only the tracks inside its video.
-- If a file shows broken accents (*Ã¨* for *è*), **Subtitles** › **Tools** offers
-  **Fix accented letters**; **Undo the accent fix** reverts it.
+- Broken accents (*Ã¨* for *è*): **Subtitles** › **Tools** › **Fix accented letters**.

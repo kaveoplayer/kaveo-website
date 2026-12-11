@@ -24,10 +24,10 @@ Kaveo translate an episode that has no English here.
 - English from OpenSubtitles is checked against the episode's audio before it is translated. A
   subtitle that belongs to another episode is not used, and the episode says so.
 - Without a speech transcriber it is marked *not checked against the audio*.
+- An anime season OpenSubtitles lists as a separate show is found too.
 - Any download, even in your language, is re-timed to your copy first; with no subtitles in the
   video, through the same release's English. If Kaveo cannot be sure, it marks it *sync uncertain*.
 - Lines the audio has and the downloaded English lacks are added from the speech transcriber's
   words before translating, and marked. Check them on the **All lines…** page.
-- Downloads count against your OpenSubtitles daily allowance. Searching does not. When it runs out,
-  the episodes that need a download wait and continue by themselves when it comes back; the panel
-  shows the time and what is left. Everything else goes on.
+- Downloads count against your OpenSubtitles daily allowance; searching does not. When it runs out,
+  episodes that need a download wait and resume by themselves; the panel shows when.

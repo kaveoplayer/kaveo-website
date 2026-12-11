@@ -6,7 +6,7 @@ order: 20
 
 ## What it is for
 
-When no subtitle exists beside the video or inside it, Kaveo can search OpenSubtitles for one in your
+With no subtitle beside the video or inside it, Kaveo can search OpenSubtitles for one in your
 language.
 
 ![Settings › Subtitles › Online search with its four rows empty: API key, Languages, Account and Password with Test account beside it, and Downloads today not known yet, under the note that the key is enough to search and downloading also needs an account](../images/subtitles/online-search-settings.webp)
@@ -23,22 +23,23 @@ language.
 
 **Downloads today** shows what is left and when the count restarts.
 
-If your computer has no password store, a line under the key and the password says they are kept
+Without a password store on your computer, a line under the key and the password says they last
 only until you restart.
 
 ### Search
 
 1. Right-click the picture, open **Subtitles** and choose **Search online…**.
-2. To narrow the list, type release words or a language code into the
-   *Filter by release, group, quality…* box.
-3. Click a result, then **Use this** — or double-click it. Kaveo downloads the subtitle, puts it on
-   screen and adds it under **Beside the video**.
+2. To narrow the list, type into the *Filter by release, group, quality…* box.
+3. Click a result, then **Use this** — or double-click it. Kaveo downloads it, shows it and adds it
+   under **Beside the video**.
 
 ## Good to know
 
 - The key alone is enough to search; **Use this** also needs the account.
 - For a language OpenSubtitles lacks, Kaveo also searches the older opensubtitles.org, whose
   files need no account.
-- The key and password go to the credential store only when you press **Save**.
-- Some files online have broken accents (*Ã¨* instead of *è*). Kaveo repairs them when it downloads
-  them; for one downloaded earlier, use **Fix accented letters** under **Subtitles** › **Tools**.
+- Results for the episode you are watching come first; another show's episode with that number is
+  marked *filed as S01E03*.
+- The key and password are stored only when you press **Save**.
+- Broken accents (*Ã¨* for *è*) are repaired on download; for an older file, use **Fix accented
+  letters** under **Subtitles** › **Tools**.
