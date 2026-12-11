@@ -1,6 +1,6 @@
 ---
 title: Network folders
-description: Add a shared folder on a NAS or another computer (SMB, WebDAV, SFTP or an S3 bucket) to a category.
+description: Add a shared folder on a NAS or another computer (SMB, WebDAV, SFTP, FTP or an S3 bucket) to a category.
 order: 15
 ---
 
@@ -15,10 +15,11 @@ categories.
 
 ![The Add a network folder dialog at its connection step: Name, Server, Port, Share, User name, Password and Domain, then Test, with Next waiting for a Test that passes](../images/sources/network-folders-form.webp)
 
-1. Click **Sources**, then **Connect a server** and **SMB**, **WebDAV** or
-   [**SFTP**](network-sftp.md) — or, with an empty library, click **Add a network folder**.
+1. Click **Sources**, then **Connect a server** and **SMB**, **WebDAV**,
+   [**SFTP**](network-sftp.md) or [**FTP**](network-ftp.md) — or, with an empty library, click
+   **Add a network folder**.
 2. Fill in **Server**, **Share** (or **Folder on the server**), **User name** and **Password**,
-   click **Test**, and answer if Kaveo asks you to trust something. At **It works**, click **Next**.
+   click **Test**, and answer if Kaveo asks to trust something. At **It works**, click **Next**.
 3. Open your folder (**Up one folder** goes back), then click **Next**.
 4. Pick a category, or **A new category** and its name, and click **Add folder**.
 
@@ -34,6 +35,6 @@ categories.
   *When a network folder can't be reached*). One that answers empty keeps its titles until you
   choose, under **Empty folder…**.
 - A title played from one, or from [its address](network-address.md), is kept in **Recently
-  played** and resumes where you stopped; an episode goes on to the next.
-- The password stays in your computer's password store; nothing is saved before **Add folder**.
+  played** and resumes where you stopped; the next episode follows.
+- The password stays in your password store; nothing is saved before **Add folder**.
 - A new server address asks whether it is the same server; **Same server** keeps where you stopped.

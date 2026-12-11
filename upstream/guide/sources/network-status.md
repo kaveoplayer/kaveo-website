@@ -21,7 +21,8 @@ named rather than leaving titles that do not play.
 ## Good to know
 
 - A category whose network folder can't be reached says so at the top of its page, with **Retry**
-  (with **Confirm the server** when its server needs your answer). The line leaves as soon as the
+  (with **Confirm the server** when its server needs your answer, or **Connect without
+  encryption…** for a plain connection you have not accepted yet). The line leaves as soon as the
   folder answers.
 - Its titles stay in the library, marked *last seen*, until a scan reads the folder again.
 - Above the library, each connection has its own source button beside **Local**, to show only its

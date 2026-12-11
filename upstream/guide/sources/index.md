@@ -6,9 +6,9 @@ order: 50
 
 Kaveo gathers titles from your folders and from media servers into one library.
 
-- [Local folders](local-folders.md) — the folders Kaveo scans on this computer.
-- [Network folders](network-folders.md) — add a shared folder to a category.
-- [When a network folder can't be reached](network-status.md) — what Kaveo says, and how to retry.
+- [Local folders](local-folders.md) — folders on this computer.
+- [Network folders](network-folders.md) — add a shared folder.
+- [When a network folder can't be reached](network-status.md) — and how to retry.
 - [Removing a network connection](network-remove.md) — and getting your history back.
 - [When the network drops](network-drops.md) — a server that stops answering while a title plays.
 - [Open a network address](network-address.md) — play a file by its address.
@@ -25,3 +25,4 @@ Kaveo gathers titles from your folders and from media servers into one library.
 - [Leaving files out](leave-out.md) — keep folders and files out of the library.
 - [An SSH server (SFTP)](network-sftp.md) — its key, and signing in.
 - [An S3 bucket](network-s3.md) — with an access key.
+- [An FTP server](network-ftp.md) — FTPS or plain.
