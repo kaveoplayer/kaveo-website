@@ -10,17 +10,16 @@ order: 60
 credentials that translate or fetch them. Its three sub-pages — **Appearance**, **Translation** and
 **Online search** — appear in the rail and as tabs.
 
-![Settings with Subtitles chosen in the rail and its three sub-pages listed under it, repeated as tabs above the Appearance page and its one-line description: Render subtitles on, Preferred languages with Add language and none chosen yet, Forced captions only off, Style override on Off (keep the script's typeset), and Position on As the file says](../images/settings/subtitles.webp)
+![Settings with Subtitles chosen in the rail and its three sub-pages listed under it, repeated as tabs above the Appearance page and its one-line description: Render subtitles on, Preferred languages with Add language and none chosen yet, Show subtitles on Always, Style override on Off (keep the script's typeset), and Position on As the file says](../images/settings/subtitles.webp)
 
 ## How to use it
 
 1. **Appearance** holds **Render subtitles**, which switches the rest of the tab on and off;
    **Preferred languages**, which choose a track until you pick one yourself (drag to reorder);
-   **Forced captions only**, for signs and foreign dialogue; **Style override**; and **Position** —
+   **Show subtitles**; **Style override**; and **Position** —
    see [Position and style](../subtitles/position-and-style.md).
-2. **Translation** holds **Provider**, **Endpoint**, the **API key** with **Test**, **Model**, then
-   **Translate into** (**Other…** takes a typed name), **Read the original audio**, **Re-read the
-   translation** and **Already translated** — see
+2. **Translation** holds **Provider**, **Endpoint**, the **API key** with **Test**, **Model**,
+   **Translate into** and how the translation is read and checked — see
    [Translating subtitles](../subtitles/translate.md) and
    [Translating on your own computer](../subtitles/local-models.md). Names and speakers are set on
    the subtitle — see [Better translations](../subtitles/translation-quality.md).
@@ -30,9 +29,11 @@ credentials that translate or fetch them. Its three sub-pages — **Appearance**
 ## Good to know
 
 - **Style override** on **Off (keep the script's typeset)** draws no styling rows; **Size only**
-  adds **Text size**; and **Font, colour, outline and shadow** keeps that one and adds four more —
-  **Font family**, **Text colour**, **Outline width** and **Shadow depth**.
-- **Appearance** is read when a title opens, so a change made while a film is on screen reloads
-  it briefly, in place.
-- Everything here waits for **Save**, the two keys and the password included — see
+  adds **Text size**; **Font, colour, outline and shadow** also adds **Font family**, **Text
+  colour**, **Outline width** and **Shadow depth**.
+- **Show subtitles** applies when nothing was chosen: **Always**, **When the audio is in another
+  language** (else only the forced track), or **Forced captions only**.
+- **Appearance** is read when a title opens, so a change during a film reloads it briefly,
+  in place.
+- Everything here waits for **Save**, keys included — see
   [Saving changes](saving.md).
