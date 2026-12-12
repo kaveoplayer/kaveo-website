@@ -6,8 +6,8 @@ order: 20
 
 ## What it is for
 
-**Settings › Library** holds what is in your library and what it is called. Its three sub-pages —
-**Folders**, **Categories** and **Naming** — appear in the rail and as tabs across the page.
+**Settings › Library** holds what is in your library and what it is called. Its four sub-pages —
+**Folders**, **Categories**, **Naming** and **Network cache** — appear in the rail and as tabs across the page.
 
 ![The settings rail with Library selected and its four sub-pages under it — Folders, Categories, Naming and History — repeated as tabs above the Folders page's first group](../images/sources/local-folders-settings.webp)
 

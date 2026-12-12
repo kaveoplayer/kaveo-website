@@ -4,7 +4,7 @@ description: Where your titles come from.
 order: 50
 ---
 
-Kaveo gathers titles from your folders and from media servers into one library.
+Kaveo gathers titles from folders and servers.
 
 - [Local folders](local-folders.md) — folders on this computer.
 - [Network folders](network-folders.md) — add a shared folder.
@@ -26,3 +26,4 @@ Kaveo gathers titles from your folders and from media servers into one library.
 - [An SSH server (SFTP)](network-sftp.md) — its key, and signing in.
 - [An S3 bucket](network-s3.md) — with an access key.
 - [An FTP server](network-ftp.md) — FTPS or plain.
+- [Network cache](network-cache.md) — replays read less.
