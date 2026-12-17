@@ -28,3 +28,5 @@ to lock it with.
   inside can ever be opened again — nobody can reset it for you.
 - The recovery key unlocks the vault on its own, independently of the password, so keep it somewhere
   safe.
+- The vault folder cannot be inside the downloads folder, nor hold it: Kaveo says so under the
+  form and does not create the vault there.
