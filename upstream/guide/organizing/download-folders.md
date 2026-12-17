@@ -1,5 +1,5 @@
 ---
-title: Download folders
+title: Import folders
 description: File finished downloads into your libraries.
 order: 30
 ---
@@ -7,16 +7,16 @@ order: 30
 ## What it is for
 
 Kaveo files finished downloads into your libraries, named by your
-[templates](naming-templates.md). Kaveo never scans a download folder as a library, and anything
+[templates](naming-templates.md). Kaveo never scans an import folder as a library, and anything
 still downloading stays behind.
 
-![The Download folders group in Settings: the Downloads card with Import…, the Move and By content type combos and an unticked Auto, and Add download folder… below it](../images/organizing/download-folders-settings.webp)
+![The Import folders group in Settings: the Downloads card with Import…, the Move and By content type combos and an unticked Auto, and Add import folder… below it](../images/organizing/download-folders-settings.webp)
 
 ## How to use it
 
-### Add a download folder
+### Add an import folder
 
-1. In **Settings › Library › Folders**, under **Download folders**, click **Add download folder…**.
+1. In **Settings › Library › Folders**, under **Import folders**, click **Add import folder…**.
 2. On its card, choose **Move** or **Hardlink (keep original)** and where the files go:
    **By content type**, or one category. A category with several folders adds **Folder**: pick
    one, on a share too, or leave **Default**.

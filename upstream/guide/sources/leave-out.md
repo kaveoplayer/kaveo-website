@@ -25,4 +25,4 @@ trailers, a film you keep but do not want listed. Kaveo can leave them out of ev
 - Nothing on disk changes, and a file left out still plays when you open it directly.
 - A folder holding a file named *.ignore* or *.nomedia* is left out too — the marker Jellyfin, Emby
   and Kodi read, so one file works for all of them.
-- The rules hold for your download folders as well: a file left out is never imported.
+- The rules hold for your import folders as well: a file left out is never imported.

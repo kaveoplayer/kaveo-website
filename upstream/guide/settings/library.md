@@ -14,8 +14,8 @@ order: 20
 ## How to use it
 
 1. Open **Settings › Library › Folders** for the folder groups: **Library folders**
-   ([Local folders](../sources/local-folders.md)), **Download folders**
-   ([Download folders](../organizing/download-folders.md)), **Private folder**
+   ([Local folders](../sources/local-folders.md)), **Import folders**
+   ([Import folders](../organizing/download-folders.md)), **Private folder**
    ([Hiding a title](../private/hide-a-title.md)) and **Adult content**
    ([Hiding adult content](../library/adult-content.md)). **Normalize another folder…**, beside
    **Add folder…**, tidies one you pick — [Tidying a folder](../organizing/tidy-a-folder.md).
