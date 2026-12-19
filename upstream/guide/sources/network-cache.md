@@ -29,3 +29,5 @@ reads less from the network. It is on unless you turn it off.
 - A title you keep with **Keep on this device** is downloaded whole into the **Downloads folder**,
   set below the cache on the same page; clearing, moving or turning off the cache never touches it.
 - The **Downloads folder** cannot change while it holds downloads: remove them first.
+- Encrypted copies kept for another vault (one you used before) are listed under the folder once
+  the vault is unlocked; **Remove them…** deletes them after you tick that they may be the last copy.

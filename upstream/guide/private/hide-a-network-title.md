@@ -6,33 +6,32 @@ order: 21
 
 ## What it is for
 
-Move a film or an episode from a network folder into the vault, then off the server.
+Hide a film or episode on the server and keep an encrypted copy for offline viewing.
 
 ## How to use it
 
 1. Right-click its card and choose **Move to vault…**.
 
-![The lower part of a network film's card menu: Extract subtitles…, Edit a copy…, Rename / normalize… and Move to vault…](../images/private/hide-a-network-title-menu.webp)
+![A network film's card menu with Keep on this device and Move to vault…](../images/private/hide-a-network-title-menu.webp)
 
-2. Choose where the vault keeps it: **This computer** or **The network folder**. Each says its
-   cost, or why not.
+2. Choose **This computer** to move the film here, or **The network folder** to encrypt it
+   on the server.
 
 ![The dialog asking to move a network film into the vault, The network folder chosen, its cost said under the choice, the film's place, and Cancel beside Move to vault](../images/private/hide-a-network-title-dialog.webp)
 
-3. Click **Move to vault**. The top bar shows the copy, the check and the removal.
-   While copying, the cross stops it: the original stays, the unfinished copy goes.
+3. If you downloaded the film and chose **The network folder**, leave **Keep it on this device,
+   encrypted** selected for offline viewing. **Remove it from this device** deletes the download.
+4. Click **Move to vault**. Follow progress in the top bar. If prompted, choose **Wait for the
+   downloads folder** or **Retry** to keep your copy. **Continue without a local copy** deletes
+   the download once the vault copy is checked.
 
 ## Good to know
 
-- **This computer** needs the film's size free; it plays with the server off.
-- **The network folder** moves the film twice and keeps it there, same size, under a
-  meaningless name. It cannot play with the server off; anyone who can write there can delete it.
-- The original goes only once the copy is checked. If the server keeps it, a lock marks its
-  poster and its menu says **In the vault, and still in the network folder**, with
-  **Remove from the server again** and **Keep it visible**.
-- If that original leaves your library, the vault's own card plays and offers
-  **Check again** and **Take out of the vault…**. One renamed on the server is another title.
-- If a move breaks off and the file changes, its menu offers **Discard it…** for the unfinished
-  copy. If the file is gone, Kaveo keeps it.
-- A recycle bin on the server may keep a copy.
-- If the server's copy looks changed, use **Check the vault's copy**.
+- Unlock the vault to play offline. To download a hidden title later, right-click its card and
+  choose **Keep on this device**. Locking pauses the download until you unlock again.
+- If the original stays visible, choose **Remove from the server again** or **Keep it visible**.
+  If you downloaded it while locked, unlock and choose **Keep it encrypted** or **Remove it from
+  this device** on its card.
+- Encrypted downloads keep the downloads folder in place. In **Settings**, **Remove them…**
+  deletes copies from another vault. Anyone with write access can delete the server copy,
+  so make sure you have another copy before removing a download.
