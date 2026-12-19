@@ -21,13 +21,11 @@ reads less from the network. It is on unless you turn it off.
 
 ## Good to know
 
-- Turning the cache off, moving it, or turning **Encrypt the disk cache** on or off empties it; nothing
-  happens until you save, and Kaveo asks first.
-- Encryption needs a password store. The info icon beside it says what it protects and what stays visible.
-- If the password store that holds the cache's key stops answering, the page says so; **Start over**
-  empties the cache and keeps a new key in its folder.
-- A title you keep with **Keep on this device** is downloaded whole into the **Downloads folder**,
-  set below the cache on the same page; clearing, moving or turning off the cache never touches it.
-- The **Downloads folder** cannot change while it holds downloads: remove them first.
-- Encrypted copies kept for another vault (one you used before) are listed under the folder once
-  the vault is unlocked; **Remove them…** deletes them after you tick that they may be the last copy.
+- Moving the cache, turning it off or changing **Encrypt the disk cache** empties it when you save.
+  Kaveo asks first. Cache changes and **Clear** work even when the downloads folder is unavailable.
+- Encryption needs a password store. If it stops answering, **Start over** empties the cache and
+  keeps a new key in its folder.
+- **Keep on this device** saves whole files in **Downloads folder**. Clearing or moving the cache
+  leaves them untouched. Remove downloads before changing their folder. Unlock the vault to see
+  encrypted copies from a previous vault. **Remove them…** requires confirmation that these may
+  be the last copies.
