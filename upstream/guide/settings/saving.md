@@ -13,13 +13,12 @@ screen or already kept.
 
 ## How to use it
 
-1. Open a settings page — what you change takes effect right away, so you can see the picture, the
-   sound or the language change as you go.
-2. Click **Save** when you are happy with it. Nothing reaches disk before that.
-3. Click **Revert** to put things back the way they were — every unsaved change, not only this
-   page's.
-4. If you leave with something unsaved — the back arrow, the top bar, the quick panel over the
-   player, or closing Kaveo — you are asked to **Save**, **Discard**, or **Stay**.
+1. Edit a setting to preview the picture, sound or language.
+2. Click **Save** to keep your changes. If Kaveo cannot write the settings file, check free space
+   and permissions, then try again. Passwords are saved separately.
+3. Click **Revert** to undo unsaved changes across all pages.
+4. When you leave with unsaved changes, choose **Save**, **Discard** or **Stay**. If the file
+   cannot be written, Kaveo stays open. Choose **Discard** when leaving to abandon the edit.
 
 ## Good to know
 
