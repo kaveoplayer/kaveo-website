@@ -6,27 +6,26 @@ order: 37
 
 ## What it is for
 
-Gather songs from any album into a list of your own, and play it whenever you like.
+Save songs from different albums together.
 
 ![A playlist's page: its name, how many songs it holds, Play, Shuffle, and its songs, one of them marked Not found](../images/library/playlists.webp)
 
 ## How to use it
 
-1. In any song's menu, choose **Add to playlist**, then a playlist or **New playlist…**. An album
-   page has the same button for the whole album.
-2. Open the **Music** category: the **Playlists** row sits under the albums. Click its title, or the
-   **Playlists** tab, to see them all.
+1. In a song's menu or on an album page, choose **Add to playlist**, then a playlist or **New playlist…**.
+2. In **Music**, click the **Playlists** heading below the albums or the **Playlists** tab.
 3. On a playlist's page, click **Play** or **Shuffle**, or a song to start from it.
-4. Rest the pointer on a song to reorder it with the arrows, or take it out with the cross.
+4. Hover over a song to move it with the arrows or remove it with the cross.
 5. In the queue, **Save as playlist…** keeps what is playing.
 
 ## Good to know
 
-- **Import playlist…** reads an M3U file. Songs that moved are looked for in your library; web
-  addresses are left out, and Kaveo tells you which.
-- An M3U file dropped on the window, opened with **Open** › **Open file…**, or opened with Kaveo from your
-  [file manager](../file-manager.md) plays at once; **Save as playlist…** in the queue keeps it.
-- A song that is not on disk stays, marked **Not found**, and is skipped when the playlist plays.
+- **Import playlist…** reads an M3U, looks for moved songs in your library and reports skipped web addresses.
+- To play an M3U immediately, drop it onto Kaveo, choose **Open** › **Open file…** or open it
+  from your [file manager](../file-manager.md).
+- Playback skips songs marked **Not found**. **Remove what cannot play** checks again, keeps
+  restored songs and never deletes files.
 - **Export as M3U…** writes a file other players read. Server-only and network-folder songs are left out.
-- A [Jellyfin server](../sources/jellyfin.md)'s playlists appear under its name. They play here but
-  change only on the server; **Save a copy to my playlists** gives you one you can edit.
+- Each [Jellyfin server](../sources/jellyfin.md) has its own section, even when names match.
+  Server playlists are read-only. Choose **Save a copy to my playlists** to edit a local copy.
+- If a server replaces the song under an open menu, reopen the menu on the song you want.
