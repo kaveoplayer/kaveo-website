@@ -24,4 +24,5 @@ The cache saves parts of network files on this computer so replaying or seeking 
 - If the password store stops answering, **Start over** empties the cache and keeps a new key in its folder.
 - Automatic updates replace verified downloads when the movie changes. On metered connections Kaveo checks file details only. Changes to subtitles alone need a manual update. Some changes can go undetected.
 - For a paused update, choose **Discard update if the original is intact** before starting over manually. This works offline. Use **Recover file** to save a displaced file under another name.
+- The main window flags unconfirmed server renames. Affected downloads are unavailable. Leave local files in place.
 - Remove downloads before changing **Downloads folder**. Unlock the vault to review encrypted copies from a previous vault. **Remove them…** can delete the last copies.

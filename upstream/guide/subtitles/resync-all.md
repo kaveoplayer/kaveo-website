@@ -25,7 +25,7 @@ a season or a series against its own video and fixes what is off.
 - A reference you choose is the only one used, and its result is kept even when it fits poorly:
   the panel then warns you. Change it under the episode, at **Reference**, to resync it again.
 - Kaveo corrects its own copy, never your files. Metered network folders wait.
-- What it could not place is listed under its episode: **Open episode** lets you
-  [sync it by hand](sync.md).
+- Each episode lists any placement or saving failures.
+  Choose **Open episode** to [sync one by hand](sync.md).
 - **Restore previous sync** undoes a correction. Edits made since are lost.
 - A title only on a Jellyfin server cannot use its picture subtitles as a reference.
