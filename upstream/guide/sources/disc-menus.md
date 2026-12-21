@@ -6,8 +6,7 @@ order: 23
 
 ## What it is for
 
-**Play the disc** plays a Blu-ray or DVD image as a player would: its opening, its own menus, then
-the titles you pick from them.
+**Play the disc** shows the opening and menus of a Blu-ray or DVD image.
 
 ![A disc's menu in the player, its Film button framed in red](../images/sources/disc-menus-menu.webp)
 
@@ -15,8 +14,8 @@ the titles you pick from them.
 
 1. Choose **Play the disc** when Kaveo asks, or from the film's page **⋯** menu.
 2. **Skip to the menu** jumps the opening.
-3. In the menu, move with the arrows and press **Enter**, or point at a button and click it.
-4. A menu that plays by itself goes on to the film.
+3. In the menu, move with the arrows and press **Enter**, or click a button if the disc supports a mouse.
+4. Some menus start the film automatically.
 5. **Disc menu** in the player's **⋯** menu, or **Shift+M**, brings the menu back from a title;
    its resume button continues where you were.
 
@@ -26,12 +25,11 @@ the titles you pick from them.
 
 - Over a menu, seeking waits until a title plays; the menu's keys are under **Disc menu** in
   shortcuts.
-- A box a disc draws over the film stays visible, but the bar and keys stay yours until
-  **Disc menu**.
-- The film watched from the menu resumes, with its chapters; a menu or another title has
-  neither.
-- Started partway in from the menu, the film's bar still shows the whole film; you can seek back
-  before that point. A faint part of the bar is out of reach.
+- Some Blu-rays show a chapter card near the bottom left after a jump. The bar and keys
+  stay yours until you open **Disc menu**. The disc decides where the arrows move at
+  the ends of a list.
+- Only the main film has chapters and resumes.
+- The bar covers the whole film, even after resuming. You can seek back except in faded areas.
 - Java menus (most recent Blu-rays) need Java 8 to 23 and libbluray's BD-J file (Debian, Ubuntu:
   libbluray-bdj), in a network folder too; without them the film plays and **Discs** says why. One with no video
   behind it shows over black, with **Play the film** in the corner (or **Shift+P**).
