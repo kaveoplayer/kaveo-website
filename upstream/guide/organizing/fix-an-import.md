@@ -24,7 +24,8 @@ moves until you say where it belongs.
 
 - **Edit** opens every detail of one file, such as a film's title and year; **Edit…** in the bar
   edits the ticked files together, a value written once applying to them all.
-- **Search** beside a title looks it up online; **Use this match** fills it in.
+- **Search** looks up a title for the current editor. **Use this match** fills it in.
+- While Kaveo imports files, editing is locked. **Stop** stops after the current file.
 - **Don't import** leaves files in the import folder; **Don't ask again** stops Kaveo mentioning
   them at the next launch.
 - A folder you name here is created only when you import.

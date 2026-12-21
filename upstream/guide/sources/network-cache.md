@@ -1,28 +1,26 @@
 ---
 title: Keeping network files on this computer
-description: Manage the network cache, update a download and recover a displaced file.
+description: Manage the network cache, update downloads and remove local copies after disconnecting a server.
 order: 34
 ---
 
 ## What it is for
 
-The cache saves parts of network files on this computer so replaying or seeking uses less data.
+Caching saves data when you replay or seek through network files.
 
 ![Network cache with a fixed size of 2 GB and Tell me selected under Downloads.](../images/sources/network-cache.webp)
 
 ## How to use it
 
 1. Open **Settings › Library › Network cache**.
-2. Turn **Cache network files on this computer** on or off.
-3. Under **Size**, choose **Automatic** or **Fixed**. Use **Change…** beside **Folder** to move the cache.
-4. On supported Linux systems, under **Downloads**, choose **Tell me** or **Update automatically** and click **Save**.
-5. Right-click a title to see server changes. Choose **Download again** to update manually, including on metered connections.
+2. Switch **Cache network files on this computer** on or off. Choose **Automatic** or **Fixed** under **Size**. **Change…** moves the cache.
+3. On supported Linux systems, under **Downloads**, choose **Tell me** or **Update automatically** and click **Save**.
+4. Removing a connection leaves downloads intact. The main window totals verified public downloads across removed connections. Stop playback and unlock your vault if needed. **Remove** deletes all listed files and subtitles after confirmation, even after a restart. They may be your only copies.
 
 ## Good to know
 
-- **Clear** empties the cache immediately. Moving or disabling the cache or changing **Encrypt the disk cache** empties it on confirmation when you save. These actions leave **Keep on this device** downloads intact.
-- If the password store stops answering, **Start over** empties the cache and keeps a new key in its folder.
-- Automatic updates replace verified downloads when the movie changes. On metered connections Kaveo checks file details only. Changes to subtitles alone need a manual update. Some changes can go undetected.
-- For a paused update, choose **Discard update if the original is intact** before starting over manually. This works offline. Use **Recover file** to save a displaced file under another name.
-- The main window flags unconfirmed server renames. Affected downloads are unavailable. Leave local files in place.
-- Remove downloads before changing **Downloads folder**. Unlock the vault to review encrypted copies from a previous vault. **Remove them…** can delete the last copies.
+- **Clear** empties the cache immediately. Moving, disabling or changing cache encryption empties it on confirmation. **Start over** replaces an unavailable key and empties the cache. Downloads survive.
+- Automatic updates replace changed movies. On metered connections Kaveo checks file details only. Changes can go undetected. For subtitles or metered updates, right-click and choose **Download again**.
+- **Discard update if the original is intact** works offline. **Recover file** saves a displaced file under another name.
+- Unconfirmed server renames block affected downloads. Leave local files in place. Earlier removals without a record stay unlisted.
+- Remove downloads before changing **Downloads folder**. For encrypted copies from a previous vault, **Remove them…** can delete the last copies.
