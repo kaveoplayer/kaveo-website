@@ -27,18 +27,17 @@ still downloading stays behind.
 ![The import window: one file under Need you and two under Ready to import, each with a still, its size, its date and where it will be filed, the Goes to bar below them, and Later and Import 2 at the foot](../images/organizing/download-folders-preview.webp)
 
 1. Click **Import…**. If Kaveo asks, pick the library folder for each kind, then **Preview**.
-2. Answer any file under *Need you* ([Fixing an import](fix-an-import.md)), then click **Import**
-   at the foot.
+2. [Resolve](fix-an-import.md) files under *Need you*, then click **Import**.
 
 ## Good to know
 
 - **Hardlink (keep original)** keeps your torrent client seeding, but only within one drive: others
   are skipped, not copied.
-- Kaveo never overwrites a file at the destination; one it cannot name waits under *Need you*.
+- Kaveo never overwrites files. Unidentified files wait under *Need you*.
 - A file copied to another drive or a share is deleted here once checked beside the folder's
   [mark](../sources/folder-mark.md).
-- A folder that cannot take files now says why; its files wait here.
+- Kaveo explains why a folder is unavailable.
 - If your **Folder** leaves the category, **Auto** waits and says so; **Import…** shows **Default**.
-- **Later** moves nothing.
+- **Later** or **Esc** closes the preview without moving files, even during updates.
 - With **Auto** ticked and saved, imports need no preview. A file Kaveo cannot identify stays
   behind; a message offers **Review…** or **Don't ask again**.
