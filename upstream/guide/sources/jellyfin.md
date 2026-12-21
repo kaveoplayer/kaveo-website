@@ -18,8 +18,7 @@ Kaveo plays a [Jellyfin](https://jellyfin.org/) server's films, series and
 ![The connect wizard's connection step: the Name and Server URL fields, the Quick Connect and Username & password choice, and Back, Cancel and Start Quick Connect](../images/sources/jellyfin-connect-form.webp)
 
 1. Click **Sources** in the top bar, then **Connect a server** and **Jellyfin**.
-2. Pick a server Kaveo found on your network, or type its address in **Server URL**; until it has
-   one, **Start Quick Connect** and **Connect** stay dimmed.
+2. Select a discovered server or fill in **Server URL** to enable the sign-in buttons.
 3. Choose **Quick Connect**, click **Start Quick Connect**, and enter the code in your Jellyfin
    dashboard — or **Username & password** and **Connect**.
 4. Map each of the server's libraries to **New category**, one of your categories, or
@@ -32,9 +31,8 @@ Kaveo plays a [Jellyfin](https://jellyfin.org/) server's films, series and
 
 ![A server card whose sign-in no longer works: a red dot beside its address, the Credentials refused chip, and Reconnect beside Remove](../images/sources/jellyfin-credentials-refused.webp)
 
-1. The **Sources** page gives every server a card saying what is wrong: *No answer* if the server
-   is silent, *Credentials refused* if the sign-in no longer works. Either way it contributes no
-   titles.
+1. Check **Sources**. *No answer* means the server is unreachable. *Credentials refused* means
+   sign-in failed. Either way, its titles disappear until you reconnect.
 2. Click **Reconnect**, sign in if asked, and it lists each library and its category. New
    address? See [When a server moves](server-moved.md).
 
@@ -42,8 +40,9 @@ Kaveo plays a [Jellyfin](https://jellyfin.org/) server's films, series and
 
 ## Good to know
 
+- Prefer HTTPS. Kaveo warns when signing in over HTTP outside this computer.
+- **Back** stops a pending sign-in and keeps the fields you filled in.
 - Your place and favorites travel both ways while Kaveo runs; watched travels only from the server.
 - Server changes missing? Click **Reload** on **Sources**.
 - **Remove** asks first, then forgets the server and its sign-in and drops a category left empty.
-- If your computer has no password store, the **Sources** page says so: sign-ins are kept only until
-  you restart, and every server then asks you to **Reconnect**.
+- Without a password store, **Sources** warns that restarting requires **Reconnect** for each server.

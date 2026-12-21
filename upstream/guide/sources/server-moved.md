@@ -25,7 +25,8 @@ address and keeps its categories.
 
 - An address with no scheme and no port gets Jellyfin's usual ones: *10.0.0.5* becomes
   *http://10.0.0.5:8096*.
-- If the server answers only with the other scheme, Kaveo says so and offers that address.
+- If Kaveo suggests another address, selecting it fills **Server URL**. Check the address before
+  retrying or signing in. Prefer HTTPS if you see a warning about sending credentials in cleartext.
 - A server listed twice, at its old and its new address, becomes one entry as soon as the new one
   answers: its titles stop appearing twice, and a message says which address Kaveo kept.
 - *Checking…* on a card means Kaveo is still asking the server; a large library can take a minute.
