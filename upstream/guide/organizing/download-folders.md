@@ -6,9 +6,8 @@ order: 30
 
 ## What it is for
 
-Kaveo files finished downloads into your libraries, named by your
-[templates](naming-templates.md). Kaveo never scans an import folder as a library, and anything
-still downloading stays behind.
+Kaveo files finished downloads using your [templates](naming-templates.md). Import folders
+stay outside your library.
 
 ![The Import folders group in Settings: the Downloads card with Import…, the Move and By content type combos and an unticked Auto, and Add import folder… below it](../images/organizing/download-folders-settings.webp)
 
@@ -20,25 +19,25 @@ still downloading stays behind.
 2. On its card, choose **Move** or **Hardlink (keep original)** and where the files go:
    **By content type**, or one category. A category with several folders adds **Folder**: pick
    one, on a share too, or leave **Default**.
-3. Click **Save** for background imports.
+3. To import in the background without a preview, turn on **Auto** and click **Save**.
 
 ### Import what is in it
 
 ![The import window: one file under Need you and two under Ready to import, each with a still, its size, its date and where it will be filed, the Goes to bar below them, and Later and Import 2 at the foot](../images/organizing/download-folders-preview.webp)
 
-1. Click **Import…**. If Kaveo asks, pick the library folder for each kind, then **Preview**.
+1. Click **Import…** for a fresh preview, even with **Auto** on. If Kaveo asks, pick the library
+   folder for each kind, then click **Preview**.
 2. [Resolve](fix-an-import.md) files under *Need you*, then click **Import**.
 
 ## Good to know
 
 - **Hardlink (keep original)** keeps your torrent client seeding, but only within one drive: others
   are skipped, not copied.
-- Kaveo never overwrites files. Unidentified files wait under *Need you*.
+- Kaveo never overwrites files. Downloads still in progress stay in the import folder.
 - A file copied to another drive or a share is deleted here once checked beside the folder's
   [mark](../sources/folder-mark.md).
 - Kaveo explains why a folder is unavailable.
-- If your **Folder** leaves the category, **Auto** waits and says so; **Import…** shows **Default**.
-- **Later** or **Esc** closes the preview without moving files, even during updates.
-- Automatic imports skip the preview. If an unsaved category edit changes
-  the destination, **Import…** previews it before moving files.
+- If your **Folder** leaves the category, **Auto** waits and says so. **Import…** shows **Default**.
+- **Later** or **Esc** discards your choices without moving files. Click **Import…** again
+  to rescan the folder for unresolved files.
 - A file Kaveo cannot identify stays behind. A message offers **Review…** or **Don't ask again**.
