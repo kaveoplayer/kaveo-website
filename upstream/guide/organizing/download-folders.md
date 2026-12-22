@@ -20,7 +20,7 @@ still downloading stays behind.
 2. On its card, choose **Move** or **Hardlink (keep original)** and where the files go:
    **By content type**, or one category. A category with several folders adds **Folder**: pick
    one, on a share too, or leave **Default**.
-3. Click **Save**: nothing on the card counts until you do.
+3. Click **Save** for background imports.
 
 ### Import what is in it
 
@@ -39,5 +39,6 @@ still downloading stays behind.
 - Kaveo explains why a folder is unavailable.
 - If your **Folder** leaves the category, **Auto** waits and says so; **Import…** shows **Default**.
 - **Later** or **Esc** closes the preview without moving files, even during updates.
-- With **Auto** ticked and saved, imports need no preview. A file Kaveo cannot identify stays
-  behind; a message offers **Review…** or **Don't ask again**.
+- Automatic imports skip the preview. If an unsaved category edit changes
+  the destination, **Import…** previews it before moving files.
+- A file Kaveo cannot identify stays behind. A message offers **Review…** or **Don't ask again**.

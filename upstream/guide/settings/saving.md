@@ -17,8 +17,9 @@ screen or already kept.
 2. Click **Save** to keep your changes. If Kaveo cannot write the settings file, check free space
    and permissions, then try again. Passwords are saved separately.
 3. Click **Revert** to undo unsaved changes across all pages.
-4. When you leave with unsaved changes, choose **Save**, **Discard** or **Stay**. If the file
-   cannot be written, Kaveo stays open. Choose **Discard** when leaving to abandon the edit.
+4. When you leave with unsaved changes, choose **Save**, **Discard** or **Stay**.
+   With no button focused, **Enter** saves and **Esc** keeps you on the page.
+   If the file cannot be written, Kaveo stays open.
 
 ## Good to know
 
