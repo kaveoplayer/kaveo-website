@@ -6,8 +6,7 @@ order: 25
 
 ## What it is for
 
-Watch a film's or a series' trailer without leaving Kaveo, as sharp as your screen allows, in the
-language you prefer.
+Watch a trailer in your preferred language without leaving Kaveo.
 
 ## How to use it
 
@@ -21,13 +20,14 @@ language you prefer.
 
 ## Good to know
 
-- The first play downloads the trailer (a few seconds); then it starts at once.
+- Kaveo downloads the trailer once for instant replays.
 - With no trailer in the chosen language, one in another language plays.
 - A trailer kept beside a film plays first: name it like the film with *-trailer* added
   (*Film (2016)-trailer.mkv*), or put it in a *Trailers* folder. It never becomes a title of its own.
   A network folder's trailer plays on the page only.
 - Many trailers exist only in 1080p.
-- A Jellyfin title plays the trailer the server keeps or knows, or one found for it.
+- Jellyfin can provide a trailer file or a link.
+- If Kaveo cannot find a selected Jellyfin title, the trailer stays open.
 - When nothing else has one, Kaveo asks AniList (for anime) and KinoCheck, free trailer services.
   When neither has one, a short clip cut from the title itself plays instead — behind **Trailer**
   and on a cover's hover preview. A title on a Jellyfin server is cut from its stream.

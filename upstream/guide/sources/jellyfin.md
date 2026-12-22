@@ -6,8 +6,7 @@ order: 20
 
 ## What it is for
 
-Kaveo plays a [Jellyfin](https://jellyfin.org/) server's films, series and
-[music](../watching/listen-to-music.md), and syncs your place.
+Play films, series and [music](../watching/listen-to-music.md) from [Jellyfin](https://jellyfin.org/). Kaveo syncs favorites and sends offline progress when the server is reachable again.
 
 ![A connected server on the Sources page: Demo Server with the JELLYFIN badge, a green dot beside its address, chips counting its titles and libraries, and Reconnect beside Remove](../images/sources/jellyfin-connected-card.webp)
 
@@ -17,11 +16,11 @@ Kaveo plays a [Jellyfin](https://jellyfin.org/) server's films, series and
 
 ![The connect wizard's connection step: the Name and Server URL fields, the Quick Connect and Username & password choice, and Back, Cancel and Start Quick Connect](../images/sources/jellyfin-connect-form.webp)
 
-1. Click **Sources** in the top bar, then **Connect a server** and **Jellyfin**.
-2. Select a discovered server or fill in **Server URL** to enable the sign-in buttons.
+1. Click **Sources**, then **Connect a server** and **Jellyfin**.
+2. Select a server or fill in **Server URL**.
 3. Choose **Quick Connect**, click **Start Quick Connect**, and enter the code in your Jellyfin
    dashboard — or **Username & password** and **Connect**.
-4. Map each of the server's libraries to **New category**, one of your categories, or
+4. For each library, choose **New category**, an existing category or
    **Don't import**.
 5. Click **Done**. The server's titles join your library.
 
@@ -31,18 +30,16 @@ Kaveo plays a [Jellyfin](https://jellyfin.org/) server's films, series and
 
 ![A server card whose sign-in no longer works: a red dot beside its address, the Credentials refused chip, and Reconnect beside Remove](../images/sources/jellyfin-credentials-refused.webp)
 
-1. Check **Sources**. *No answer* means the server is unreachable. *Credentials refused* means
-   sign-in failed. Either way, its titles disappear until you reconnect.
-2. Click **Reconnect**, sign in if asked, and it lists each library and its category. New
-   address? See [When a server moves](server-moved.md).
+1. Check **Sources**. With *No answer*, only titles with verified [local copies](network-downloads.md) stay visible.
+   *Credentials refused* hides all titles from that server until you sign in again.
+2. Click **Reconnect** and sign in if asked. New address? See [When a server moves](server-moved.md).
 
 ![The reconnect dialog once the server has answered: its address, The saved credentials still work., and under Libraries a row for Films and one for Shows, each saying which category it is in, with Done](../images/sources/jellyfin-reconnect-libraries.webp)
 
 ## Good to know
 
 - Prefer HTTPS. Kaveo warns when signing in over HTTP outside this computer.
-- **Back** stops a pending sign-in and keeps the fields you filled in.
-- Your place and favorites travel both ways while Kaveo runs; watched travels only from the server.
-- Server changes missing? Click **Reload** on **Sources**.
-- **Remove** asks first, then forgets the server and its sign-in and drops a category left empty.
-- Without a password store, **Sources** warns that restarting requires **Reconnect** for each server.
+- When you remove a server or switch accounts, Kaveo asks whether to delete local copies.
+  **Cancel** keeps them on disk, hidden from other accounts in Kaveo.
+  To delete them later, open **Settings › Library › Network cache** and choose **Review downloads from removed Jellyfin accounts**.
+- Without a password store, use **Reconnect** after restarting.

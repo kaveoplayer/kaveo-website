@@ -19,7 +19,7 @@ stay outside your library.
 2. On its card, choose **Move** or **Hardlink (keep original)** and where the files go:
    **By content type**, or one category. A category with several folders adds **Folder**: pick
    one, on a share too, or leave **Default**.
-3. To import in the background without a preview, turn on **Auto** and click **Save**.
+3. To import in the background, turn on **Auto** and click **Save**.
 
 ### Import what is in it
 
@@ -33,7 +33,8 @@ stay outside your library.
 
 - **Hardlink (keep original)** keeps your torrent client seeding, but only within one drive: others
   are skipped, not copied.
-- Kaveo never overwrites files. Downloads still in progress stay in the import folder.
+- **Auto** pauses for [new local file conflicts](fix-an-import.md). It never overwrites files automatically.
+  Unfinished downloads stay behind.
 - A file copied to another drive or a share is deleted here once checked beside the folder's
   [mark](../sources/folder-mark.md).
 - Kaveo explains why a folder is unavailable.

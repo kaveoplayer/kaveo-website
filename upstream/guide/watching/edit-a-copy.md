@@ -6,19 +6,17 @@ order: 75
 
 ## What it is for
 
-Keep part of a video, turn a clip filmed sideways, or remove its sound. The result is a new file,
-or replaces the original if you ask. Nothing is re-encoded.
+Trim, rotate or mute a video. Save a copy or choose to replace the original.
+Default edits preserve the original encoding.
 
 ![The editor panel under a paused video: a start and an end marked on the playback bar, Set start and Set end with their times, the line saying where the copy really starts, and Save a copy](../images/watching/edit-a-copy-panel.webp)
 
 ## How to use it
 
-1. Right-click the picture and choose **Edit a copy…**, or press **T**. From the library, right-click
-   a video and choose **Edit a copy…**.
-2. Where the copy should start, click **Set start** or press **I**; the same with **Set end** and
-   **O**. You can also type a time, such as 1:15.
-3. Turn it or **Remove the sound** if you want.
-4. Click **Save a copy**. It is saved beside the original, with *(edited)* in its name.
+1. Right-click a video in the library or player and choose **Edit a copy…**. In the player, **T** also opens the editor.
+2. Click **Set start** (**I**) and **Set end** (**O**) or type times such as 1:15.
+3. Turn the picture or select **Remove the sound**.
+4. Click **Save a copy**. Look for *(edited)* beside the original.
 
 ## Good to know
 
@@ -31,4 +29,4 @@ or replaces the original if you ask. Nothing is re-encoded.
 - A network folder's video is edited here, which needs room, without **Exact start**. Replacing it
   sends it back whole, only if unchanged; the new file belongs to the connection's account. With a
   copy in both places, the playing one is edited and named.
-- The panel docks under or beside the picture.
+- The panel docks under or beside the picture. In a short side panel, scroll down to reach the save buttons.
