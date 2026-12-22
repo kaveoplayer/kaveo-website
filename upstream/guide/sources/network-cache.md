@@ -13,14 +13,16 @@ Caching saves data when you replay or seek through network files.
 ## How to use it
 
 1. Open **Settings › Library › Network cache**.
-2. Switch **Cache network files on this computer** on or off. Choose **Automatic** or **Fixed** under **Size**. **Change…** moves the cache.
-3. On supported Linux systems, under **Downloads**, choose **Tell me** or **Update automatically** and click **Save**.
-4. Removing a connection leaves downloads intact. The main window totals verified public downloads across removed connections. Stop playback and unlock your vault if needed. **Remove** deletes all listed files and subtitles after confirmation, even after a restart. They may be your only copies.
+2. Turn **Cache network files on this computer** on or off. Choose **Automatic** or **Fixed** under **Size**. **Change…** moves the cache.
+3. On supported Linux systems, under **Downloads**, choose **Tell me** or **Update automatically**.
+4. **Encrypt downloads** protects videos and subtitles independently of the cache. Click **Save** and allow password store access. Playback needs those keys.
+5. Choose **Convert them** to keep existing copies, or **Cancel**. **Remove** (also **Enter**) deletes local copies, possibly your only ones. Until conversion finishes, files may remain readable outside Kaveo. Use **Review remaining downloads** to continue.
+6. Disconnecting a server preserves downloads. To delete verified public copies, stop playback, unlock your vault if needed and confirm **Remove** in the main window.
 
 ## Good to know
 
 - **Clear** empties the cache immediately. Moving, disabling or changing cache encryption empties it on confirmation. **Start over** replaces an unavailable key and empties the cache. Downloads survive.
-- Automatic updates replace changed movies. On metered connections Kaveo checks file details only. Changes can go undetected. For subtitles or metered updates, right-click and choose **Download again**.
+- Automatic updates replace changed movies. Metered connections only check file details. Changes can go undetected. For subtitles or metered updates, right-click and choose **Download again**.
 - **Discard update if the original is intact** works offline. **Recover file** saves a displaced file under another name.
-- Unconfirmed server renames block affected downloads. Leave local files in place. Earlier removals without a record stay unlisted.
-- Remove downloads before changing **Downloads folder**. For encrypted copies from a previous vault, **Remove them…** can delete the last copies.
+- Unconfirmed server renames block affected downloads. Leave files in place. Earlier removals without records stay unlisted.
+- Remove downloads before changing **Downloads folder**. **Remove them…** can delete the last copies from a previous vault.
