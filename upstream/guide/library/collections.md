@@ -21,7 +21,7 @@ a row for it.
 
 ### Add a title to one
 
-![The saga picker: an existing saga, and the field to create a new one](../images/library/collections-picker.webp)
+![The saga picker shows an existing saga and a field for a new name](../images/library/collections-picker.webp)
 
 1. Right-click a card and choose **Add to saga…** to add a title.
 2. Pick a saga from the list, or type a new name and pick **Create “…”**.
@@ -31,6 +31,5 @@ a row for it.
 ## Good to know
 
 - Sagas come from NFO files, TMDB and your Jellyfin server; a series joins one only by hand.
-- The picker withholds **Create** only when your text exactly matches a saga you already have — it
-  does not hide any other saga.
+- Filtering the list clears your selection if it disappears. **Create** appears only for a new name.
 - Nothing moves on disk.
