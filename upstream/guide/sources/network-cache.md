@@ -13,16 +13,15 @@ Caching saves data when you replay or seek through network files.
 ## How to use it
 
 1. Open **Settings › Library › Network cache**.
-2. Turn **Cache network files on this computer** on or off. Choose **Automatic** or **Fixed** under **Size**. **Change…** moves the cache.
-3. On supported Linux systems, under **Downloads**, choose **Tell me** or **Update automatically**.
-4. **Encrypt downloads** protects videos and subtitles independently of the cache. Click **Save** and allow password store access. Playback needs those keys.
-5. Choose **Convert them** to keep existing copies, or **Cancel**. **Remove** (also **Enter**) deletes local copies, possibly your only ones. Until conversion finishes, files may remain readable outside Kaveo. Use **Review remaining downloads** to continue.
-6. Disconnecting a server preserves downloads. To delete verified public copies, stop playback, unlock your vault if needed and confirm **Remove** in the main window.
+2. Enable **Cache network files on this computer** and choose **Automatic** or **Fixed**.
+3. On supported Linux systems, under **Downloads**, choose **Tell me** or **Update automatically**. **Encrypt downloads** protects videos and subtitles. Click **Save** and allow password store access. Playback needs those keys.
+4. Choose **Convert them** to protect existing copies. Until finished, files may remain readable outside Kaveo. **Review remaining downloads** continues conversion. **Remove** (also **Enter**) may erase your only copies.
+5. To move downloads, stop playback and downloads. Under **Downloads folder**, choose **Change…**, select an empty folder and **Save** separately. Choose **Move**, **Cancel** or **Remove**. **Delete permanently** confirms removal.
+6. Already moved the whole folder? Select it and choose **Use this folder**. After an interruption reconnect both drives and choose **Retry**.
 
 ## Good to know
 
-- **Clear** empties the cache immediately. Moving, disabling or changing cache encryption empties it on confirmation. **Start over** replaces an unavailable key and empties the cache. Downloads survive.
-- Automatic updates replace changed movies. Metered connections only check file details. Changes can go undetected. For subtitles or metered updates, right-click and choose **Download again**.
+- **Clear**, moving or disabling the cache, changing cache encryption and **Start over** empty the cache. Downloads survive, even after disconnecting a server.
+- Automatic updates replace changed movies. Metered connections only check file details. For subtitles, right-click and choose **Download again**.
 - **Discard update if the original is intact** works offline. **Recover file** saves a displaced file under another name.
-- Unconfirmed server renames block affected downloads. Leave files in place. Earlier removals without records stay unlisted.
-- Remove downloads before changing **Downloads folder**. **Remove them…** can delete the last copies from a previous vault.
+- Unconfirmed server renames block affected downloads. Leave files in place.

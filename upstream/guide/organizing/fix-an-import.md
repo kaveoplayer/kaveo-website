@@ -6,10 +6,10 @@ order: 40
 
 ## What it is for
 
-Kaveo does not guess. A file it cannot name waits under *Need you* in the import window, and nothing
+Files Kaveo cannot name wait under *Need you*. Nothing
 moves until you say where it belongs.
 
-![The import window with the Morevna episode ticked under Need you, Anime chosen in the Goes to bar, Morevna as the series and 1 as the Season, and Assign beside them](../images/organizing/fix-an-import-conflict.webp)
+![Morevna selected with Anime, Morevna and season 1 checked in the import bar](../images/organizing/fix-an-import-conflict.webp)
 
 ## How to use it
 
@@ -18,7 +18,10 @@ moves until you say where it belongs.
 2. Under **Goes to**, click one of your categories — or **Don't import**.
 3. Answer what it asks: a folder for your own videos (**New folder** suggests a name from the
    dates), or the series and the **Season** for episodes.
-4. Click **Assign**. The rows move to *Ready to import* and say where they will be filed.
+4. Check the destination, then click **Assign 1 file**. The button counts the files you tick.
+
+Kaveo keeps the checked destination for the next group. **Clear destination** lets you choose
+again without unticking files or changing earlier assignments.
 
 ## Good to know
 

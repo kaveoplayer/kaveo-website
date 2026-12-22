@@ -6,8 +6,8 @@ order: 50
 
 Kaveo gathers titles from folders and servers.
 
-- [Local folders](local-folders.md) — folders on this computer.
-- [Network folders](network-folders.md) — add a shared folder.
+- [Local folders](local-folders.md).
+- [Network folders](network-folders.md).
 - [When a network folder can't be reached](network-status.md) — and how to retry.
 - [Removing a network connection](network-remove.md) — and getting your history back.
 - [When the network drops](network-drops.md) — a server that stops answering while a title plays.
@@ -27,3 +27,4 @@ Kaveo gathers titles from folders and servers.
 - [An S3 bucket](network-s3.md) — with an access key.
 - [An FTP server](network-ftp.md) — FTPS or plain.
 - [Network cache](network-cache.md) — replays read less.
+- [Watching a season offline](network-downloads.md).
