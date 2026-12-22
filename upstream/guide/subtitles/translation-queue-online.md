@@ -6,9 +6,8 @@ order: 63
 
 ## What it is for
 
-When you translate a film, a season or a series, Kaveo can look for its subtitles on OpenSubtitles
-first. A subtitle already in your language costs nothing to download. English found online lets
-Kaveo translate an episode that has no English here.
+Kaveo can find subtitles for a film, season or series. Download subtitles in your
+language for free or use English subtitles from OpenSubtitles for translation.
 
 ## How to use it
 
@@ -16,7 +15,8 @@ Kaveo translate an episode that has no English here.
 2. Open **Subtitles…** as usual. The dialog says *Searching OpenSubtitles…* for a moment.
 3. If your language exists online, choose **Download them (no translation, no cost)** or
    **Translate anyway**.
-4. Open **Each episode** to change what a single episode gets.
+4. Open **Each episode** to change individual choices. If a row shows *No subtitles
+   to translate from*, choose an available download from its menu.
 5. Press **Translate**.
 
 ## Good to know
@@ -29,5 +29,5 @@ Kaveo translate an episode that has no English here.
   video, through the same release's English. If Kaveo cannot be sure, it marks it *sync uncertain*.
 - Lines the audio has and the downloaded English lacks are added from the speech transcriber's
   words before translating, and marked. Check them on the **All lines…** page.
-- Downloads count against your OpenSubtitles daily allowance; searching does not. When it runs out,
-  episodes that need a download wait and resume by themselves; the panel shows when.
+- Only downloads count toward your daily allowance. The panel shows when waiting
+  episodes will resume automatically.
