@@ -32,7 +32,7 @@ stay outside your library.
 
 - **Hardlink (keep original)** keeps your torrent client seeding, but only within one drive: others
   are skipped, not copied.
-- **Auto** pauses for [new local file conflicts](fix-an-import.md). It never overwrites files automatically.
+- **Auto** pauses for [new local file conflicts](fix-an-import.md). It resumes after your last choice.
   Unfinished downloads stay behind.
 - A file copied to another drive or a share is deleted here once checked beside the folder's
   [mark](../sources/folder-mark.md).

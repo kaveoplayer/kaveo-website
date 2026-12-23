@@ -16,11 +16,11 @@ Add films, series or music from a shared folder on a NAS or another computer.
 
 ![Find network servers and the manual connection choices](../images/sources/network-folders-chooser.webp)
 
-2. Click **Find network servers**. Check the address, port and protocol before selecting a result. For manual entry, choose **SMB**, **WebDAV**, [**SFTP**](network-sftp.md), [**FTP**](network-ftp.md) or [S3](network-s3.md).
+2. Click **Find network servers**. Check the address, port and protocol. From **Sources**, you can also select a [Jellyfin](jellyfin.md) result to open its sign-in form. For manual entry, choose **SMB**, **WebDAV**, [**SFTP**](network-sftp.md), [**FTP**](network-ftp.md) or [S3](network-s3.md).
 
 ![The connection fields and Test button](../images/sources/network-folders-form.webp)
 
-3. Enter the share or folder and any login details. Click **Test**. At **It works**, click **Next**.
+3. Edit the suggested name if needed. When available, choose **IP address** or **DNS name**. If your computer cannot resolve the name, switch back to the IP. Enter the share or folder and any login details. Click **Test**. At **It works**, click **Next**.
 
 ![The folders available on the share](../images/sources/network-folders-folder.webp)
 

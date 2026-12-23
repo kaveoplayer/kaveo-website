@@ -22,17 +22,17 @@ changing your selection or earlier assignments.
 
 ### When a name is taken
 
-If the destination file already exists, **Compare files** opens after you assign the file.
-**Auto** pauses for new local conflicts too.
-Check both paths, sizes, dates and whether the contents match.
+After assignment, **Compare files** shows both files, their locations and whether their
+contents match. **Auto** also pauses for new conflicts.
 
-- **Skip** leaves both files in place.
-- **Rename** keeps both and shows the new name.
-- **Overwrite…** replaces the library file after **Confirm overwrite** and **Import**.
+- **Skip** leaves both files in place. Auto remembers until either file changes.
+  For identical files, you can also skip all remaining identical pairs.
+- **Rename** keeps both files under separate names.
+- **Overwrite…** requires **Confirm overwrite**. Check both files first.
 
-**Cancel** returns to the list. Reassign a file to compare it again.
-**Import** applies your choices. **Later** discards them.
-Related files such as subtitles stay where they are.
+**Auto** resumes after the last choice. **Cancel** stops this automatic import.
+During manual import, **Cancel** returns to the list. **Import** applies your choices.
+Reassign a skipped file to compare it again.
 
 ## Good to know
 
