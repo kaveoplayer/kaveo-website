@@ -16,18 +16,18 @@ Add films, series or music from a shared folder on a NAS or another computer.
 
 ![Find network servers and the manual connection choices](../images/sources/network-folders-chooser.webp)
 
-2. Click **Find network servers**. Check the address, port and protocol. From **Sources**, you can also select a [Jellyfin](jellyfin.md) result to open its sign-in form. For manual entry, choose **SMB**, **WebDAV**, [**SFTP**](network-sftp.md), [**FTP**](network-ftp.md) or [S3](network-s3.md).
+2. Click **Find network servers** and check the result, including [Jellyfin](jellyfin.md). For manual entry choose **SMB**, **WebDAV**, [**SFTP**](network-sftp.md), [**FTP**](network-ftp.md) or [S3](network-s3.md).
 
 ![The connection fields and Test button](../images/sources/network-folders-form.webp)
 
-3. Edit the suggested name if needed. When available, choose **IP address** or **DNS name**. If your computer cannot resolve the name, switch back to the IP. Enter the share or folder and any login details. Click **Test**. At **It works**, click **Next**.
+3. Type or paste a **Full address** such as *smb://nas:445/Movies/Drama*, *nas/Movies/Drama* or *\\\\nas\\Movies\\Drama*. Without a scheme, Kaveo uses the selected protocol. Windows paths select SMB. Leave the port blank for its default. Editing **Server** or **Shared folder name** updates the address. Enter credentials separately. Leave **Windows domain (optional)** blank for a local NAS account. Click **Test**, then **Next**.
 
 ![The folders available on the share](../images/sources/network-folders-folder.webp)
 
-4. Open your folder and click **Next**. Choose a category or **A new category**, then click **Add folder**.
+4. Check the folder. For the entire share, go up to *Movies*. Click **Next**. Choose a category or **A new category**, then click **Add folder**.
 
 ## Good to know
 
-- Results are temporary. A familiar name does not prove identity. **Stop searching** leaves manual entry available. HTTP sends data without encryption.
+- Mouse Back returns one step. Results are temporary. A familiar name does not prove identity. **Stop searching** leaves manual entry available. HTTP sends data without encryption.
 - Nothing is saved before **Add folder**. The password stays in your password store. **Same server** preserves your history when the address changes.
 - Check [folder status](network-status.md) after restarting. For an unidentified server, click **Retry** on a trusted network to resume scans.

@@ -13,7 +13,7 @@ Add a folder on a server you reach with SSH — a NAS, a computer, a rented serv
 
 ## How to use it
 
-1. In **Add a network folder**, pick **SFTP**, then fill in **Server** and **User name**. Leave
+1. In **Add a network folder**, pick **SFTP**, paste *sftp://nas/~/media* in **Full address** and enter **User name**. Leave
    **Folder on the server** empty for your home folder, or type one such as */srv/media*.
 2. Under **Sign in with**, pick **Password**, **Key file** (its file, and its passphrase if it has
    one) or **SSH agent**.

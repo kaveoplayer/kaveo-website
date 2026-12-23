@@ -13,7 +13,7 @@ Add a folder on an FTP server — a NAS, a router's disk, a hosting account — 
 
 ## How to use it
 
-1. In **Add a network folder**, pick **FTP**, then fill in **Server**, **User name** and
+1. In **Add a network folder**, pick **FTP**, paste *ftp://nas/media* in **Full address**, then enter **User name** and
    **Password**. Leave **User name** empty to sign in as anonymous.
 2. Under **Security**, keep **Encrypted (FTPS)** if your server offers it.
 3. Click **Test**. The first time, compare the certificate's fingerprint with your server's, then

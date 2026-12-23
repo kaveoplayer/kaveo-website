@@ -12,27 +12,28 @@ Resolve files under *Need you* before importing.
 
 ## How to use it
 
-1. Select files with **Shift**+click or click a date to select that day.
+1. **Shift**+click files or select a whole date.
 2. Under **Goes to**, choose a category or **Don't import**.
-3. Pick a folder for personal videos (**New folder** suggests a date), or a series and **Season** for episodes.
-4. Check the destination, then click **Assign 1 file**. The button counts the files you tick.
+3. Pick a personal folder (**New folder** suggests a date) or a series and **Season**.
+4. Check the destination. Click **Assign 1 file** (the count updates).
 
-Kaveo keeps the destination for the next group. **Clear destination** resets it without
-changing your selection or earlier assignments.
+**Clear destination** resets the suggested destination without changing earlier assignments.
 
 ### When a name is taken
 
-After assignment, **Compare files** shows both files, their locations and whether their
-contents match. **Auto** also pauses for new conflicts.
+**Compare files** opens after assignment. Hover over shortened names for full paths.
+**Auto** groups conflicts after scanning all queued folders.
 
-- **Skip** leaves both files in place. Auto remembers until either file changes.
-  For identical files, you can also skip all remaining identical pairs.
-- **Rename** keeps both files under separate names.
-- **Overwrite…** requires **Confirm overwrite**. Check both files first.
+- **Skip** keeps both files in place. Auto remembers until either changes.
+- **Rename** keeps both. Hover for the new name.
+- **Overwrite…** requires **Confirm overwrite**.
 
-**Auto** resumes after the last choice. **Cancel** stops this automatic import.
-During manual import, **Cancel** returns to the list. **Import** applies your choices.
-Reassign a skipped file to compare it again.
+Tick **Apply to all identical files** or **Apply to all files with different contents**
+to repeat an action within this review. **Confirm multiple overwrites** affects up to
+the number shown.
+
+**Auto** resumes after your last choice. **Cancel** stops Auto or returns to the manual list.
+**Import** applies manual choices. Reassign skipped files to compare again.
 
 ## Good to know
 
