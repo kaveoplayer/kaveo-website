@@ -16,12 +16,11 @@ stay outside your library.
 ### Add an import folder
 
 1. In **Settings › Library › Folders**, under **Import folders**, click **Add import folder…**.
-2. On its card, choose **Move** or **Hardlink (keep original)** and where the files go:
-   **By content type**, or one category. A category with several folders adds **Folder**: pick
-   one, on a share too, or leave **Default**.
-3. To import in the background, turn on **Auto** and click **Save**.
+2. Choose **Move** or **Hardlink (keep original)** and a destination,
+   **By content type**, or one category. For multiple folders, select a **Folder** (including shares) or keep **Default**.
+3. For background imports, enable **Auto** and click **Save**.
 
-### Import what is in it
+### Preview and import
 
 ![The import window: one file under Need you and two under Ready to import, each with a still, its size, its date and where it will be filed, the Goes to bar below them, and Later and Import 2 at the foot](../images/organizing/download-folders-preview.webp)
 
@@ -39,6 +38,6 @@ stay outside your library.
   [mark](../sources/folder-mark.md).
 - Kaveo explains why a folder is unavailable.
 - If your **Folder** leaves the category, **Auto** waits and says so. **Import…** shows **Default**.
-- **Later** or **Esc** discards your choices without moving files. Click **Import…** again
-  to rescan the folder for unresolved files.
-- A file Kaveo cannot identify stays behind. A message offers **Review…** or **Don't ask again**.
+- **Later** or **Esc** discards your choices without moving files. Click **Import…** to rescan unresolved files.
+- A file Kaveo cannot identify stays behind. Choose **Review…** or **Don't ask again**.
+  If busy, retry **Review…** after import finishes. Your manual **Move** or **Hardlink (keep original)** choice stays selected.

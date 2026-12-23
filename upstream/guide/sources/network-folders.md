@@ -1,40 +1,33 @@
 ---
 title: Network folders
-description: Add a shared folder on a NAS or another computer (SMB, WebDAV, SFTP, FTP or an S3 bucket) to a category.
+description: Find a server or add a shared folder to a category by hand.
 order: 15
 ---
 
 ## What it is for
 
-Kaveo shows the films, series and music of a shared folder on your network in one of your
-categories.
+Add films, series or music from a shared folder on a NAS or another computer.
 
-![The Network folders section of the Sources page: Living room NAS, Online, with Films in Movies holding 2 titles and Series in Series holding 1](../images/sources/network-folders-card.webp)
+![A saved connection with two folders in the library](../images/sources/network-folders-card.webp)
 
 ## How to use it
 
-![The Add a network folder dialog at its connection step: Name, Server, Port, Share, User name, Password and Domain, then Test, with Next waiting for a Test that passes](../images/sources/network-folders-form.webp)
+1. Open **Sources** and click **Connect a server**. In an empty library you can also choose **Add a network folder**.
 
-1. Click **Sources**, then **Connect a server** and **SMB**, **WebDAV**,
-   [**SFTP**](network-sftp.md) or [**FTP**](network-ftp.md) — or, with an empty library, click
-   **Add a network folder**.
-2. Fill in **Server**, **Share** (or **Folder on the server**), **User name** and **Password**,
-   click **Test**, and answer if Kaveo asks to trust something. At **It works**, click **Next**.
-3. Open your folder (**Up one folder** goes back), then click **Next**.
-4. Pick a category, or **A new category** and its name, and click **Add folder**.
+![Find network servers and the manual connection choices](../images/sources/network-folders-chooser.webp)
 
-![The folder step of the same dialog: the share's address, Up one folder, and its folders Films and Series](../images/sources/network-folders-folder.webp)
+2. Click **Find network servers**. Check the address, port and protocol before selecting a result. For manual entry, choose **SMB**, **WebDAV**, [**SFTP**](network-sftp.md), [**FTP**](network-ftp.md) or [S3](network-s3.md).
+
+![The connection fields and Test button](../images/sources/network-folders-form.webp)
+
+3. Enter the share or folder and any login details. Click **Test**. At **It works**, click **Next**.
+
+![The folders available on the share](../images/sources/network-folders-folder.webp)
+
+4. Open your folder and click **Next**. Choose a category or **A new category**, then click **Add folder**.
 
 ## Good to know
 
-- Kaveo reads it when added and at each start: films with poster, NFO, subtitles and trailer;
-  albums with tags and covers (metered: after **Read tags**); lyrics as a track plays;
-  **Personal** photos and videos; **Podcasts** shows on their page;
-  [discs](disc-images.md).
-- The folder's chip and category row say how the scan went, or why it was **not reached** (see
-  *When a network folder can't be reached*). One that answers empty keeps its titles until you
-  choose, under **Empty folder…**.
-- A title played from one, or from [its address](network-address.md), is kept in **Recently
-  played** and resumes where you stopped; the next episode follows.
-- The password stays in your password store; nothing is saved before **Add folder**.
-- A new server address asks whether it is the same server; **Same server** keeps where you stopped.
+- Results are temporary. A familiar name does not prove identity. **Stop searching** leaves manual entry available. HTTP sends data without encryption.
+- Nothing is saved before **Add folder**. The password stays in your password store. **Same server** preserves your history when the address changes.
+- Check [folder status](network-status.md) after restarting. For an unidentified server, click **Retry** on a trusted network to resume scans.

@@ -8,7 +8,7 @@ order: 40
 
 Resolve files under *Need you* before importing.
 
-![Morevna selected with Anime, Morevna and season 1 checked in the import bar](../images/organizing/fix-an-import-conflict.webp)
+![Check marks beside Anime and Morevna, with season 1 in the destination summary](../images/organizing/fix-an-import-conflict.webp)
 
 ## How to use it
 

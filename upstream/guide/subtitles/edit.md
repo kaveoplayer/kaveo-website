@@ -20,16 +20,16 @@ Fix a subtitle's timing or words against the film, or write a new one.
    to the frame on screen. **↑** and **↓** move between lines.
 3. Click in the line's box to change its words — **Shift+Enter** starts a new line — then press
    **Enter** or click outside it.
-4. Click **All lines…** to correct lines in a list.
+4. Click **All lines…** to correct lines in a list. **Put in time order** sorts the lines.
+   **Undo** restores their previous order.
 5. Or choose **Write one from nothing…** in **Subtitles** › **Tools** to start with one empty line.
 
 ## Good to know
 
-- A track inside the video has to be extracted first — see [Loading subtitles](load.md).
-- Kaveo keeps your changes as you go; other players see them once you save the subtitle — see
-  [Saving a subtitle](save.md).
-- While the panel is open, the playback bar is its top row. Drag the panel's top edge for more lines
-  or more picture.
+- [Extract embedded tracks](load.md) before editing.
+- [Save](save.md) to share changes with other players.
+- If **Back** cannot save your edits, choose **Keep editing** to retry or **Discard** to leave.
+- Drag the panel’s top edge to resize it. The playback bar stays at the top.
 - On the **All lines…** page, a line added from the audio has its times in colour, and **Only lines
   from the audio** shows just those.
 - To remove a subtitle Kaveo keeps, click its bin under **Beside the video**; Kaveo asks first. A file

@@ -12,7 +12,7 @@ order: 100
 
 ## How to use it
 
-1. **Editing settings of** picks the screen; **Create a profile for this display**, **Copy values from** and **Delete profile** manage them.
+1. **Editing settings of** picks the screen. Your choice stays selected when you move the window. **Create a profile for this display**, **Copy values from** and **Delete profile** manage them.
 2. **HDR output** holds **Output**: **HDR output**, **Use HDR on SDR content** — off: only an HDR
    film switches the screen ([HDR output](../watching/hdr.md)) — **Display peak** and **Disc
    subtitle brightness in HDR**; then

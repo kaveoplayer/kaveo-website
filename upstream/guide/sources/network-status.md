@@ -6,8 +6,7 @@ order: 17
 
 ## What it is for
 
-Each network connection says whether Kaveo can reach it, so a server that is off or unplugged is
-named rather than leaving titles that do not play.
+Check the status of a shared folder and bring its titles up to date.
 
 ![A network folder's card reading Unreachable, its folder not reached, and the reason shown on hover: no file sharing service is listening on that port](../images/sources/network-status-hover.webp)
 
@@ -15,7 +14,8 @@ named rather than leaving titles that do not play.
 
 1. Click **Sources**: each connection's card shows **Online**, **Unreachable**, **Sign-in
    refused** or **Needs your answer**, with the reason on hover.
-2. Click **Test** on the card to ask the server now.
+2. If you see **Choose Retry to scan**, Kaveo cannot verify the server’s identity.
+   Choose **Retry** only on a trusted network. **Test** checks the connection.
 3. Once the server is back, click **Retry** on the card to read its folders again.
 
 ## Good to know
@@ -25,8 +25,9 @@ named rather than leaving titles that do not play.
   encryption…** for a plain connection you have not accepted yet). The line leaves as soon as the
   folder answers.
 - Its titles stay in the library, marked *last seen*, until a scan reads the folder again.
-- Above the library, each connection has its own source button beside **Local**, to show only its
-  titles.
+- SMB shares can report changes directly. Kaveo checks other folders such as WebDAV
+  about once a minute. Automatic refresh pauses while you play from that connection
+  and stays off on metered connections.
 - A queued [subtitle translation](../subtitles/translation-queue.md) of one of its episodes waits,
   and says why in the queue, while the folder can't be reached, its connection is metered, or a
   title from it is open in the player.

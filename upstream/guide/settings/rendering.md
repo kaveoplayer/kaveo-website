@@ -9,7 +9,7 @@ order: 110
 **Settings › Rendering** is the machinery under a film rather than its look: which decoder opens it,
 and how finished frames reach the screen.
 
-![Settings shown on the Rendering section: the rail listing all sixteen sections with Rendering selected last under Video & display, and beside it the line Changes apply live — some briefly reload the video, then Decode — Decoder on Hardware (NVDEC/…), Strict decoding off, and Zero-copy decode off with its note that it falls back automatically when unavailable — then Presentation — Frame mixer on Oversample (smooth) and Vertical sync on Auto — then Queues: Decode prefetch depth 8 frames, Present lookahead 8 frames, Upscaler ring 0 frames and Frames in flight 1 frame.](../images/settings/rendering.webp)
+![Settings shown on the Rendering section: Rendering selected in the Video & display group, and beside it the line Changes apply live — some briefly reload the video, then Decode — Decoder on Hardware (NVDEC/…), Strict decoding off, and Zero-copy decode off with its note that it falls back automatically when unavailable — then Presentation — Frame mixer on Oversample (smooth) and Vertical sync on Auto — then Queues: Decode prefetch depth 8 frames, Present lookahead 8 frames, Upscaler ring 0 frames and Frames in flight 1 frame.](../images/settings/rendering.webp)
 
 ## How to use it
 
@@ -29,4 +29,5 @@ and how finished frames reach the screen.
   and the switch still shows whatever you set.
 - Under **Queues** are four expert settings, in frames, for how far ahead Kaveo decodes and
   presents; on Windows **Presentation** has one row more, **Exclusive fullscreen** (experimental).
-- Every row waits for **Save**; a change made while a film plays reopens it where you were.
+- While a film plays, Kaveo previews a decoder change by reopening the film where you were.
+  Click **Save** to keep the change without repeating the preview.
