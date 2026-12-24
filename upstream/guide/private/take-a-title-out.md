@@ -15,7 +15,7 @@ and stops being private.
    and choose **Take out of the vault…**.
 2. Check the folder the dialog shows — it is where the file came from — or click **Change folder…**
    to put it somewhere else.
-3. Click **Take out**. The top bar shows how far it has got, and a close button beside it stops it.
+3. Click **Take out**. Open **Activity** › **Other** to see progress or use the close button to stop it.
 
 ## Good to know
 

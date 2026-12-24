@@ -21,7 +21,7 @@ Hide a film or episode on the server and keep an encrypted copy for offline view
 
 3. If you downloaded the film and chose **The network folder**, leave **Keep it on this device,
    encrypted** selected for offline viewing. **Remove it from this device** deletes the download.
-4. Click **Move to vault**. Follow progress in the top bar. If prompted, choose **Wait for the
+4. Click **Move to vault**. Follow progress in **Activity** › **Other**. If prompted, choose **Wait for the
    downloads folder** or **Retry** to keep your copy. **Continue without a local copy** deletes
    the download once the vault copy is checked.
 

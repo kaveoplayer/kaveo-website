@@ -16,7 +16,7 @@ a season or a series against its own video and fixes what is off.
 2. To choose what each episode is compared with, open **Reference: automatic for every episode**
    and pick a track per episode, or **Use this choice for the whole series**.
 3. Click **Resync**. Do it again on another series to queue that one too.
-4. Follow it in the subtitle queue's panel, from the badge in the top bar.
+4. Follow it in the subtitle queue's panel, from **Activity** › **Translations**.
 
 ## Good to know
 

@@ -14,7 +14,7 @@ Keep a film, episode or whole series on this computer so you can watch it withou
 
 1. While connected, open the series details. Click the download arrow beside the season, or open **⋯** and choose **Keep on this device**.
 2. Check the number of titles, then click **Keep**.
-3. Before disconnecting, reopen the season menu. Check that the number kept matches the number of episodes you want.
+3. Follow progress in [Activity](../getting-started/activity.md). Before disconnecting, reopen the season menu. Check that the number kept matches the number of episodes you want.
 4. Open the series and click **Play**, or select an episode.
 
 ## Good to know

@@ -21,7 +21,8 @@ Resolve files under *Need you* before importing.
 
 ### When a name is taken
 
-**Compare files** opens after assignment. Hover over shortened names for full paths.
+**Compare files** opens after assignment. On narrow screens, the incoming file
+appears above the existing one. Hover over shortened names for full paths.
 **Auto** groups conflicts after scanning all queued folders.
 
 - **Skip** keeps both files in place. Auto remembers until either changes.

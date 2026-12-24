@@ -21,7 +21,7 @@ this computer.
 
 ![The dialog asking to take a file out of the vault, Back to Living room NAS chosen beside A folder on this computer, a note on its name, and Cancel beside Take out](../images/private/take-a-network-title-out-dialog.webp)
 
-3. Click **Take out**. The top bar shows how far it has got.
+3. Click **Take out**. Open **Activity** › **Other** to see progress.
 
 ## Good to know
 

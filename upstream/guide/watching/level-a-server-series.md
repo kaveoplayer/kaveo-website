@@ -14,7 +14,7 @@ volume between one episode and the next.
 1. Open the menu of a series, a season or an episode on your server and choose **Level the volume…**.
 2. Keep **All languages**, or click **Choose** and tick the audio languages to level.
 3. For a series, turn on **Measure new episodes too** to level the episodes the server adds later.
-4. Click **Level the volume**. Episodes are measured while nothing plays; a badge at the top counts them.
+4. Click **Level the volume**. Episodes are measured while nothing plays. Choose **Activity** › **Other** › **Levelling details…** to see progress.
 5. **Levelling details…** shows each episode's gain, or why it has none, and **Retry** for a failed one.
 
 ## Good to know
