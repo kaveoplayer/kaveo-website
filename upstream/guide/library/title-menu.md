@@ -9,7 +9,7 @@ order: 20
 Right-click a card for the everyday actions on a title — play, tag, or manage its file — without
 opening its page.
 
-![A card's right-click menu: Play, Details, list and tag actions, Correct match, Write metadata beside the file, Subtitles, file actions including Exclude from library, and Delete file from disk](../images/library/title-menu-menu.webp)
+![A card's right-click menu: Play, Details, list and tag actions, Versions, Correct match, Write metadata beside the file, Subtitles, file actions including Exclude from library, and Delete file from disk](../images/library/title-menu-menu.webp)
 
 ## How to use it
 
@@ -24,8 +24,8 @@ opening its page.
 
 ## Good to know
 
-- An episode's own actions are on its row on the series page, not on the series card's menu. The
-  row opens it from anywhere on it, its picture and text included.
+- In **Versions**, [join or separate copies](group-versions.md) of a film or series.
+- Right-click anywhere on an episode’s row for its own actions.
 - On a series card, **Mark as watched** marks every episode.
 - Once they are all watched, the entry reads **Mark as not watched** and clears them all.
 - For a title on your Jellyfin server, **Mark as watched** also marks it on the server, so your other

@@ -6,26 +6,19 @@ order: 18
 
 ## What it is for
 
-Removing a connection takes its folders out of your library without forgetting where you stopped,
-what you watched or your history on it.
+Remove a connection and its folders from the library while keeping your history and playback positions.
 
-![The question Remove asks: the folders that leave the library, what is kept, and Cancel or Remove](../images/sources/network-remove-dialog.webp)
+![The removal prompt lists folders leaving the library and explains what Kaveo keeps](../images/sources/network-remove-dialog.webp)
 
 ## How to use it
 
-1. Click **Sources**, then **Remove** on the connection's card.
-2. Read which folders leave the library, and click **Remove**.
-3. To bring it back, add a connection to the same server and share again, click **Test**, then
-   **Save**.
-4. Answer **Re-attach** when Kaveo asks whether it is the server you removed.
+1. Open **Sources** and click **Remove** on the connection’s card. If Kaveo asks, unlock the vault first.
+2. Check which folders will leave the library, then click **Remove**. Kaveo deletes the saved password and leaves files on the server untouched.
+3. To reconnect, [add the same server and share](network-folders.md). Click **Test**, then **Next**, assign a folder and click **Review**.
+4. When you confirm your choices, Kaveo asks whether this is the server you removed. Choose **Re-attach** to recover its folders and history.
 
 ## Good to know
 
-- **Re-attach** also puts its folders back in their categories. **Start fresh** adds it as a new
-  connection.
-- Its password is deleted from your computer's password store; nothing on the server is touched.
-- With a vault set up and locked, Kaveo asks you to unlock it first.
-- If a move into the vault on that server was cut short, its unfinished copy and its key are kept;
-  **Re-attach** lets Kaveo settle it.
-- A title kept in the vault on this computer stays there, with its own card while the vault is
-  unlocked.
+- **Start fresh** adds a new connection without restoring the previous folders or history.
+- If a move into the server’s vault was interrupted, Kaveo keeps the unfinished copy and its key. **Re-attach** lets Kaveo resolve it.
+- Titles in the vault on this computer keep their own cards while the vault is unlocked.

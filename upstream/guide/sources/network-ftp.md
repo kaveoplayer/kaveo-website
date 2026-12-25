@@ -6,26 +6,19 @@ order: 33
 
 ## What it is for
 
-Add a folder on an FTP server — a NAS, a router's disk, a hosting account — as a
-[network folder](network-folders.md).
+Connect to an FTP server and check which files Kaveo can write there.
 
-![The Add a network folder dialog for an FTP server: Security Encrypted (FTPS), Folder on the server /media, and after Test It works, with What this server allows saying that the server does not refuse a name already taken](../images/sources/network-ftp-passed.webp)
+![Verification shows the FTP test results and a warning about overwriting existing files](../images/sources/network-ftp-passed.webp)
 
 ## How to use it
 
-1. In **Add a network folder**, pick **FTP**, paste *ftp://nas/media* in **Full address**, then enter **User name** and
-   **Password**. Leave **User name** empty to sign in as anonymous.
+1. In **Sources**, click **Connect a server**, then **FTP**. Paste *ftp://nas/media* in **Full address** and enter **User name** and **Password**. Leave **User name** empty for anonymous access.
 2. Under **Security**, keep **Encrypted (FTPS)** if your server offers it.
-3. Click **Test**. The first time, compare the certificate's fingerprint with your server's, then
-   click **Pin this certificate**. With **Plain FTP**, click **Connect without encryption** instead.
+3. Click **Test**. Under **Verification**, compare the certificate fingerprint with your server’s. Only if they match, click **Pin this certificate**. For **Plain FTP**, Kaveo asks whether to **Connect without encryption** instead.
+4. Check **What this server allows**, then click **Next** to [choose folders and review your choices](network-folders.md).
 
 ## Good to know
 
-- With **Plain FTP**, the password and every file travel unencrypted; the card says so. Until you
-  accept that, the card says **Needs your answer**, with **Connect without encryption…**.
-- Under *What this server allows*, a server that does not refuse a name already taken is said:
-  Kaveo looks before writing, and asks before replacing a file.
-- A server that gives no file time cannot prove a clip unchanged while Kaveo reads it: the
-  editor still plays and previews a clip there, but does not save an edited copy of it, and says
-  why.
-- Addresses starting with ftps:// are not supported yet: use ftp://.
+- Use *ftp://* even for encrypted connections. Kaveo does not support *ftps://*. **Plain FTP** sends your password and files unencrypted.
+- If the server accepts duplicate names, avoid writing the same file from two programs at once. One could overwrite the other.
+- If the server supplies no modification times, the editor can preview a clip but cannot save an edited copy there.

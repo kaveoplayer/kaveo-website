@@ -1,14 +1,14 @@
 ---
 title: Network folders
-description: Find a server or add a shared folder to a category by hand.
+description: Connect to a server once, assign folders to categories and review them before scanning.
 order: 15
 ---
 
 ## What it is for
 
-Use one NAS connection for multiple categories.
+Connect to a NAS once and choose which folders to scan together.
 
-![A saved connection with two folders in the library](../images/sources/network-folders-card.webp)
+![One saved connection with two folders in the library](../images/sources/network-folders-card.webp)
 
 ## How to use it
 
@@ -16,20 +16,21 @@ Use one NAS connection for multiple categories.
 
 ![Find network servers and the manual connection choices](../images/sources/network-folders-chooser.webp)
 
-2. Click **Find network servers** and check the result, including [Jellyfin](jellyfin.md). For manual entry choose **SMB**, **WebDAV**, [**SFTP**](network-sftp.md), [**FTP**](network-ftp.md) or [S3](network-s3.md).
+2. Click **Find network servers** to discover shares and [Jellyfin](jellyfin.md) servers. Verify the address. For manual entry, choose **SMB**, **WebDAV**, [**SFTP**](network-sftp.md), [**FTP**](network-ftp.md) or [**S3**](network-s3.md).
+3. For SMB, paste *smb://nas/data/media* in **Full address**. Enter credentials separately. Click **Test**, check the results under **Verification**, then click **Next**.
 
-![The connection fields and individual checks after a successful Test](../images/sources/network-folders-form.webp)
+![Individual checks after a successful connection test](../images/sources/network-folders-form.webp)
 
-3. Paste *smb://nas/data/media* in **Full address**. **Server** becomes *nas* and **Shared folder path** becomes *data/media*. Enter credentials separately. Leave **Windows domain (optional)** blank for local accounts. Click **Test**. Scroll to review the checks after *It works*, then click **Next**.
+4. Click **+** to assign a category or name **A new category**. Arrows continue from the hovered row. **Enter** selects, **Esc** cancels. Click ✓ to edit.
 
-![The folders available on the share](../images/sources/network-folders-folder.webp)
+![The assignment menu with categories and other uses for Films](../images/sources/network-folders-folder.webp)
 
-4. Open *Films*, click **Choose this folder** and select the movies category.
-5. Check **Choose another folder on this server after adding this one** and click **Add folder**. Open *Series*, click **Add this folder…** and select the series category. Leave the box unchecked on the last folder.
-6. To add more later, click **Browse** on the saved connection.
+5. In **Review**, use **Edit** beside the server or an assignment, or click **Back** to add folders. Save with **Confirm and scan** or, without categories, **Confirm**.
+
+![Two category assignments ready to review before saving](../images/sources/network-folders-review.webp)
 
 ## Good to know
 
-- Mouse Back returns one step. Results are temporary. A familiar name does not prove identity. **Stop searching** leaves manual entry available. HTTP sends data without encryption.
-- Nothing is saved before **Add folder**. The password stays in your password store. **Same server** preserves your history when the address changes.
-- Check [folder status](network-status.md) after restarting. For an unidentified server, click **Retry** on a trusted network to resume scans.
+- Scroll each pane independently. Hover over the path for the full address. The up arrow opens the parent and is disabled at the root. Click the share to return there. **Find a folder here** filters this level. **Choose this folder** assigns it.
+- Only category folders are scanned. **Downloads** opens files from **Sources**. To import them, mount the share on your computer and [add the folder to Import folders](../organizing/download-folders.md). **Vault** applies only to files you make private later. **Podcast downloads** changes the destination for new episodes.
+- A familiar name does not prove identity. HTTP sends data unencrypted. After restarting, click [**Retry**](network-status.md) only on a trusted network.

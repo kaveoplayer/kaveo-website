@@ -12,7 +12,7 @@ Open **Activity** in the top bar to see what Kaveo is doing. The number counts g
 
 ## How to use it
 
-1. Choose **Downloads**, **Translations** or **Other** to narrow the list.
+1. Choose **Downloads**, **Translations** or **Other** to narrow the list. A checkmark identifies the active filter.
 2. Expand a series’ queue to see which episodes are waiting. For a transfer from a network folder, use **Pause download** or **Resume download** when available.
 3. Choose **Show all activity** for the full page. Use the back arrow or **Esc** to return.
 4. Under **Translations**, choose **Resume queue** or **Pause**. On the full page, move a series with the arrows or retry a failed episode. **Manage queue** opens the [detailed list](../subtitles/translation-queue-panel.md).

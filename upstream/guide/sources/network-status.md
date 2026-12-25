@@ -14,7 +14,7 @@ Check the status of a shared folder and bring its titles up to date.
 
 1. Click **Sources**: each connection's card shows **Online**, **Unreachable**, **Sign-in
    refused** or **Needs your answer**, with the reason on hover.
-2. If you see **Choose Retry to scan**, Kaveo cannot verify the server’s identity.
+2. Hover over a **Pending** folder for details and its last known timestamp.
    Choose **Retry** only on a trusted network. **Test** checks the connection.
 3. Once the server is back, click **Retry** on the card to read its folders again.
 

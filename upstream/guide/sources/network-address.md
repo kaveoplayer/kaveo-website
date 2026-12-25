@@ -6,25 +6,17 @@ order: 19
 
 ## What it is for
 
-Open a file on your network by its address — the one a file manager shows for a shared folder —
-without looking for it in your library.
+Play a network file by its address without looking for it in your library.
 
 ## How to use it
 
-1. Start Kaveo with the address from the [command line](../command-line.md).
-
-2. If one of your [network folders](network-folders.md) is on that server, signed in as the user in
-   the address (if it names one), the file plays and resumes where you stopped.
-3. If none is, **Add a network folder** opens with the server, port, share, user name and folder
-   filled in. Type the password, click **Test**, then **Next**: the file's folder is shown first.
+1. Start Kaveo with an SMB, WebDAV, SFTP or FTP address from the [command line](../command-line.md). If Kaveo is already open, it uses that window.
+2. If a [saved connection](network-folders.md) reaches the file as the user in the address, playback resumes where you stopped.
+3. Otherwise, **Add a network folder** opens with the connection details filled in. Enter your password and click **Test**.
+4. Check the results under **Verification** and click **Next**. The file’s folder opens first. To keep it, click **Choose this folder**, select a category, then click **Review** and **Confirm and scan**.
 
 ## Good to know
 
-- SMB, WebDAV, SFTP and FTP addresses work. In an SFTP or FTP address, a path after *~* starts at
-  the folder you sign in to; any other starts at the server's top folder.
-- An address that names a folder, or a file Kaveo can't play, opens [the browser](network-browse.md)
-  there.
-- A password written in the address is never kept: the form asks for it.
-- With Kaveo already open, the address plays in that window.
-- Full screen applies when the file plays; other options given with an address, such as looping
-  or queueing, are ignored.
+- If the address points to a folder or a file Kaveo cannot play, it opens [the browser](network-browse.md) there.
+- Kaveo never keeps a password from the address. For SFTP and FTP, a path after *~* starts in your home folder. Other paths start at the server’s root.
+- Full screen applies when the file plays. Other playback options such as looping are ignored.

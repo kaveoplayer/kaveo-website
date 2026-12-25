@@ -25,4 +25,5 @@ server, and **Metered** keeps it from reading files you did not ask for.
   ![A series card's menu with Delete folder turned off and, under it, the sentence naming the read-only switch](../images/sources/network-options-refused.webp)
 - With **Metered** on, Kaveo still lists the folders, but covers and tags wait until you click
   **Read tags** on the card. What you play is read as usual.
+- To assign more folders, click **Add folders**. Existing links appear under **Already linked**. Review the additions before confirming. Changing the server address requires a new **Test**.
 - A new connection starts with both off.

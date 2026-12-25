@@ -6,25 +6,20 @@ order: 32
 
 ## What it is for
 
-Add a bucket of an S3 storage service — your own server or a provider's — as a
-[network folder](network-folders.md).
+Use an access key to connect to a bucket on your own server or at an S3 provider.
+
+![Verification shows the S3 test results and the operations available in the bucket](../images/sources/network-s3-test.webp)
 
 ## How to use it
 
-![The Add a network folder dialog for an S3 bucket: Server 127.0.0.1, Port 9000, Bucket kaveo, Region us-east-1, Bucket name in the path on, the access key ID and its secret typed, and after Test It works with What this server allows: Everything Kaveo writes is offered](../images/sources/network-s3-test.webp)
-
-1. In **Add a network folder**, pick **S3**, then fill in **Server**, **Bucket** and **Region**.
-   Leave **Folder in the bucket** empty for the whole bucket.
-2. Type the **Access key ID** and the **Secret key**. For a temporary key, also type its **Session
-   token** and when it **Expires (UTC)**.
-3. Keep **Bucket name in the path (most servers; off for AWS)** on, unless your provider is AWS.
-4. Click **Test**. Under **What this server allows** it says which writes Kaveo offers in this
-   bucket, and why any is not offered.
+1. In **Sources**, click **Connect a server**, then **S3**. Fill in **Server**, **Bucket** and **Region**. Leave **Folder in the bucket** empty for the whole bucket.
+2. Enter the **Access key ID** and **Secret key**. For a temporary key, enter the **Session token** and **Expires (UTC)** too.
+3. Keep **Bucket name in the path (most servers; off for AWS)** on unless your provider is AWS.
+4. Click **Test**. Under **Verification**, check **What this server allows** to see which writes are available.
+5. Click **Next** to [choose folders and review your choices](network-folders.md).
 
 ## Good to know
 
-- To find out what the server checks, the Test writes a small file of its own in the folder and
-  removes it. If the key may not list the bucket, Kaveo writes nothing.
-- S3 cannot rename: a rename copies the file on the server, so a film can take minutes.
-- A connection is not metered unless you turn **Metered** on.
-- If the clock of this computer is wrong, the server refuses Kaveo: set the date and time.
+- The test writes and removes a small file before you confirm the connection. If the key cannot list the bucket, Kaveo writes nothing.
+- Renaming a file copies it on the server. A film can take minutes.
+- Check your computer’s clock if the server refuses the connection.
