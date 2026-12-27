@@ -6,24 +6,26 @@ order: 110
 
 ## What it is for
 
-A personal category holds your own photos and videos, from a phone or a camera, in the folders you
-already made — and those folders can hold other folders. They never appear on the home or among
-films and series.
+A personal category keeps photos and videos separate from films and series.
 
-![The Home videos category: its folders, each saying how many photos and videos it holds and when](../images/library/personal-videos-page.webp)
+![Home videos with counts for each subfolder](../images/library/personal-videos-page.webp)
 
 ## How to use it
 
-1. In **Settings › Library › Categories**, add a category, tick **Personal**, then **Add folder…**
-   and pick the folder of your photos and videos.
-2. Click the category at the top of the library: one folder opens straight onto its content, several
-   ask which first. The path above the page shows the folder you are in; click a step to go up to it.
-3. A folder shows its subfolders first, then its photos and videos, newest first. Click a video to
-   play it, or **Play all** — a [slideshow](slideshow.md) once the folder holds a photo.
-4. **Folders / All** switches between the tree and one flat list of every photo and video in the
-   place you are in. Kaveo remembers the choice for the category.
-5. **New folder** creates a subfolder on disk, not on a network folder.
-6. Click a photo to open it on its own — see [Viewing photos](view-photos.md).
+1. In **Settings › Library › Categories**, add a category, tick **Personal** and choose **Add folder…**.
+2. Open the category. Separately added folders have their own cards, even when nested.
+   Click a folder in the path to go back up.
+3. Totals include subfolders. **Play this folder** plays direct files only. Without subfolders,
+   choose **Play all**. Photos play as a [slideshow](slideshow.md).
+4. **All** groups photos and videos by day, including subfolders. **Folders** restores the tree.
+   Kaveo remembers the category’s view.
+5. Search here by name, folder, type or date. Try **video** or **2026-10**. Clear the field to
+   return. Choose **Oldest first** or adjust **Thumbnail size**.
+6. Right-click a local folder or subfolder to choose **Mark folder as adult** or **New folder**.
+   Check the parent name before creating a folder. You can continue browsing while Kaveo creates it.
+   Open **More** for available export and vault actions.
+7. Click a photo to [open it](view-photos.md).
+8. On Linux, [enhance several photos](enhance-photos.md) together.
 
 ![A folder's page: its subfolders, then its photos and videos in one grid, newest first](../images/library/personal-videos-folder.webp)
 

@@ -6,8 +6,7 @@ order: 30
 
 ## What it is for
 
-A subtitle made for another edit, such as a TV broadcast, can drift out of time. Line it up against a
-video track, or pin two lines by hand.
+Correct drifting subtitles with a reference track or two manual pins.
 
 ![Re-sync against, the first row of Tools, highlighted, with the video's own tracks listed beside it: ger, eng, spa, fre, ita, dut, pol, por, rus and vie, each marked subrip](../images/subtitles/sync-reference.webp)
 
@@ -15,15 +14,16 @@ video track, or pin two lines by hand.
 
 ### Line it up against a track
 
-1. With a subtitle file on screen, right-click the picture, open **Subtitles** › **Tools** and point
-   at **Re-sync against**.
-2. Pick any track, even a picture-based one.
+1. Select the subtitle file. Right-click the picture and choose **Subtitles** › **Tools** › **Re-sync against**.
+2. Pick a track with the right timing. A picture track such as PGS works for local files and
+   network folders. On Jellyfin, choose a text track.
 
 ### Read what it would change
 
 ![The proposal: Re-sync French (TV timing), Lined up against eng · subrip, Speed +4.27% · made for another frame rate, Lines moved 26, by +4.39 s to +25.65 s, Match 100%, with Cancel and Apply](../images/subtitles/sync-dialog.webp)
 
-1. Kaveo reads the whole video and shows what it would change.
+1. Kaveo shows what it would change. In a network folder this reads the whole video over
+   the network. Stay on the film until the proposal appears.
 2. Click **Apply** or **Cancel**.
 
 ### Pin two lines by hand
@@ -34,10 +34,8 @@ video track, or pin two lines by hand.
 
 ## Good to know
 
-- The subtitle you are syncing must be a file, so a track inside the video has to be extracted first
-  — see [Loading subtitles](load.md). The reference can be any track, including a picture-based one.
-- **Re-sync against** is missing on a video with no subtitle tracks; the pins work there. On a Jellyfin
-  title only a text track can be the reference.
-- **Apply** cannot be undone, and a high match only means the lines overlap the reference, not that
-  each one landed right. **Undo** reverses a speed fit while the editor stays open.
+- To correct an internal track, [extract it first](load.md).
+- If **Re-sync against** is unavailable, hover over it for the reason. Reopen the menu to
+  check for tracks again, or use the two pins.
+- **Apply** is permanent. A high match can still leave individual lines out of sync. **Undo** reverses a speed fit while the editor stays open.
 - To fix a whole season or series at once, see [Resyncing a whole series](resync-all.md).

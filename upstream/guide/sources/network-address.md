@@ -17,6 +17,7 @@ Play a network file by its address without looking for it in your library.
 
 ## Good to know
 
+- For SMB, Kaveo checks whether the server recognises the same file with different capitalisation. If it can confirm the match, the address and the browser share a resume position. Offline, use the exact name you downloaded.
 - If the address points to a folder or a file Kaveo cannot play, it opens [the browser](network-browse.md) there.
 - Kaveo never keeps a password from the address. For SFTP and FTP, a path after *~* starts in your home folder. Other paths start at the server’s root.
 - Full screen applies when the file plays. Other playback options such as looping are ignored.

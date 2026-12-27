@@ -29,7 +29,7 @@ only until you restart.
 ### Search
 
 1. Right-click the picture, open **Subtitles** and choose **Search online…**.
-2. To narrow the list, type into the *Filter by release, group, quality…* box.
+2. Scroll with the mouse wheel or use *Filter by release, group, quality…*.
 3. Click a result, then **Use this** — or double-click it. Kaveo downloads it, shows it and adds it
    under **Beside the video**.
 

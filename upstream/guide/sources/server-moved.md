@@ -18,8 +18,8 @@ keeps every category the server fed; it only needs the new address.
 3. Type the new address in **Server URL** and click **Try again**. Kaveo checks that it is the same
    server, and its titles come back.
 
-Connecting it again from **Connect a server** works too: Kaveo recognises the server, updates its
-address and keeps its categories.
+You can also use **Connect a server**. Sign in to the same account on the same server to keep
+your categories. The address alone cannot identify your library.
 
 ## Good to know
 
@@ -27,6 +27,6 @@ address and keeps its categories.
   *http://10.0.0.5:8096*.
 - If Kaveo suggests another address, selecting it fills **Server URL**. Check the address before
   retrying or signing in. Prefer HTTPS if you see a warning about sending credentials in cleartext.
-- A server listed twice, at its old and its new address, becomes one entry as soon as the new one
-  answers: its titles stop appearing twice, and a message says which address Kaveo kept.
+- If both addresses lead to the same server and account, Kaveo combines the entries and tells
+  you which address it kept. Different accounts stay separate.
 - *Checking…* on a card means Kaveo is still asking the server; a large library can take a minute.

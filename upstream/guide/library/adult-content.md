@@ -6,8 +6,8 @@ order: 60
 
 ## What it is for
 
-Hide titles tagged adult from every library screen — the rows, the grid, search and
-*Recently played* — without touching the files themselves.
+Hide adult titles from the library, search and *Recently played*. Clearing the cache
+keeps adult classifications.
 
 ![The Adult content group in Settings, with Show adult content on](../images/library/adult-content-settings.webp)
 
@@ -20,6 +20,6 @@ Hide titles tagged adult from every library screen — the rows, the grid, searc
 
 ## Good to know
 
-- Marking a series covers every episode; marking a folder covers everything inside it.
-- It is a visibility switch, not a lock — Settings stays reachable and nothing is encrypted.
-- To keep a title really private, move it into the [vault](../private/index.md).
+- Movies and series, including network titles, stay hidden until classified. After clearing the cache, some may disappear while Kaveo checks again. If a provider cannot classify a title, it stays hidden.
+- Your manual tag takes priority. A series mark covers every episode. Music and personal media still use manual marks.
+- Providers can make mistakes. Anyone can change Settings or open a file directly. For privacy, use the [vault](../private/index.md).

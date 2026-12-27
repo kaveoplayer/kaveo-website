@@ -6,14 +6,13 @@ order: 10
 
 ## What it is for
 
-Play a subtitle file beside the video, a track inside it, or a file on your Jellyfin server. A file you
-pick, or a track you extract, becomes your copy to sync, edit or translate.
+Choose embedded tracks, nearby files or Jellyfin subtitles. Extract a track to sync, edit or translate it.
 
 ![The Subtitles menu: Off, the video's own tracks with German playing and More (5), a French file under Beside the video, Load subtitle file…, then Timing, Second and Third subtitle, Search online… and Tools, numbered 1 to 5](../images/subtitles/load-menu.webp)
 
 1. **Off**.
 2. A track inside the video.
-3. A subtitle file beside it.
+3. A file beside the video. Its format appears on the right, such as **SRT** or **ASS**.
 4. **Load subtitle file…**.
 5. **Tools**, where *Extract from this file* is.
 
@@ -23,15 +22,15 @@ pick, or a track you extract, becomes your copy to sync, edit or translate.
    **In this file** (past five, under **More**) or a file under **Beside the video**.
 2. To add a file, click **Load subtitle file…**, or save one beside the video named like it:
    *Film (2016).ita.srt*. Many at once: [Importing](import.md).
-3. To extract a track, open **Tools** › **Extract from this file** and click it. Kaveo reads the
-   video (network: after playback), then lists it under **Beside the video**.
+3. Under **Tools** › **Extract from this file**, click each track you want. Kaveo queues them
+   and lists each result under **Beside the video**. You can keep watching, even on a network share.
 
 ## Good to know
 
-- A picture-based track, as on most Blu-rays, cannot be extracted: its row is greyed.
+- Reading picture tracks requires OCR.
 - Copies, translations too, say what they hold: *Italian — Forced*, *English — SDH*.
 - A picked file is listed once; saved as a new copy, your file returns marked *original*.
-- On a Jellyfin title, the server's files are under **Subtitle files on the server**: click one to play
-  it, or its bin to delete it. Copied one there: [New files on a server](../sources/server-scan.md).
+- Under **Subtitle files on the server**, click a Jellyfin file to play it during extraction,
+  or its bin to delete it. See [New files on a server](../sources/server-scan.md).
 - A private title plays only the tracks inside its video.
 - Broken accents (*Ã¨* for *è*): **Subtitles** › **Tools** › **Fix accented letters**.

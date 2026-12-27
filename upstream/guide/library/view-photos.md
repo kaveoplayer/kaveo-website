@@ -6,25 +6,26 @@ order: 115
 
 ## What it is for
 
-A click on a photo in one of your own folders opens it on its own, on black, with its name, its date
-and its place in the folder across the top.
+Open a photo and move the pointer to see its name, date and position.
 
-![A photo open on its own, with its name, date and place in the folder in the bar across the top](../images/library/view-photos-photo.webp)
+![A photo of colour bars centred on black with the viewer controls visible](../images/library/view-photos-photo.webp)
 
 ## How to use it
 
-1. Turn the mouse wheel to zoom toward the pointer, and drag to move around. The spot under the pointer stays put once the photo is larger than the window.
-2. Double-click to see the photo at its actual size, and again to fit it back.
-3. Press **→** or **←** to go through the folder, newest first. A video stops you: its picture shows, and nothing plays.
-4. Press **Enter** or click the video to play it. **Esc** in the player, or the end of the video, brings you back to it; in full screen, the first **Esc** only leaves full screen.
-5. Press **Esc**, or click the close button, to return to the folder.
+1. Scroll to zoom toward the pointer. Drag to move around.
+2. Double-click to switch between actual size and fit.
+3. Press **→** or **←** to browse the folder, newest first. Videos wait for you to start them.
+4. Click a video or press **Enter** to play. When it ends or you press **Esc**, you return to its picture. The first **Esc** leaves full screen.
+5. Press **Esc** or click close to return to the folder.
 
 ![A video in the viewer, showing its picture with a play mark and waiting to be played](../images/library/view-photos-video.webp)
 
 ## Good to know
 
-- Opening a photo stops a video that was still playing in the background.
+- The preview starts on **Automatic**. Kaveo remembers your choice and shares it with **Enhance…** on Linux when you [save a larger copy](enhance-photos.md).
+- Zoom in on a supported JPEG or RGB PNG up to Full HD and choose **Preview 2×**. **Automatic** uses **Lanczos (CPU)** for larger images. To try AI at Full HD, select **General 45% (GPU)** if installed. Compare with **Show original** and **Show enhanced**. AI can invent details. Your file stays unchanged.
+- Opening a photo stops background video.
 - A photo that cannot be shown says why, and keeps its place in the folder.
 - A photo opened [from outside Kaveo](../file-manager.md) steps through its folder by name;
   **Esc** goes to the library.
-- A Live Photo carries a **LIVE** badge. Hold **Space**, or press and hold the badge, to play its motion from the start, without sound; let go and the photo comes back. If the motion ends first, the photo comes back on its own.
+- Hold **Space** or the **LIVE** badge to play a Live Photo’s motion without sound. Release it to return to the photo. The photo also returns when the motion ends.

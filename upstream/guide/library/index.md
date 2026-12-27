@@ -28,7 +28,9 @@ Browse and organise titles from your folders and servers.
 - [Collections](collections.md) — group the films and series of one saga.
 - [Missing episodes](missing-episodes.md) — and what is coming.
 - [Metadata files](metadata-files.md) — the NFO files of other media tools.
-- [Your own photos and videos](personal-videos.md) — phone and camera shots, kept apart.
-- [Viewing photos](view-photos.md) — one at a time, zoomed in or not.
-- [Slideshow](slideshow.md) — a folder's photos and videos, one after another.
+- [Your own photos and videos](personal-videos.md) — camera shots.
+- [Viewing photos](view-photos.md) — browse and zoom.
+- [Enhancing photos](enhance-photos.md) — save larger copies.
+- [Installing photo models](photo-models.md) — local ONNX files.
+- [Slideshow](slideshow.md) — play a folder.
 - [Exporting your photos and videos](export-your-videos.md) — copied with their dates.

@@ -22,12 +22,11 @@ with its photo.
 
 ### A whole folder
 
-1. Open the folder's page and click **Export folder…**, or right-click the folder's card.
-2. Pick where to put it: Kaveo makes a folder with the same name there.
-
+1. Choose **More › Export folder…** or right-click the folder’s card and choose **Export folder…**.
+2. Pick a destination. Kaveo creates a folder with the same name.
 ## Good to know
 
-- The progress shows at the top; its cross stops, and what is copied stays.
+- Click the cross at the top to stop. Completed copies stay.
 - Nothing is ever replaced: a name already taken gets a number, and a copy already there is not made
   again, so exporting again after a stop adds only what is missing.
 - With a network folder in **Sources**, Kaveo asks first: **A folder on this computer…**, or one

@@ -14,8 +14,10 @@ Keep a film, episode or whole series on this computer so you can watch it withou
 
 1. While connected, open the series details. Click the download arrow beside the season, or open **⋯** and choose **Keep on this device**.
 2. Check the number of titles, then click **Keep**.
-3. Follow progress in [Activity](../getting-started/activity.md). Before disconnecting, reopen the season menu. Check that the number kept matches the number of episodes you want.
-4. Open the series and click **Play**, or select an episode.
+3. Follow progress in [Activity](../getting-started/activity.md). The download button shows how many episodes you have, for example **1/7**.
+4. Look for **Downloaded** beside the episode title before disconnecting. The stripe on the picture shows playback progress.
+
+![The Downloaded badge next to the saved episode](../images/sources/network-downloads-episode.webp)
 
 ## Good to know
 
