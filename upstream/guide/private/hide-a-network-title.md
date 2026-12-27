@@ -6,7 +6,7 @@ order: 21
 
 ## What it is for
 
-Hide a film or episode on the server and keep an encrypted copy for offline viewing.
+Hide a network title and keep an encrypted copy for offline viewing.
 
 ## How to use it
 
@@ -14,8 +14,7 @@ Hide a film or episode on the server and keep an encrypted copy for offline view
 
 ![A network film's card menu with Keep on this device and Move to vault…](../images/private/hide-a-network-title-menu.webp)
 
-2. Choose **This computer** to move the film here, or **The network folder** to encrypt it
-   on the server.
+2. Choose **This computer** to move it here or **The network folder** to encrypt it on the server.
 
 ![The dialog asking to move a network film into the vault, The network folder chosen, its cost said under the choice, the film's place, and Cancel beside Move to vault](../images/private/hide-a-network-title-dialog.webp)
 
@@ -27,6 +26,8 @@ Hide a film or episode on the server and keep an encrypted copy for offline view
 
 ## Good to know
 
+- If Kaveo reports a whole server copy, a missing original and an unsaved vault,
+  free space on this computer and leave the vault unlocked. Kaveo retries every 30 seconds.
 - Unlock the vault to play offline. To download a hidden title later, right-click its card and
   choose **Keep on this device**. Locking pauses the download until you unlock again.
 - If the original stays visible, choose **Remove from the server again** or **Keep it visible**.
