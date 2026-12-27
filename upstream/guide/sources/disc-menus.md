@@ -28,7 +28,8 @@ order: 23
 - Some Blu-rays show a chapter card near the bottom left after a jump. The bar and keys
   stay yours until you open **Disc menu**. The disc decides where the arrows move at
   the ends of a list.
-- Only the main film has chapters and resumes.
+- Only the main film has chapters and resumes. **Play the disc** opens the menus even if you
+  stopped partway through a film in a network folder.
 - The bar covers the whole film, even after resuming. You can seek back except in faded areas.
 - Java menus (most recent Blu-rays) need Java 8 to 23 and libbluray's BD-J file (Debian, Ubuntu:
   libbluray-bdj), in a network folder too; without them the film plays and **Discs** says why. One with no video

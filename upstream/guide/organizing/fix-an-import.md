@@ -30,9 +30,9 @@ Filter by extension under **All formats**. **Search by filename** includes exten
 - **Rename** keeps both. Hover for the new name.
 - **Overwrite…** requires **Confirm overwrite**.
 
-Tick **Apply to all identical files** or **Apply to all files with different contents**
-to repeat an action within this review. **Confirm multiple overwrites** affects up to
-the number shown.
+Select **Apply to all** beside **Cancel**, then choose an action. It applies to this
+and all remaining comparisons, including both identical and different files.
+**Confirm multiple overwrites** affects up to the number shown.
 
 **Auto** resumes after your last choice. **Cancel** stops Auto or returns to the manual list.
 Reassign skipped files to compare again.

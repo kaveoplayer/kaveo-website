@@ -35,8 +35,9 @@ a document or a message — or copy your own photos and videos as files.
 
 - A copied frame carries no date or place; a frame of your own video [saved](save-a-frame.md)
   keeps them. A copied video keeps everything, because it is the file itself.
-- On Linux a very large picture, such as a 4K frame or a phone photo, is copied smaller, and the
+- On Linux a large picture, such as a 4K frame, is copied smaller. The
   message gives both sizes.
+- **Copy frame** excludes disc images.
 - **Copy file** is only for the photos and videos of a
   [personal category](../library/personal-videos.md), and not for a ripped disc. Neither entry is there for a private title, a video playing from a
   server, or a trailer.
