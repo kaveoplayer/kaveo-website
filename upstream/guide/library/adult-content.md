@@ -20,6 +20,6 @@ keeps adult classifications.
 
 ## Good to know
 
-- Movies and series, including network titles, stay hidden until classified. After clearing the cache, some may disappear while Kaveo checks again. If a provider cannot classify a title, it stays hidden.
+- Unclassified titles stay visible, even without a metadata service. If a version is marked adult, Kaveo hides the whole title. A title previously played as adult stays hidden while its classification is unknown.
 - Your manual tag takes priority. A series mark covers every episode. Music and personal media still use manual marks.
 - Providers can make mistakes. Anyone can change Settings or open a file directly. For privacy, use the [vault](../private/index.md).
