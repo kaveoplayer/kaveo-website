@@ -26,6 +26,7 @@ group has one page for each of them.
 - [Interface](interface.md) — language, themes, hover previews.
 - [Themes](themes.md) — the app's and the player's theme, and your own.
 - [Connections](connections.md) — what Kaveo reports to ListenBrainz.
+- [Synchronization](synchronization.md) — personal activity across sources.
 - [Layout](layout.md) — card size, row height, tabs, song screen.
 - [Shortcuts](shortcuts.md) — keys and mouse buttons.
 - [Diagnostics](diagnostics.md) — logs, recordings and bundles.

@@ -17,6 +17,7 @@ Play a network file by its address without looking for it in your library.
 
 ## Good to know
 
+- For secure WebDAV and FTP, Kaveo uses the certificates your system trusts. If you saved a server fingerprint, the certificate must still match it.
 - For SMB, Kaveo checks whether the server recognises the same file with different capitalisation. If it can confirm the match, the address and the browser share a resume position. Offline, use the exact name you downloaded.
 - If the address points to a folder or a file Kaveo cannot play, it opens [the browser](network-browse.md) there.
 - Kaveo never keeps a password from the address. For SFTP and FTP, a path after *~* starts in your home folder. Other paths start at the server’s root.

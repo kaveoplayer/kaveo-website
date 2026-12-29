@@ -26,10 +26,10 @@ opening its page.
 
 - In **Versions**, [join or separate copies](group-versions.md) of a film or series.
 - Right-click anywhere on an episode’s row for its own actions.
-- On a series card, **Mark as watched** marks every episode.
+- On a series card, **Mark as watched** includes the listed episodes.
 - Once they are all watched, the entry reads **Mark as not watched** and clears them all.
-- For a title on your Jellyfin server, **Mark as watched** also marks it on the server, so your other
-  devices see it.
+- If one Jellyfin server owns the entire selection, it receives the watched mark.
+  For mixed copies, Kaveo marks local copies. Use [Synchronization](../settings/synchronization.md) to review sharing.
 - **Scan for new files on the server**: see [New files on a server](../sources/server-scan.md).
 - **Delete file from disk…**, **Delete file from the network folder…** or a network series'
   **Delete folder…** ([Deleting a network folder](../sources/network-delete-folder.md)) removes it
