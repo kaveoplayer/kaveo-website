@@ -24,4 +24,5 @@ listening seat.
 - Below 500 Hz the room dominates and a measurement is reliable; above it, a full correction often
   sounds dull.
 - **Set by hand** starts the same card with no bands, to enter them yourself.
+- For WAV files, press **Show advanced**. In a narrow window, scroll sideways below the file list to reach the remove buttons.
 - One measurement is for one seat and one pair of speakers.

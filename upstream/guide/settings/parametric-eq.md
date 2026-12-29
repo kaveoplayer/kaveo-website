@@ -19,5 +19,5 @@ A parametric EQ card — made by **Correct my headphones…**, **Correct my room
 ## Good to know
 
 - What is copied is what plays: the automatic preamp travels with it, and a band that is off is left out.
-- The table is the precise way to set a value; the points are the quick one.
+- In a narrow window, drag the bar below the bands to reach the controls on the right.
 - A saved profile opens in AutoEQ, REW or EqualizerAPO.
