@@ -6,10 +6,9 @@ order: 10
 
 ## What it is for
 
-The home lays your titles out in rows so you find something to watch without hunting for a file
-name, with a band at the top.
+Find something to watch or listen to, or pick up where you left off.
 
-![The library home, with the featured band above two Recently played cards, both resuming partway through](../images/library/home-rows.webp)
+![Two films in Recently played and one album in Recently listened to](../images/library/home-rows.webp)
 
 ## How to use it
 
@@ -31,14 +30,11 @@ name, with a band at the top.
 
 ## Good to know
 
-- A row holding more than fits pages with its arrows, or by dragging it — and a flick carries on.
-- Which rows a page shows, and their order, are yours to choose: [Arranging the rows](arrange-rows.md).
-
-- *Recently played* shows one card per title — a series stays on the episode you're partway through,
-  then moves to the next one.
-- Albums have their own row, *New music*, with square covers; *Recently added* holds films and series.
-- A design with wide images shows only once every title in the band has one; until then, its poster
-  version.
-- The featured band is on the home screen only — a category or source page starts with its rows.
-- After a moment the band plays a clip — *TRAILER* or *PREVIEW* says which. Its **×** stops it for
-  the session.
+- Use the arrows or drag a row to browse. [Arrange the rows](arrange-rows.md) to move or hide them.
+- *Recently played* shows one card per video title. Finish an episode to see the next one.
+- *Recently listened to* shows music, audiobooks and podcasts. Click an album to play the last
+  track you heard, or a podcast to resume the last episode you played. With **Show adult content**
+  off, podcasts and plays outside the library stay hidden here.
+- *New music* shows albums. *Recently added* shows films and series.
+- The featured band appears only on Home. It uses posters until all wide images are available.
+  Click **×** on a *TRAILER* or *PREVIEW* to stop clips for this session.

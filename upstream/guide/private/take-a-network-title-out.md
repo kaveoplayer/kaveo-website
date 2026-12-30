@@ -19,17 +19,17 @@ this computer.
 2. Choose **Back to** its network folder, or **A folder on this computer** and click
    **Choose folder…**. A choice that cannot be used now says why.
 
-![The dialog asking to take a file out of the vault, Back to Living room NAS chosen beside A folder on this computer, a note on its name, and Cancel beside Take out](../images/private/take-a-network-title-out-dialog.webp)
+![The dialog asking to take a file out of the vault, Back to Living room NAS chosen beside A folder on this computer, the disk confirmation, and Cancel beside Take out](../images/private/take-a-network-title-out-dialog.webp)
 
-3. Click **Take out**. Open **Activity** › **Other** to see progress.
+3. If asked, check that the original disk is connected before allowing a marker.
+   The folder name may stay visible even if the transfer fails.
+4. Click **Take out**. Open **Activity** › **Other** to see progress.
 
 ## Good to know
 
-- Back on the server it keeps its own name; if another file has that name now, it is numbered, as
-  in *(2)*, and the message says so.
-- Nothing leaves the vault until the copy is checked against what went in. If the check cannot run,
-  it stays in the vault, and Kaveo checks again when the server answers, when the vault is next
-  unlocked, or when you choose **Being taken out — check again** in its menu.
+- If the name is taken, Kaveo adds a number such as *(2)*.
+- Kaveo keeps the vault copy until it verifies the restored file and its destination.
+  Reconnect the original disk and choose **Being taken out — check again** to retry.
 - If the server cannot be reached, a title kept on this computer can still go to a folder here.
 - If a file stands at its place on the server, it can go to a folder here only. One edited there
   since is left as it is.

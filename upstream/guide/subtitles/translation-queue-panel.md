@@ -29,8 +29,9 @@ Open **Activity** › **Translations**. **Resume queue** starts eligible work.
 - The queue disappears from **Activity** when it is empty or everything went well.
 - Return to the library for the top bar.
 - A running queue continues when Kaveo starts again.
+- To retry an interrupted translation, restore its original target language.
+  If that language is unknown or you want a different one, add the episode
+  again. A new translation may cost extra.
 - An episode marked in red needs you: hover over it to see why and what to do.
-- A line under a finished episode names a style whose font is missing or lacks letters of your
-  language: **Use another font for this style…** picks an installed one that has them.
-- A grey line under a finished episode counts the lines added from the audio. Press **Review them…**
-  to see only those, and delete any that is not dialogue.
+- For missing letters, choose **Use another font for this style…**.
+- **Review them…** shows lines added from audio. Delete any that are not dialogue.

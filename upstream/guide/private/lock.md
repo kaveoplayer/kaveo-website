@@ -15,15 +15,14 @@ without touching the films inside.
 
 ### Locking
 
-1. Open the padlock menu and choose **Lock now** to lock immediately — if a film is on screen Kaveo
-   asks first: playback carries on, but every hidden title leaves the library around it.
-2. Or leave it: the vault locks itself after 15 minutes idle by default — playing a title counts as
-   activity, so it never locks in the middle of one.
+1. Choose **Lock now** in the padlock menu. Kaveo asks first during playback.
+   The film keeps playing while hidden titles leave the library.
+2. Kaveo also locks after 15 idle minutes by default. Playback counts as activity.
 
 ### Unlocking
 
-1. Click the padlock and type your **Password** — or click **Use recovery key instead** and give
-   the key.
+1. Click the padlock. If the folder check times out, reconnect the drive and click **Retry**.
+   Enter your **Password** or choose **Use recovery key instead**.
 2. Click **Unlock**. Your private titles are back in the library.
 
 ### Changing your password
@@ -35,9 +34,10 @@ without touching the films inside.
 
 ## Good to know
 
-- Your recovery key still works after a password change — it opens the vault on its own. To retire
-  it, unlock the vault, click **New recovery key…** and give your password or the old key; the old
-  one stops working at once.
+- Kaveo can open a linked folder. If vault.idx or vault.hdr is a link, replace it with an
+  independent copy before unlocking. A linked index also blocks backups.
+  Restore a missing index or an oversized header (over 1 MiB) from this vault’s backup.
+- A password change leaves the recovery key valid. To replace it, unlock the vault,
+  click **New recovery key…** and give your password or old key.
 - Set **Lock by itself** to 0, in **Settings › Vault**, to turn the timeout off.
-- Locking is built against someone browsing your library or files, not against forensic recovery of
-  the drive.
+- Locking protects against casual browsing. Forensic recovery may still be possible.

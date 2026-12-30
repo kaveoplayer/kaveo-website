@@ -21,6 +21,7 @@ own picture, at its own size, without the controls or the subtitles.
 
 ## Good to know
 
+- As with **Save frame**, Kaveo skips the picture if the video reports an extreme pixel shape.
 - The picture is saved the same way whether or not your screen is in HDR.
 - An app that does not understand HDR pictures shows it washed out; that is the app, not the file.
 - There is no **Save HDR frame** for a private title, a video that is not HDR, or while the neural

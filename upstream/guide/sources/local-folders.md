@@ -6,11 +6,9 @@ order: 10
 
 ## What it is for
 
-The folders Kaveo scans on this computer, for films, series and music. Every folder belongs to a
-category: one added here goes into *Library*, a category made the first time that takes
-everything; renaming it changes nothing, giving it kinds does. To file a folder under *Movies* or *Series*,
-add it to that category instead, see
-[Categories](../library/categories.md).
+Kaveo scans these folders for films, series and music. Folders added here go into
+*Library*, which accepts all kinds until you choose specific ones. To use *Movies*
+or *Series*, add the folder to that [category](../library/categories.md).
 
 ![Settings › Library › Folders, with four folders under Library folders: each with its full path, its category, Normalize… and the cross that removes it, and Add folder… below](../images/sources/local-folders-settings.webp)
 
@@ -25,11 +23,16 @@ add it to that category instead, see
 
 ## Good to know
 
-- Removing a folder touches no file on disk and asks nothing: its titles leave the library, and its
-  *Recently played* cards stay. Right-click one and choose **Remove from Recently played**, or clear
-  them all with **Clear history…** under **Settings › Library › Folders**
-  ([Library](../settings/library.md)).
-- Kaveo takes video files, and audio files as music; samples and bonus material are left out, and
-  so is anything you leave out yourself — see [Leaving files out](leave-out.md).
-- Nothing needs rescanning by hand — a new file appears on its own, about ten seconds later. On a
-  network folder Kaveo cannot watch, it appears the next time Kaveo starts.
+- Scans skip Kaveo’s cache and your saved **Private folder**. A personal folder
+  inside a film library keeps its own category even through a linked library path.
+  When you start Kaveo or save changes to these folders, local titles stay
+  hidden until Kaveo checks the paths. If a drive is unavailable, some
+  titles may stay hidden until the next scan.
+
+- Removing a folder keeps your files and playback history. Right-click a card
+  for **Remove from history**, or use **Clear history…** under
+  [Settings › Library › Folders](../settings/library.md).
+- Kaveo skips samples, bonus material and [your exclusions](leave-out.md).
+  Audio files appear as music.
+- New files appear after about ten seconds. On an unwatched network folder,
+  they appear the next time Kaveo starts.

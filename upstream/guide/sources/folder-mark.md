@@ -1,33 +1,38 @@
 ---
 title: The folder's mark
-description: How Kaveo tells a library folder from an empty one when its disk is away, and what it asks.
+description: How Kaveo checks the destination disk before removing a download.
 order: 27
 ---
 
 ## What it is for
 
-A disk that is not mounted leaves its folder empty, on a server or here, and it still takes
-files. A file imported there would be lost from sight once the disk is back. So Kaveo
-leaves a small hidden file, .kaveo-folder, in each library folder it imports into, network or
-local, and moves a download only when its copy is checked beside it.
+A disconnected disk can leave a writable folder behind. A copy placed there
+disappears from view when the disk returns. Kaveo checks a hidden .kaveo-folder
+file before removing the download.
 
 ## How to use it
 
-If the mark is missing, imports into the folder wait and a notice says so, with **Answer…**;
-the library page keeps it until you answer. The folder's row (Sources, or **Settings › Library ›
-Folders**) offers **Not recognised…** too. Choose:
+On a network share, Kaveo also checks the first folder below the library
+folder when importing or extracting subtitles with **Delete source files
+after extraction** selected. If **Is the destination disk connected?**
+appears, check the named folder on the server.
 
-- **Keep the titles** — the disk is away; nothing more is asked until the mark is back.
-- **Write the mark again** — this is the folder: Kaveo writes its mark and reads it again
-  (**This is the folder now** for another folder's mark).
+- Choose **Keep original** if you're unsure.
+- Choose **Yes, verify destination** only when the right disk is present.
+  Kaveo writes or adopts the mark. Retry after verification.
+
+If the library folder's own mark changes, choose **Answer…** in the notice
+or **Not recognised…** on the folder. Choose **Keep the titles** while
+the disk is away. Once it's back, use **Write the mark again** or
+**This is the folder now** if needed.
 
 ## Good to know
 
-- Deleting the mark is safe.
-- A folder that refuses the mark gets copies; your downloads stay.
-- On this computer Kaveo remembers where a disk was mounted in a library folder, and waits
-  while it is away. Files moved onto this computer, or a disk removed for good? Choose **This is
-  the folder now**.
-- What cannot be told: a disk away at the first import — here, into a folder never read with the
-  disk there; on a share, one never seen holding anything, or emptied by Kaveo.
-- On a share, make the library folder the disk itself.
+- When you hide a film, its mark can leave the folder name visible on
+  the server. Kaveo warns you if only the mark remains.
+
+- If a check fails, keep your download. When you retry, Kaveo checks for
+  an identical copy before adding a version tag.
+- Kaveo remembers local mount points it has seen. A disk already missing
+  on first use can be hard to identify. On a share, add each disk as its
+  own library folder, especially for deeper mounts.

@@ -43,6 +43,8 @@ order: 100
 - A forced **Output gamut** limits an HDR picture to those colours. For SDR it is for a screen
   calibrated to that gamut; where your desktop manages colour itself it does not change SDR, and the
   row says so. **P3 (D65)** is the P3 most screens use.
+- On KDE, **Match refresh to content** distinguishes 23.976 Hz from 24 Hz
+  when your screen offers both at the current resolution.
 - On KDE, **Full brightness during playback** helps when a film looks dark because the desktop
   dimmed the screen: each film then starts at full brightness, in a window or fullscreen.
 - Nothing is kept until **Save** ([Saving changes](saving.md)), which also switches HDR on or off.

@@ -28,7 +28,7 @@ Play the music in your library, or any audio file on your computer, in the same 
 - Tracks of different kinds, such as a FLAC then an MP3, follow each other after a short pause.
 - **Crossfade**, in **Settings › Audio**, fades one song into the next, except within an album
   unless you turn off **Not between songs of the same album**.
-- A file that cannot be played is not added to *Recently played*.
+- In *Recently listened to*, each album opens on your last track.
 - A check mark beside a track means you have played it.
 - Music on a [Jellyfin server](../sources/jellyfin.md) plays the same way, streamed.
 - To browse by artist, see [Artists](../library/artists.md).

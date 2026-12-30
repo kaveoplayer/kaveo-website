@@ -29,20 +29,20 @@ Start Kaveo from a terminal.
    kaveo --play-folder "Season 1"
    ```
 
-4. Add `--enqueue`, and the file joins the running Kaveo's queue, or plays if none runs.
+4. `--enqueue` queues the file or starts playback if Kaveo is closed.
 
    ```
    kaveo --enqueue "Season 1/Episode 2.mkv"
    ```
 
-5. Add `--translate`, and the files and folders you name join the translation queue; nothing plays.
+5. `--translate` queues files and folders for translation without playing them.
 
    ```
    kaveo --translate "Season 1" "Film (2016).mkv"
    ```
 
-6. Add `--loop`, and a video, folder or playlist plays [over and over](watching/loop.md), even
-   after a restart; `--fullscreen` starts it, or a file, full screen.
+6. `--loop` [repeats](watching/loop.md) a video, folder or playlist across restarts.
+   `--fullscreen` starts playback full screen.
 
    ```
    kaveo --loop --fullscreen "Shop music"
@@ -56,9 +56,10 @@ Start Kaveo from a terminal.
 
 ## Good to know
 
-- Only the first Kaveo owns your library, history and settings. A second one brings that window
-  forward; given a file, it plays it and reports where you stopped; given a web address, that
-  window plays it.
-- `kaveo --version` prints the version. There is no help option, and an unknown option is ignored.
+- The first window owns your library, history and settings. A second launch raises it,
+  plays a file and reports progress, or hands the first window a web address.
+- For an import, use `--action hardlink` to keep the original or `--action move` to
+  move it. Omitting `--action` moves the file. A missing or invalid value stops the command.
+- `kaveo --version` prints the version. Unknown options, including `--help`, are ignored.
 - Everything but translating is also in your file manager's **Kaveo** menu — see
   [From your file manager](file-manager.md).

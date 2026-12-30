@@ -6,8 +6,8 @@ order: 45
 
 ## What it is for
 
-Kaveo keeps every change to a subtitle as you make it, but no other player sees it until you save
-it somewhere.
+Kaveo keeps edits automatically. To use the subtitle elsewhere, save
+a copy.
 
 ![The Save as dialog: A new file beside the video with its path, Overwrite the original with the path of the file it came from, and A file on this computer…, then Cancel and Save](../images/subtitles/save-as.webp)
 
@@ -21,14 +21,13 @@ it somewhere.
 
 ## Good to know
 
-- After the first time, **Save** writes to the same place.
-- A new file names its language and kind: *Film.it.srt*, *Film.it.forced.srt*, *Film.it.sdh.srt*.
-  A taken name gets a number: *Film.2.it.srt*. A server copy is marked forced or SDH too.
-- Overwriting asks first. With **Keep a backup copy** ticked, **Restore the original** in
-  **Subtitles** › **Tools** puts the old file back.
-- On a server, the original is replaced under its name; if the upload fails, it goes back.
+- **Save** reuses the destination. Save again to include edits made during a save.
+- New files show language and kind, like *Film.it.forced.srt*. A taken name gets a number.
+- Overwriting asks first. Tick **Keep a backup copy** to keep the original after saving.
+  Choose **Restore the original** in **Subtitles** › **Tools** to put it back.
+- Before replacing a server subtitle, Kaveo saves a recovery copy. If the upload fails,
+  it tries to put the original back. If the result is uncertain, the copy stays available.
 - Syncing, a written-in delay and an accent fix save again where you saved.
 - Removing a subtitle in Kaveo never deletes a file you saved.
-- In a network folder, the new file is written on the share. **Save** replaces it only while it is
-  still what Kaveo saved, else asks where; the file then belongs to the connection's account,
-  without the original's permissions.
+- On a share, **Save** replaces only an unchanged copy. Otherwise it asks where to save.
+  The new file belongs to the connection's account and loses the original permissions.

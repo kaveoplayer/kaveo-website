@@ -14,10 +14,8 @@ Kaveo plays through a series, an album or your queue, moving on when an item end
 
 ### Step through the list
 
-1. Click Previous or Next on the playback bar, or right-click Back 10 seconds or
-   Forward 10 seconds, to play the previous or next item.
-2. When an item ends and another follows, the *Up next* card counts down: **Play now** starts it at
-   once, **Cancel** goes back to the library. Album tracks join with no card.
+1. Click Previous or Next on the playback bar, or right-click Back 10 seconds or Forward 10 seconds.
+2. On *Up next*, **Play now** skips the countdown. **Cancel** returns to the library. Album tracks join automatically.
 
 ### Build a queue
 
@@ -28,12 +26,12 @@ Kaveo plays through a series, an album or your queue, moving on when an item end
 
 ## Good to know
 
-- **Add to Kaveo's queue** plays the file at once when nothing plays. For music, see
-  [The music queue](music-queue.md).
-- The next episode keeps the copy you are watching; a queue holds only files on your computer.
+- Adding a file keeps the current title playing, even in the background or on Jellyfin.
+  With no queue or playback, it starts immediately. See [The music queue](music-queue.md).
+- A private title cannot start a queue. If Kaveo asks, stop playback and try again.
+- The next episode keeps the copy you are watching.
 - An item slow to open says so; **Cancel** or **Esc** returns to the library.
-- A file opened on its own returns to the library when it ends; Previous and Next step to the
-  files beside it.
+- Previous and Next step through nearby files. A standalone file ends in the library.
 - A queue, a playlist or a folder of your own videos has **Repeat** and, in **⋯**, **Shuffle**.
   Any other video has **Repeat** alone: off, or this video again.
 - Videos keep their own shuffle and repeat, apart from music's, across restarts.

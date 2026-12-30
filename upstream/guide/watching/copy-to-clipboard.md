@@ -33,11 +33,11 @@ a document or a message — or copy your own photos and videos as files.
 
 ## Good to know
 
-- A copied frame carries no date or place; a frame of your own video [saved](save-a-frame.md)
-  keeps them. A copied video keeps everything, because it is the file itself.
+- If a copy times out after 30 seconds, check the clipboard before pasting.
+- A copied frame carries no date or place. A [saved frame](save-a-frame.md) of your own video keeps both.
+- Kaveo skips the frame if the video reports an extreme pixel shape.
 - On Linux a large picture, such as a 4K frame, is copied smaller. The
   message gives both sizes.
 - **Copy frame** excludes disc images.
-- **Copy file** is only for the photos and videos of a
-  [personal category](../library/personal-videos.md), and not for a ripped disc. Neither entry is there for a private title, a video playing from a
-  server, or a trailer.
+- **Copy file** keeps the original metadata. It requires a [personal category](../library/personal-videos.md) and excludes ripped discs.
+  Neither action is available for private titles, server videos or trailers.

@@ -23,6 +23,7 @@ To hide a single row straight away, right-click its title and choose **Hide this
 ## Good to know
 
 - Each category has its own arrangement; a source pill shows the arrangement of the page it is on.
+- Move or hide **Recently played** and **Recently listened to** independently.
 - A row with nothing in it does not show, whatever its switch says.
 - A genre row you hid comes back from **Arrange rows…**, under the list.
 - **Reset to default**, or **Reset rows** in the **⋯** menu, puts the page back as Kaveo ships it.

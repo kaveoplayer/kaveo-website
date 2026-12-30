@@ -13,7 +13,7 @@ an MCP server, so an AI assistant such as Claude Code can tune Kaveo while a fil
 
 1. In Claude Code, add an MCP server named kaveo that runs kaveo-ctl with the argument mcp.
 2. Start Kaveo, play something, and ask the assistant for what you want.
-3. Each change applies at once and stays unsaved, like an edit on the settings page.
+3. Changes stay unsaved. Adjusting **Line threshold** takes effect while **Line darkening** is on.
 4. Ask the assistant to save, or press **Save** on the settings page.
 
 ## Good to know

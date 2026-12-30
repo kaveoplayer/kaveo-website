@@ -19,8 +19,11 @@ Delete a whole series or season from a network folder at once, instead of one fi
 
 - Files are deleted permanently, not moved to the Trash. Links and the vault's own folder are never
   deleted. Enter alone never confirms.
-- A folder that holds other titles, or one that is playing, is refused. Videos Kaveo does not
-  list in it are counted, the first few by name, before you confirm.
+- Kaveo refuses to delete a folder containing other titles, the current track or a track
+  already prepared for gapless playback. Before you confirm, you can see how many unlisted
+  videos it contains and the first few names.
+- Wait for a deletion, rename or video replacement to finish before playing the affected files.
+  You can still play files elsewhere.
 - Anything that changed after Kaveo read the folder stops the delete; the rest stays.
 - On a WebDAV server the folders stay, empty, and a folder the server links from elsewhere looks like
   an ordinary folder: its files are deleted too.

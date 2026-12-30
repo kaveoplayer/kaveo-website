@@ -9,7 +9,7 @@ order: 22
 Show up to three subtitles at the same time: the dialogue and a separate track for signs and songs,
 or the original language above a translation.
 
-![The Subtitles menu over a paused film: Second subtitle set to English, and the second subtitle's own list with English chosen, Position on Top and Timing at +0 ms](../images/watching/more-subtitles-menu.webp)
+![English dialogue above a sign caption during playback](../images/watching/more-subtitles-lines.webp)
 
 ## How to use it
 
@@ -19,7 +19,11 @@ or the original language above a translation.
 3. In the same menu, **Position** puts it **As in the file** or at the **Top**.
 4. **Timing** moves only that subtitle, 50 or 500 ms at a time.
 
+![Second subtitle set to English with Position at the Top](../images/watching/more-subtitles-menu.webp)
+
 ## Good to know
+
+- When you switch tracks during playback, the next line may be the first one you see.
 
 - Kaveo remembers your second and third subtitle for that film or series, and finds the same track
   again in the next episode by its language and name. If an episode has no such track, it says so.

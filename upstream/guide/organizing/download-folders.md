@@ -30,14 +30,14 @@ stay outside your library.
 
 ## Good to know
 
-- **Hardlink (keep original)** keeps your torrent client seeding, but only within one drive: others
-  are skipped, not copied.
-- **Auto** collects [new conflicts](fix-an-import.md) across folders and asks once the scan finishes.
-  Unfinished downloads stay behind.
+- Keep the private folder separate. Kaveo skips private subtitles and disc folders containing it.
+- **Hardlink (keep original)** keeps torrents seeding. It skips destinations on other drives.
+- **Auto** collects [conflicts](fix-an-import.md) across folders. It reports missing naming fields
+  once per file each session. Unfinished downloads stay behind.
 - A file copied to another drive or a share is deleted here once checked beside the folder's
   [mark](../sources/folder-mark.md).
-- Kaveo explains why a folder is unavailable.
-- If your **Folder** leaves the category, **Auto** waits and says so. **Import…** shows **Default**.
+- Kaveo explains unavailable folders. If your **Folder** leaves the category, **Auto** waits.
+  **Import…** shows **Default**.
 - **Later** or **Esc** discards your choices without moving files. Click **Import…** to rescan unresolved files.
 - A file Kaveo cannot identify stays behind. Choose **Review…** or **Don't ask again**.
   If busy, retry **Review…** after import finishes. Your manual **Move** or **Hardlink (keep original)** choice stays selected.

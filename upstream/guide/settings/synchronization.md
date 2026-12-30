@@ -6,19 +6,20 @@ order: 123
 
 ## What it is for
 
-Share favorites, playback and **My list** across saved folders and Jellyfin libraries.
+Share favorites, playback and **My list** with Jellyfin 10.10.x or 10.11.x. Films in **My list** require at least 10.10.2. Beyond 10.11.x, only verified favorites and playback imports are available. Preview shows limits per account.
 
 ## How to use it
 
-1. Open **Settings**, then **Synchronization**. Under **Sync personal activity**, select your account, libraries, folders and media.
-2. Choose a direction per activity. **From now on** leaves existing differences alone.
-3. Enable **Sync playback for episodes of matched series**. Use **Match titles or exclude items** to pair whole shows. Kaveo matches single episodes by season and episode number in aired order. Confirm each cut before sharing its position.
-4. Choose **Preview changes**. Review all pages before selecting **Confirm changes**. Approval covers every page.
-5. Use **Check consistency** to compare without applying changes.
+1. Open **Settings**, then **Synchronization**, or **Sources**, then **Manage synchronization**. **Skip for now** leaves sharing unchanged.
+2. Select your account and **Jellyfin libraries**. Under **Kaveo folders**, select where you open the same titles locally or on your network. Files stay in place. Choose **Next**.
+3. Choose directions. **From now on** leaves existing differences alone.
+4. Enable **Sync playback for episodes of matched series**. Use **Match titles or exclude items** to pair shows. Kaveo matches episodes by season and episode number in aired order. Confirm each cut before sharing positions.
+5. Choose **Preview changes**. Review every page before **Confirm changes**.
+6. **Check consistency** compares without applying changes.
 
 ## Good to know
 
-- Films in **My list** can use a private Jellyfin playlist. **Sync series in My list across Kaveo devices** stores one entry per show in Jellyfin account preferences. Only Kaveo displays this list. Preview may initialize empty preferences.
-- Hidden titles participate. Server data remains after unlinking or locking the vault.
-- Automatic changes wait until playback stops. **Pause** stops new requests. Direct Jellyfin playback still reports to that server.
-- Use **Edit** to renew consent. A rebuild preserves pending changes for review.
+- Films can use a private playlist. **Sync series in My list across Kaveo devices** uses Jellyfin preferences visible only in Kaveo. Preview may initialize empty preferences.
+- Wait for metadata and network scans. Hidden titles participate. Server data survives unlinking and vault locking.
+- Automatic sync waits for playback to stop. **Pause** stops new requests. Direct Jellyfin playback still reports to that server.
+- **Edit** renews consent. Rebuilding preserves pending changes for review.

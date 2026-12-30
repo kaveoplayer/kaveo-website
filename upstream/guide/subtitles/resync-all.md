@@ -19,8 +19,10 @@ Fix subtitles that drift or jump after a cut.
 
 ## Good to know
 
-- **Automatic** compares each subtitle with a track of the video, or with the audio when a
-  transcriber is set up in **Settings › Subtitles**, and moves it only when the match is certain.
+- **Automatic** uses a video track or, with a transcriber in **Settings › Subtitles**,
+  the audio. It moves subtitles only for a confident match.
+- If you change the text or delay during resync, Kaveo keeps your changes.
+  Close the editor and retry.
 - A reference you choose is the only one used, and its result is kept even when it fits poorly:
   the panel then warns you. Change it under the episode, at **Reference**, to resync it again.
 - Kaveo corrects its own copy, never your files. Metered network folders wait.

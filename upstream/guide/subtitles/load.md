@@ -6,7 +6,7 @@ order: 10
 
 ## What it is for
 
-Choose embedded tracks, nearby files or Jellyfin subtitles. Extract a track to sync, edit or translate it.
+Choose a track or subtitle file. Extract tracks for syncing, editing or translation.
 
 ![The Subtitles menu: Off, the video's own tracks with German playing and More (5), a French file under Beside the video, Load subtitle file…, then Timing, Second and Third subtitle, Search online… and Tools, numbered 1 to 5](../images/subtitles/load-menu.webp)
 
@@ -20,8 +20,9 @@ Choose embedded tracks, nearby files or Jellyfin subtitles. Extract a track to s
 
 1. Right-click the picture, open **Subtitles** and pick a track under
    **In this file** (past five, under **More**) or a file under **Beside the video**.
-2. To add a file, click **Load subtitle file…**, or save one beside the video named like it:
-   *Film (2016).ita.srt*. Many at once: [Importing](import.md).
+2. Click **Load subtitle file…** or name the file after the video, like *Film.ita.srt*.
+   With *Film* and *Film 2* together, only *Film 2* lists *Film 2.ita.srt*.
+   [Import several files](import.md).
 3. Under **Tools** › **Extract from this file**, click each track you want. Kaveo queues them
    and lists each result under **Beside the video**. You can keep watching, even on a network share.
 

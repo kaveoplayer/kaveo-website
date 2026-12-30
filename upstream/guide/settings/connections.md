@@ -6,7 +6,7 @@ order: 122
 
 ## What it is for
 
-Kaveo can tell a service what you played, so that record lives somewhere besides this computer: ListenBrainz keeps the music you listen to, Trakt and Simkl the films and episodes you watch.
+ListenBrainz records the music you play. Trakt and Simkl record the films and episodes you watch.
 
 ## How to use it
 
@@ -15,7 +15,8 @@ Kaveo can tell a service what you played, so that record lives somewhere besides
 3. For ListenBrainz, copy your user token from listenbrainz.org/settings into **Token**, then choose **Connect**.
 4. For Trakt, choose **Connect**, open trakt.tv/activate and type the code the page shows.
 5. For Simkl, choose **Connect** and authorize Kaveo in the browser window that opens; Kaveo takes the answer back by itself.
-6. Choose **Save** at the bottom of the screen.
+6. Choose **Save**. Kaveo starts collecting plays for that service the next time
+   you start playback. Unsaved changes cannot enable collection.
 
 ## Good to know
 

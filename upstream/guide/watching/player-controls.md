@@ -6,13 +6,13 @@ order: 10
 
 ## What it is for
 
-Control playback, and leave the player with or without stopping it.
+Control playback or leave the player.
 
 ![The left part of the playback bar, numbered 1 to 7](../images/watching/player-controls-bar-left.webp)
 
 ![The right part of the playback bar, numbered 8 to 15](../images/watching/player-controls-bar-right.webp)
 
-1. The timeline: click or drag to jump; its marks are chapters.
+1. Click or drag the timeline to jump. Marks indicate chapters.
 2. Previous.
 3. Back 10 seconds.
 4. Play or pause.
@@ -50,5 +50,6 @@ Control playback, and leave the player with or without stopping it.
   [Next episode and queue](next-episode.md).
 - A narrow window drops some bar buttons; the right-click menu keeps them.
 - A click inside the right-click menu leaves it open; a click elsewhere closes it.
+- Without audio, the timeline waits for slow decoding.
 - The position is saved on closing, on every pause and every 10 seconds (a private title: on
   pause only). On reopening, **Resume from 12:34** starts 30 seconds earlier.

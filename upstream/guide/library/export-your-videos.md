@@ -27,8 +27,8 @@ with its photo.
 ## Good to know
 
 - Click the cross at the top to stop. Completed copies stay.
-- Nothing is ever replaced: a name already taken gets a number, and a copy already there is not made
-  again, so exporting again after a stop adds only what is missing.
+- Kaveo numbers conflicting names and skips identical local copies. If the drive cannot
+  prevent replacement, the export stops. Try another drive. Originals stay in place.
 - With a network folder in **Sources**, Kaveo asks first: **A folder on this computer…**, or one
   on a connection — open it, then **Choose this folder**. If that server cannot keep a file's
   date, a video dated only by it is not exported, and exporting there again adds numbered copies.

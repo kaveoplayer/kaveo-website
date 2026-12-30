@@ -15,14 +15,21 @@ computer.
 ## How to use it
 
 1. Open **Settings**, then **Backup**.
-2. Choose **Create backup…** and pick where to save the file.
+2. Choose **Create backup…** and pick a new filename. Keep the suggested ZIP name
+   or choose another unused one. Kaveo reserves its own data filenames and
+   restore-pending.zip for internal use.
 3. To bring one back, choose **Restore…** and pick the file.
-4. Check the date and version it shows, then choose **Restore and restart**.
+4. Check the date and version, then choose **Restore and restart**.
+   If the file changed after selection, choose it again and review the new copy.
 
 ## Good to know
 
 - Passwords, keys and server sign-ins are never in a backup: after a restore, sign in again. Your
   videos are not in it either.
-- A restore replaces what you have; Kaveo first moves your current state into a folder it names, so
-  it can be undone by hand.
+- Allow space to unpack the backup. Kaveo keeps the previous state in a dated folder
+  inside before-restore. It leaves older copies alone if they have changed or cannot be verified.
+- If Kaveo reports an incomplete recovery, keep before-restore and folders beginning
+  with .kaveo-restore- until you have recovered your files.
 - The list of private titles on this computer is never replaced by an older one from a backup.
+- **Keep** applies to automatic backups Kaveo can verify on this computer. Older backups
+  from previous versions, edited copies and manual backups can take additional space.
