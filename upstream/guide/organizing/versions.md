@@ -10,7 +10,7 @@ The same film or episode can exist twice — two releases, or a local file and t
 Jellyfin server. Kaveo keeps them as one title with several versions, and remembers the kind you
 prefer.
 
-![The Sources chips on a film's title page: Automatic selected, then Local · 1080p · Sprite Fright (2021).webm and Local · 1080p · WEBDL · DEMO, under the Play, Trailer, My list and Favorite buttons](../images/organizing/versions-sources.webp)
+![The Sources row below Play and Trailer shows Automatic selected and two local 1080p copies of the same film.](../images/organizing/versions-sources.webp)
 
 ## How to use it
 

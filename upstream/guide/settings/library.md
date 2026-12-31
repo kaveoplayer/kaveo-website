@@ -29,6 +29,8 @@ order: 20
 
 ## Good to know
 
-- Folders and categories wait for **Save** like everything else here — the scan runs then, and
-  **Revert** puts them back. **Clear history…** clears both rows as soon as you confirm.
-- Clearing the history cannot be undone, but it does not forget where you stopped in a film.
+- Folder, category and naming edits wait for **Save**. **Revert** puts them back.
+- **Normalize…** becomes available when the current import or normalization finishes.
+- **Clear history…** is unavailable when both histories are empty. Otherwise it clears both rows
+  as soon as you confirm.
+  Clearing history is permanent. You can still resume films.

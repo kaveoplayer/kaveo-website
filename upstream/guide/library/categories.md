@@ -6,9 +6,7 @@ order: 40
 
 ## What it is for
 
-A category is a library of your own inside Kaveo — *Movies*, *Series*, or anything you like — naming
-the folders and kinds of content it holds, so you can go straight to the part of your collection you
-want.
+A category groups folders and kinds of content, such as movies or series.
 
 ![A category page: its own rows, narrowed to Movies, with the source bar underneath](../images/library/categories-page.webp)
 
@@ -16,9 +14,8 @@ want.
 
 ### Visit a category
 
-1. Click a category's name at the top of the library.
-2. Browse its own rows, narrowed to what belongs there.
-3. Pick a source in the bar underneath to narrow further.
+1. Click a category at the top of the library to browse its rows.
+2. Pick a source underneath to narrow them further.
 
 ### Create and manage one
 
@@ -30,11 +27,11 @@ want.
 
 ## Good to know
 
-- Changes wait for **Save**, which rescans; **Revert** puts them back.
-- Removing a category never touches the files on disk.
-- A server's library, mapped from its connection wizard, is listed with the folders.
-- An empty category says why: a folder it cannot read is named, with **Edit the category** beside it.
-- When the categories do not all fit at the top, the last ones fold into **More**; a long name is cut
-  after a whole word. In a very narrow window they all fold into one button named after the
-  category you are in.
-- On a title's page, the category it belongs to is the one lit at the top.
+- **Save** applies your changes and rescans. **Revert** undoes unsaved edits.
+  Removing a category leaves your files intact.
+- The Jellyfin wizard offers saved categories that accept server libraries.
+  Mapped libraries appear alongside folders. Remove them from the category before selecting
+  **Personal** or **Podcasts**. They stay on the server.
+- An empty category names unreadable folders beside **Edit the category**.
+  On a title's page, its category lights up. Long names shorten at word boundaries.
+  Extra categories fold into **More**. In narrow windows, the current category's button lists them all.

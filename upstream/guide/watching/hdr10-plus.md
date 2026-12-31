@@ -13,7 +13,7 @@ its detail. Kaveo reads this information by itself.
 ## How to use it
 
 1. Open an HDR10+ film: there is nothing to turn on.
-2. On an HDR display, leave **HDR output** on **Auto — HDR when the display supports it** in **Settings › Display & HDR**.
+2. On an HDR display, leave **HDR output** on **Auto — HDR if supported** in **Settings › Display & HDR**.
 3. On an SDR display, Kaveo fits each scene to it by itself.
 
 ## Good to know

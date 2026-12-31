@@ -6,17 +6,17 @@ order: 40
 
 ## What it is for
 
-Resolve files under *Need you* before importing.
+Resolve *Need you* before importing.
 
 ![Anime and Morevna selected for season 1](../images/organizing/fix-an-import-conflict.webp)
 
 ## How to use it
 
-Filter by extension under **All formats**. **Search by filename** includes extensions and ignores case. Enable **Regex** for patterns. Selection and **Import** affect visible files only.
+Filter with **All formats** or **Search by filename** (case-insensitive, extensions included). **Regex** enables patterns. Selection and **Import** affect visible files only.
 
 1. **Shift**+click files or select a whole date.
 2. Under **Goes to**, choose a category or **Don't import**. For photos, choose a personal category with a local folder.
-3. Pick a personal folder (**New folder** suggests a date) or a series and **Season**.
+3. Pick a personal folder (**New folder** suggests a date) or a series and **Season**. **No season number** means Kaveo already knows the episode number.
 4. Check the destination and click **Assign 1 file**.
 
 **Clear destination** keeps earlier assignments.
@@ -30,8 +30,7 @@ Filter by extension under **All formats**. **Search by filename** includes exten
 - **Rename** keeps both. Hover for the new name.
 - **Overwrite…** requires **Confirm overwrite**.
 
-Select **Apply to all** beside **Cancel**, then choose an action. It applies to this
-and all remaining comparisons, including both identical and different files.
+Select **Apply to all**, then choose an action for this and all remaining comparisons, including identical and different files.
 **Confirm multiple overwrites** affects up to the number shown.
 
 **Auto** resumes after your last choice. **Cancel** stops Auto or returns to the manual list.

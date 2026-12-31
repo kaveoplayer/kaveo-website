@@ -15,7 +15,7 @@ Line up tracks from several albums, and see, reorder or trim what is still to co
 1. On an album page, click the three dots beside a track, or right-click the track.
 2. Choose **Play next** to hear it after the current track, or **Add to queue** to put it at the end.
 3. Open the queue with the list button on the playback bar or on the bar at the bottom of the window.
-4. Click a track to play it, or drag it up or down **Next** to move it. Rest the pointer on one for
+4. Click a track to play it, or drag it up or down **Next** to move it. The two dots mark where the track will land. Rest the pointer on one for
    its buttons: play, move up, move down, take out. **Clear** empties what is still to come — it
    asks first, since nothing brings the list back.
 

@@ -11,7 +11,7 @@ language for free or use English subtitles from OpenSubtitles for translation.
 
 ## How to use it
 
-1. In **Settings › Subtitles**, enter your OpenSubtitles key, user name and password.
+1. In **Settings › Subtitles**, enter your OpenSubtitles key, user name and password. Click **Save**. When you switch accounts, new downloads use the saved login.
 2. Open **Subtitles…** as usual. The dialog says *Searching OpenSubtitles…* for a moment.
 3. If your language exists online, choose **Download them (no translation, no cost)** or
    **Translate anyway**.
@@ -21,8 +21,7 @@ language for free or use English subtitles from OpenSubtitles for translation.
 
 ## Good to know
 
-- English from OpenSubtitles is checked against the episode's audio before it is translated. A
-  subtitle that belongs to another episode is not used, and the episode says so.
+- Kaveo checks English subtitles against the audio before translating and flags mismatched episodes.
 - Without a speech transcriber it is marked *not checked against the audio*.
 - An anime season OpenSubtitles lists as a separate show is found too.
 - Any download, even in your language, is re-timed to your copy first; with no subtitles in the
@@ -30,4 +29,5 @@ language for free or use English subtitles from OpenSubtitles for translation.
 - Lines the audio has and the downloaded English lacks are added from the speech transcriber's
   words before translating, and marked. Check them on the **All lines…** page.
 - Only downloads count toward your daily allowance. The panel shows when waiting
-  episodes will resume automatically.
+  episodes will resume. Saving another complete login clears the previous account’s wait.
+  A paused queue stays paused.

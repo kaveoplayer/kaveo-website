@@ -29,5 +29,6 @@ Kaveo says what went wrong in the top-right corner of any screen, and helps repo
 - Text drawn as empty rectangles is a missing font. Install a Japanese one — *fonts-noto-cjk* on
   Debian or Ubuntu, *noto-fonts-cjk* on Arch — which covers Chinese and Korean too, then start
   Kaveo again.
-- A video opened while Kaveo is already running plays in a second window with no library of its
-  own; the first window keeps it — see [Command line](command-line.md).
+- **Library in the first window** marks a second player.
+  Back closes this video window and raises the first if still open.
+  See [Command line](command-line.md).

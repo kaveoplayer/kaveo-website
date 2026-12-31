@@ -24,15 +24,16 @@ with its photo.
 
 1. Choose **More › Export folder…** or right-click the folder’s card and choose **Export folder…**.
 2. Pick a destination. Kaveo creates a folder with the same name.
+
 ## Good to know
 
-- Click the cross at the top to stop. Completed copies stay.
+- The result replaces the progress message. Click the cross at the top to stop early.
+  Completed copies stay. Wait for the result before closing Kaveo. The window can close
+  while Kaveo is still stopping the export.
 - Kaveo numbers conflicting names and skips identical local copies. If the drive cannot
-  prevent replacement, the export stops. Try another drive. Originals stay in place.
-- With a network folder in **Sources**, Kaveo asks first: **A folder on this computer…**, or one
-  on a connection — open it, then **Choose this folder**. If that server cannot keep a file's
-  date, a video dated only by it is not exported, and exporting there again adds numbered copies.
-- A network folder exports the same way; a file whose only date would be lost is left out and
-  counted.
-- Private videos and ripped discs are left out, and counted. A folder inside yours is exported
-  from its own card.
+  prevent replacement, try another drive. Originals stay in place. Private videos and
+  ripped discs are skipped. Export a subfolder from its own card.
+- With a network folder in **Sources**, choose **A folder on this computer…** or open a
+  connection and click **Choose this folder**. Exporting there again adds numbered copies.
+  Kaveo skips and counts files whose only date would be lost, including when exporting
+  from a network folder.

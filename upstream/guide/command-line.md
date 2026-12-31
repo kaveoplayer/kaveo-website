@@ -56,8 +56,9 @@ Start Kaveo from a terminal.
 
 ## Good to know
 
-- The first window owns your library, history and settings. A second launch raises it,
-  plays a file and reports progress, or hands the first window a web address.
+- The first window owns your library, history and settings. Relaunching raises it,
+  forwards a web address or plays a file and reports progress.
+  **Library in the first window** identifies the second player.
 - For an import, use `--action hardlink` to keep the original or `--action move` to
   move it. Omitting `--action` moves the file. A missing or invalid value stops the command.
 - `kaveo --version` prints the version. Unknown options, including `--help`, are ignored.

@@ -9,25 +9,24 @@ order: 110
 **Settings › Rendering** is the machinery under a film rather than its look: which decoder opens it,
 and how finished frames reach the screen.
 
-![Settings shown on the Rendering section: Rendering selected in the Video & display group, and beside it the line Changes apply live — some briefly reload the video, then Decode — Decoder on Hardware (NVDEC/…), Strict decoding off, and Zero-copy decode off with its note that it falls back automatically when unavailable — then Presentation — Frame mixer on Oversample (smooth) and Vertical sync on Auto — then Queues: Decode prefetch depth 8 frames, Present lookahead 8 frames, Upscaler ring 0 frames and Frames in flight 1 frame.](../images/settings/rendering.webp)
+![Rendering settings with a note about reloading the video. Under Decode, Decoder is set to Hardware (NVDEC/…), with Strict decoding and Zero-copy decode off. Presentation shows Frame mixer on Oversample (smooth) and Vertical sync on Auto. Queues shows 8 frames each for Decode prefetch depth and Present lookahead, 0 for Upscaler ring and 1 for Frames in flight.](../images/settings/rendering.webp)
 
 ## How to use it
 
-1. Under **Decode**, leave **Decoder** on **Hardware (NVDEC/…)**; **Software** is slower but opens
-   anything, and there is a Vulkan decoder too.
-2. Turn on **Strict decoding** to refuse a file the decoder cannot handle, rather than
-   quietly fall back.
+1. Under **Decode**, leave **Decoder** on **Hardware (NVDEC/…)**. Kaveo falls back to **Software**
+   if hardware decoding is unavailable. Choose **Software** to use the processor from the start.
+2. Turn on **Strict decoding** to stop at the first decoding error. With it off, Kaveo can skip damaged sections.
 3. **Zero-copy decode** saves a little bandwidth and starts off.
 4. Under **Presentation**, **Frame mixer** starts on **Oversample (smooth)**; **Nearest (no blend)**
    invents no frames, and every other entry blends them — frame interpolation.
-5. Leave **Vertical sync** on **Auto** unless you see tearing or stutter, then **Save** — see
-   [Saving changes](saving.md).
+5. Leave **Vertical sync** on **Auto** unless you see tearing or stutter. **Queues** controls
+   how many frames Kaveo prepares in advance.
 
 ## Good to know
 
 - **Zero-copy decode** is switched off for you while the neural upscaler runs,
   and the switch still shows whatever you set.
-- Under **Queues** are four expert settings, in frames, for how far ahead Kaveo decodes and
-  presents; on Windows **Presentation** has one row more, **Exclusive fullscreen** (experimental).
-- While a film plays, Kaveo previews a decoder change by reopening the film where you were.
-  Click **Save** to keep the change without repeating the preview.
+- Changing any setting under **Decode** or **Queues**, or changing **Frame mixer** or
+  **Vertical sync**, briefly reloads the film where you were. Click **Save** to keep the change
+  without repeating the preview. See [Saving changes](saving.md).
+- On Windows, **Exclusive fullscreen** (experimental) applies when you open a supported film.

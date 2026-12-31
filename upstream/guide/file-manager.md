@@ -24,9 +24,6 @@ playing or being filed into your library.
 
 ## Good to know
 
-- A photo opens in the [viewer](library/view-photos.md); the submenu is for videos and folders.
-- The **Kaveo** submenu comes from KDE: Dolphin shows it, GNOME Files and Thunar do not, though
-  opening a file with Kaveo still works there.
-- If Kaveo moves or is installed again, turn the setting back on. Turning it off removes everything it added, and never makes Kaveo your default player.
-- Filing happens at once; Kaveo asks only about an overwrite. Only categories that accept films or series are offered. A video in a
-  personal category's folder still gets them, but Kaveo refuses and says why.
+- Photos open in the [viewer](library/view-photos.md). On Linux, Dolphin shows the submenu for videos and folders. GNOME Files and Thunar can open files with Kaveo.
+- After moving Kaveo, turn the setting back on. If the menu fails to refresh, check **File manager integration**. Turning it off removes the entries and leaves your default player unchanged.
+- Filing starts immediately. Only film and series categories appear. If a category is unavailable or the source is private, Kaveo explains why it left the file in place.

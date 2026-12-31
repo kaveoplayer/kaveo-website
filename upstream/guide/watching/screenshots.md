@@ -15,7 +15,8 @@ file.
 2. Kaveo saves it as a PNG file in a *screenshots* folder inside its cache folder:
    - on Linux, the *kaveo* folder inside the hidden *.cache* folder in your home folder;
    - on Windows, *AppData\Local\kaveo\cache*, a *screenshots* folder inside.
-3. Kaveo shows no message when it saves one — look for the new file in that folder.
+3. Look for **Saved in the cache folder** and the filename. If saving fails, Kaveo shows
+   **Could not save the screenshot**.
 
 ## Good to know
 

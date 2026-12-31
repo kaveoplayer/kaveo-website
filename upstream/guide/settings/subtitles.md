@@ -29,11 +29,10 @@ credentials that translate or fetch them. Its three sub-pages — **Appearance**
 ## Good to know
 
 - **Style override** on **Off (keep the script's typeset)** draws no styling rows; **Size only**
-  adds **Text size**; **Font, colour, outline and shadow** also adds **Font family**, **Text
-  colour**, **Outline width** and **Shadow depth**.
-- **Show subtitles** applies when nothing was chosen: **Always**, **When the audio is in another
-  language** (else only the forced track), or **Forced captions only**.
-- **Appearance** is read when a title opens, so a change during a film reloads it briefly,
-  in place.
-- Everything here waits for **Save**, keys included — see
-  [Saving changes](saving.md).
+  adds **Text size**; **Font, colour, outline and shadow** also adds **Font family**,
+  **Text colour**, **Outline width** and **Shadow depth**.
+- **Show subtitles** applies when nothing was chosen: **Always**,
+  **When the audio is in another language** (else only the forced track), or **Forced captions only**.
+- Change **Position** during a film and Kaveo briefly reloads it where you were to show the
+  new subtitle position. Click **Save** to keep your changes, including any API keys.
+  See [Saving changes](saving.md).

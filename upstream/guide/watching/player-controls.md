@@ -13,11 +13,11 @@ Control playback or leave the player.
 ![The right part of the playback bar, numbered 8 to 15](../images/watching/player-controls-bar-right.webp)
 
 1. Click or drag the timeline to jump. Marks indicate chapters.
-2. Previous.
+2. Click for previous.
 3. Back 10 seconds.
 4. Play or pause.
 5. Forward 10 seconds.
-6. Next.
+6. Click for next.
 7. Repeat.
 8. Chapters.
 9. Audio and subtitle tracks.
@@ -39,15 +39,15 @@ Control playback or leave the player.
 
 ![The now-playing pill, with the film's name and a cross, beside the search field and Open in the top bar](../images/watching/player-controls-pill.webp)
 
-1. Click the arrow at the top left, or press **Esc**: the film stops, saved, and you are back
-   where you were. A step of the path opens its place instead.
+1. Click the top-left arrow or press **Esc** to stop and go back.
+   Click a path step to open it. A second player says **Library in the first window**.
 2. Or right-click and choose **Settings**: the film keeps playing.
 3. Click the pill beside **Open** to return to the player, or its cross to stop the film.
 
 ## Good to know
 
-- A right-click on either 10-second button steps to the previous or next item — see
-  [Next episode and queue](next-episode.md).
+- Right-click either 10-second button to step through the
+  [list](next-episode.md).
 - A narrow window drops some bar buttons; the right-click menu keeps them.
 - A click inside the right-click menu leaves it open; a click elsewhere closes it.
 - Without audio, the timeline waits for slow decoding.

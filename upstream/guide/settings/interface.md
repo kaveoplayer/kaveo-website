@@ -19,8 +19,8 @@ desktop's menus and media controls.
    **High contrast** stay plain.
 3. Pick an **Accent colour**, an **Interface size**, a **Text size**, a **Control size** and a
    **Player controls opacity**.
-4. Set **Hover preview** to **Clip from the video** or **YouTube trailer**; a server's title
-   always plays its trailer.
+4. Set **Hover preview** to **Clip from the video** or **YouTube trailer**. Kaveo can also
+   make clips from Jellyfin streams.
 5. Set **Trailer quality** and **Trailer language**; see [Trailers](../library/trailers.md).
 6. Choose a **Featured background** (default **Title artwork**); see
    [The library home](../library/home.md).

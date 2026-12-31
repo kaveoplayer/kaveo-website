@@ -19,7 +19,7 @@ Translate on this computer, and let Kaveo listen to the film's original audio.
    install Ollama or LM Studio yourself, with a model.
 2. In **Settings › Subtitles › Translation**, choose **Ollama (local)** or **LM Studio (local)** as
    **Provider**.
-3. Clear **Model** to see Ollama's models under *Installed here*, with their sizes; pick one and press
+3. Clear **Model**. For Ollama, the blank field shows a list under *Installed here* with model sizes. Pick a model and press
    **Save**.
 
 ### Listen to the film

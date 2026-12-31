@@ -16,7 +16,7 @@ Hide a title while the vault is locked.
    [creates](set-up.md) or unlocks the vault first if needed.
 2. Finish exports, frame and subtitle saves and clipboard copies. If Kaveo is preparing the next track,
    stop playback before moving that track. Check the path, then click **Move to vault**.
-   Wait before playback, including on network shares.
+   Follow progress in **Activity**. Wait before playback, including on network shares.
 3. For other files, use the padlock menu’s
    **Move a file to the vault…**.
 4. Set **Private folder** in **Settings › Library › Folders** and click **Save**.

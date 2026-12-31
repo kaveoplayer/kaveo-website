@@ -13,7 +13,7 @@ like any other video.
 ## How to use it
 
 1. Open an HLG video: there is nothing to turn on.
-2. On an HDR display, leave **HDR output** on **Auto — HDR when the display supports it** in **Settings › Display & HDR**.
+2. On an HDR display, leave **HDR output** on **Auto — HDR if supported** in **Settings › Display & HDR**.
 3. On an SDR display, Kaveo fits the picture to it by itself.
 
 ## Good to know

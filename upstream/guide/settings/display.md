@@ -8,7 +8,7 @@ order: 100
 
 **Settings › Display & HDR** decides what your screen is sent and how HDR is fitted to it.
 
-![Settings, Display & HDR selected in the rail with its HDR output, Tone mapping and Format & refresh sub-items. Beside it the Output group — HDR output on Auto, Use HDR on SDR content off, Display peak on Auto with a note that both apply live, then Disc subtitle brightness in HDR on As on the disc — and Signal & calibration with Mastering peak, Mastering black and Calibration LUT. The three tabs and the Per-display settings group are above the picture.](../images/settings/display.webp)
+![Settings, Display & HDR selected in the rail with its HDR output, Tone mapping and Format & refresh sub-items. Beside it the Output group — HDR output on Auto — HDR if supported, Use HDR on SDR content off, Display peak on Auto with a note that both apply live, then Disc subtitle brightness in HDR on As on the disc — and Signal & calibration with Mastering peak, Mastering black and Calibration LUT. The three tabs and the Per-display settings group are above the picture.](../images/settings/display.webp)
 
 ## How to use it
 
@@ -31,6 +31,9 @@ order: 100
 
 ## Good to know
 
+- **SDR tone-map target** sets the screen brightness Kaveo assumes when converting HDR to SDR.
+  Leave it on **Auto** unless you know the screen’s peak in SDR. Entering its higher HDR peak
+  can darken midtones.
 - A screen with no profile uses **Global (displays without a profile)**; a saved one follows the
   player to its screen, and an unidentified screen gets none.
 - **Disc subtitle brightness in HDR** is for disc subtitles.
