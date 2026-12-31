@@ -6,8 +6,7 @@ order: 30
 
 ## What it is for
 
-Kaveo files finished downloads using your [templates](naming-templates.md). Import folders
-stay outside your library.
+Kaveo files completed downloads from outside your library using [templates](naming-templates.md).
 
 ![The Import folders group in Settings: the Downloads card with Import…, the Move and By content type combos and an unticked Auto, and Add import folder… below it](../images/organizing/download-folders-settings.webp)
 
@@ -24,12 +23,12 @@ stay outside your library.
 
 ![The import window: one file under Need you and two under Ready to import, each with a still, its size, its date and where it will be filed, the Goes to bar below them, and Later and Import 2 at the foot](../images/organizing/download-folders-preview.webp)
 
-1. Click **Import…** for a fresh preview, even with **Auto** on. If Kaveo asks, pick the library
-   folder for each kind, then click **Preview**.
+1. Click **Import…** even with **Auto** on. If prompted, choose destinations and click **Preview**.
 2. [Resolve](fix-an-import.md) files under *Need you*, then click **Import**.
 
 ## Good to know
 
+- **Select all** and **Copy all errors** include errors outside the visible list.
 - Keep the private folder separate. Kaveo skips private subtitles and disc folders containing it.
 - **Hardlink (keep original)** keeps torrents seeding. It skips destinations on other drives.
 - **Auto** collects [conflicts](fix-an-import.md) across folders. It reports missing naming fields

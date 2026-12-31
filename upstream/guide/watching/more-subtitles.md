@@ -23,8 +23,8 @@ or the original language above a translation.
 
 ## Good to know
 
-- When you switch tracks during playback, the next line may be the first one you see.
-
+- When you switch tracks, Kaveo can show a line already in progress. For picture subtitles
+  or text it no longer has, you may need to wait for the next line.
 - Kaveo remembers your second and third subtitle for that film or series, and finds the same track
   again in the next episode by its language and name. If an episode has no such track, it says so.
 - **Z** and **X** move only the first subtitle.

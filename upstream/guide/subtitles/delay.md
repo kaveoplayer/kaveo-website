@@ -29,5 +29,6 @@ Shift all lines together. Pause a seekable video to check a change on the same f
 - Each subtitle keeps its own timing. An episode’s own delay takes priority over the series default.
 - To write an embedded track, choose **Tools** › **Extract from this file** first.
   The extracted file includes the delay, so the control returns to zero.
-- Jumping through the video respects each subtitle file's delay. If a large negative offset leaves gaps on an embedded track, extract it first.
+- On Linux, Kaveo can read SubRip subtitles up to 10 seconds ahead in local MKV files.
+  If lines disappear, extract the track first.
 - A private title does not remember its delay.
