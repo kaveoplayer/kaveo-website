@@ -22,6 +22,7 @@ trailers, a film you keep but do not want listed. Kaveo can leave them out of ev
 
 ## Good to know
 
+- On SMB shares, scans skip symbolic links to folders and media files. Linked posters and metadata files can still describe a title.
 - Nothing on disk changes, and a file left out still plays when you open it directly.
 - A folder holding a file named *.ignore* or *.nomedia* is left out too — the marker Jellyfin, Emby
   and Kodi read, so one file works for all of them.

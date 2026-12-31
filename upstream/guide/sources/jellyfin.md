@@ -6,7 +6,7 @@ order: 20
 
 ## What it is for
 
-Play films, series and [music](../watching/listen-to-music.md) from [Jellyfin](https://jellyfin.org/). Offline progress syncs after reconnecting.
+Stream [music](../watching/listen-to-music.md) and video. Offline progress syncs on reconnect.
 
 ![A connected server on the Sources page: Demo Server with the JELLYFIN badge, a green dot beside its address, chips counting its titles and libraries, and Edit, Reconnect and Remove](../images/sources/jellyfin-connected-card.webp)
 
@@ -45,8 +45,8 @@ Play films, series and [music](../watching/listen-to-music.md) from [Jellyfin](h
 ## Good to know
 
 - Prefer HTTPS. Kaveo warns when signing in over HTTP outside this computer.
-- In **Sources**, choose **Remove** (trash icon).
+- Choose **Sources** › **Remove**.
   Removing a server or switching accounts offers to delete local copies.
   **Cancel** keeps them hidden from other accounts.
   For later removal, open **Settings › Library › Network cache** and choose **Review downloads from removed Jellyfin accounts**.
-- Without a password store, use **Reconnect** after restarting.
+- If saving fails, unlock your password store and retry. Without one, use **Reconnect** after restarting.

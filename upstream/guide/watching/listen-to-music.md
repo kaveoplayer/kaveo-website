@@ -6,7 +6,7 @@ order: 34
 
 ## What it is for
 
-Play the music in your library, or any audio file on your computer, in the same player as your films.
+Play music from your library or open an audio file.
 
 ![The player on a track, on a background in the cover's colour: the album's cover in the middle, the title, the artist and the album under it, and the playback bar at the bottom](../images/watching/listen-to-music.webp)
 
@@ -25,10 +25,11 @@ Play the music in your library, or any audio file on your computer, in the same 
 - A song starts from the beginning; an audiobook resumes where it stopped.
 - **Play album** turns shuffle off, **Shuffle** on.
 - MP3, FLAC, AAC, ALAC, Ogg, Opus, WavPack, WAV, AIFF, Matroska audio, M4B and DSD files play.
-- Tracks of different kinds, such as a FLAC then an MP3, follow each other after a short pause.
+- On Linux, compatible local Ogg Vorbis files with several parts share one seek bar. Other files may show only one part's length.
+- Switching formats can briefly pause playback.
 - **Crossfade**, in **Settings › Audio**, fades one song into the next, except within an album
   unless you turn off **Not between songs of the same album**.
 - In *Recently listened to*, each album opens on your last track.
-- A check mark beside a track means you have played it.
+- A check mark means played.
 - Music on a [Jellyfin server](../sources/jellyfin.md) plays the same way, streamed.
 - To browse by artist, see [Artists](../library/artists.md).

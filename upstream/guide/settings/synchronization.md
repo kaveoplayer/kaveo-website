@@ -10,6 +10,8 @@ Share favorites, playback and **My list** with Jellyfin 10.10.x or 10.11.x. Film
 
 ## How to use it
 
+![Synchronization with Demo Server unchecked and Next disabled until you choose an account](../images/settings/synchronization.webp)
+
 1. Open **Settings**, then **Synchronization**, or **Sources**, then **Manage synchronization**. **Skip for now** leaves sharing unchanged.
 2. Select your account and **Jellyfin libraries**. Under **Kaveo folders**, select where you open the same titles locally or on your network. Files stay in place. Choose **Next**.
 3. Choose directions. **From now on** leaves existing differences alone.
