@@ -6,7 +6,7 @@ order: 35
 
 ## What it is for
 
-When every line of a subtitle is early or late, shift them all at once while the video plays.
+Shift all lines together during playback.
 
 ## How to use it
 
@@ -29,4 +29,5 @@ When every line of a subtitle is early or late, shift them all at once while the
   applied it to the series, and an episode you already adjusted keeps its own.
 - Writing needs a subtitle file, not a track inside the video: use **Tools** › **Extract from this file** first;
   the extracted file keeps the delay. Afterwards the delay reads zero, since the file carries it.
+- Jumping through the video respects each subtitle file's delay.
 - A private title does not remember its delay.

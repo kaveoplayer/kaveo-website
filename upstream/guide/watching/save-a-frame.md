@@ -6,9 +6,8 @@ order: 70
 
 ## What it is for
 
-Save the picture on screen as a photo, at the video's own size and without the controls or the
-subtitles. A frame of a video in a [personal category](../library/personal-videos.md) keeps the date
-it was filmed, and the place when the video recorded one.
+Save a full-size photo without controls or subtitles. Frames from [personal videos](../library/personal-videos.md)
+keep the filming date and any recorded location.
 
 ![The player's right-click menu over a paused video of your own, with its copies in the middle: Save frame, Copy frame, Copy file and Export a copy…, then Edit a copy… and Show in folder](../images/watching/save-a-frame-menu.webp)
 
@@ -22,10 +21,10 @@ it was filmed, and the place when the video recorded one.
 
 ## Good to know
 
-- A frame of a video in a personal category is saved beside the video — in its
-  [network folder](../sources/network-folders.md) too, when the video is there and the folder takes
-  new files; where it does not, **Save frame** is dimmed and says why. Any other video's frame goes
-  to a *Kaveo* folder in your Pictures folder, with no date.
+- Kaveo saves frames beside personal videos, including in writable
+  [network folders](../sources/network-folders.md). If the folder refuses new files,
+  **Save frame** is dimmed and explains why. Other frames go to *Pictures/Kaveo* without a filming date.
+- When paused, Kaveo uses the displayed frame's time when available. Otherwise it uses the playback position, which may select the next frame.
 - If the video reports an extreme pixel shape, Kaveo skips the frame to avoid stretching it.
 - Kaveo never replaces a picture: a second frame of the same second is numbered, as in *(2)*.
 - There is no **Save frame** for a disc image, a private title, a video playing from a server, or a trailer.

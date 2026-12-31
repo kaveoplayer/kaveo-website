@@ -28,6 +28,7 @@ Choose a track or subtitle file. Extract tracks for syncing, editing or translat
 
 ## Good to know
 
+- **Off** clears paused local subtitles. Live streams may need playback to resume.
 - Reading picture tracks requires OCR.
 - Copies, translations too, say what they hold: *Italian — Forced*, *English — SDH*.
 - A picked file is listed once; saved as a new copy, your file returns marked *original*.

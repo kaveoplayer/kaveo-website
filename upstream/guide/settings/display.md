@@ -40,9 +40,9 @@ order: 100
   system that describes no colours gets BT.2020. While an HDR film plays, a note under the row says
   which. **BT.2020** sends the picture unchanged: with "Wide Color Gamut" off, vivid shades merge
   and some colours change tint.
-- A forced **Output gamut** limits an HDR picture to those colours. For SDR it is for a screen
-  calibrated to that gamut; where your desktop manages colour itself it does not change SDR, and the
-  row says so. **P3 (D65)** is the P3 most screens use.
+- A forced **Output gamut** limits HDR colours. When paused, wait for the picture to refresh.
+  For SDR, match the screen calibration. The row tells you when desktop colour management
+  overrides this choice. Most P3 screens use **P3 (D65)**.
 - On KDE, **Match refresh to content** distinguishes 23.976 Hz from 24 Hz
   when your screen offers both at the current resolution.
 - On KDE, **Full brightness during playback** helps when a film looks dark because the desktop
