@@ -38,5 +38,5 @@ Kaveo files completed downloads from outside your library using [templates](nami
 - Kaveo explains unavailable folders. If your **Folder** leaves the category, **Auto** waits.
   **Import…** shows **Default**.
 - **Later** or **Esc** discards your choices without moving files. Click **Import…** to rescan unresolved files.
-- A file Kaveo cannot identify stays behind. Choose **Review…** or **Don't ask again**.
-  If busy, retry **Review…** after import finishes. Your manual **Move** or **Hardlink (keep original)** choice stays selected.
+- Files with unknown titles or missing season or episode numbers stay put. Choose **Review…** or **Don't ask again**.
+  If busy, retry **Review…** after import finishes. Your chosen action stays selected.
