@@ -25,6 +25,8 @@ twelve, six on a coloured background. The library and the player each have their
 
 ## Good to know
 
+- On Linux, with **File manager integration** enabled, the launcher icon follows the app theme and accent you save. The player theme and unsaved previews leave it unchanged.
+
 - A picture is copied into the theme. Kaveo dims a bright one until text stays readable.
 - The import preview shows how readable a theme is. If the name is taken, choose **Import as copy**
   or **Replace mine**. A curated theme is duplicated, then exported.

@@ -17,8 +17,9 @@ when the vault locks.
    fixed after setup.
 2. Set **Lock by itself** in minutes (15 by default, 0 for never). To stop playback on lock,
    enable **Also stop a hidden title that is playing**.
-3. Under **Network folders**, click **Choose folder…** beside a connection to select a writable
-   parent separate from your library folders. Reset the row to use the connection root.
+3. Under **Network folders**, type a writable folder such as */Archive* or click the folder icon.
+   Choose a folder separate from your library. Type */* or reset the row to use the connection root.
+   The *.kaveo-vault* suffix on the right is added automatically.
 4. Click **Save**. All categories on that connection share the destination.
 
 ## Good to know

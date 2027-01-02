@@ -6,8 +6,7 @@ order: 30
 
 ## What it is for
 
-The vault locks itself after a while so you do not have to remember, and its password can be changed
-without touching the films inside.
+Unlock private titles or change the password without moving any films.
 
 ![Settings › Vault with the vault unlocked: Lock by itself set to 15 minutes, the Also stop a hidden title that is playing switch, off, and Password and recovery key offering Change password… and New recovery key…, both ready to click.](../images/private/lock-settings.webp)
 
@@ -23,12 +22,13 @@ without touching the films inside.
 
 1. Click the padlock. If the folder check times out, reconnect the drive and click **Retry**.
    Enter your **Password** or choose **Use recovery key instead**.
-2. Click **Unlock**. Your private titles are back in the library.
+2. Click **Unlock**. **Cancel** keeps titles hidden, even if the check finishes later.
+   Wait for it to finish before trying again.
 
 ### Changing your password
 
 1. Unlock the vault, then open **Settings › Vault** ([Vault](../settings/vault.md)) and click
-   **Change password…** — it is greyed out while the vault is locked.
+   **Change password…**.
 2. Enter your current password (or your recovery key), the new password twice, then click
    **Change password**.
 

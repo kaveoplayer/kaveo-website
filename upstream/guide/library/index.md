@@ -24,12 +24,13 @@ Browse and organise titles from your folders and servers.
 - [Hiding adult content](adult-content.md) — out of sight.
 - [Grouping versions](group-versions.md) — combine or separate copies.
 - [Correcting a wrong match](correct-a-match.md) — fix a title.
-- [Properties](file-info.md) — a title and its file.
+- [Properties](properties.md) — a title and its file.
 - [Collections](collections.md) — group the films and series of one saga.
 - [Missing episodes](missing-episodes.md) — and what is coming.
 - [Metadata files](metadata-files.md) — the NFO files of other media tools.
 - [Your own photos and videos](personal-videos.md) — camera shots.
 - [Viewing photos](view-photos.md) — browse and zoom.
+- [Editing a photo](edit-photos.md)
 - [Enhancing photos](enhance-photos.md) — save larger copies.
 - [Installing photo models](photo-models.md) — local ONNX files.
 - [Slideshow](slideshow.md) — play a folder.

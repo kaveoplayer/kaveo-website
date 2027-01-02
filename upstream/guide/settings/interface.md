@@ -26,7 +26,8 @@ desktop's menus and media controls.
    [The library home](../library/home.md).
 7. Leave **System media controls** on for the media keys
    ([Media keys and the desktop](../watching/media-keys.md)). **File manager integration** puts Kaveo
-   in your right-click menus ([From your file manager](../file-manager.md)).
+   in the Open with menu. On Linux, the extra submenu requires a KDE file manager
+   ([From your file manager](../file-manager.md)).
 8. **Keep the screen on for music** stops the screen sleeping during songs.
 9. Turn off **Seek bar previews** for only the time and chapter.
 10. Set **Slideshow interval** per photo; see [Slideshow](../library/slideshow.md).

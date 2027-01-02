@@ -7,7 +7,7 @@ order: 75
 ## What it is for
 
 Trim, rotate or mute a video. Save a copy or choose to replace the original.
-Default edits preserve the original encoding.
+Default edits preserve the original encoding. For pictures, use the [photo editor](../library/edit-photos.md).
 
 ![The editor panel under a paused video: a start and an end marked on the playback bar, Set start and Set end with their times, the line saying where the copy really starts, and Save a copy](../images/watching/edit-a-copy-panel.webp)
 

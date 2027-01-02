@@ -8,14 +8,15 @@ order: 10
 
 One password protects local and [network titles](hide-a-network-title.md).
 
-![Set up your vault with a local path field, a network folder listed under its server name and a recovery key switch.](../images/private/set-up-dialog.webp)
+![Set up your vault with a local path field, a matching path field for each server and a recovery key switch.](../images/private/set-up-dialog.webp)
 
 ## How to use it
 
 1. Click the top bar padlock to open **Set up your vault**.
-2. Keep the suggested **Local vault folder**, type a full path or click the folder icon.
-3. Under **Network folders**, check the path below each server name. Click its folder icon
-   to choose a different parent. The default is the connection root. Skip this step if the server is offline.
+2. Under **Local vault folder**, type a full path or choose a parent folder. **Create vault**
+   creates *.kaveo-vault* inside it. Existing vaults keep their original location.
+3. For each server, type a folder such as */Archive* or click the folder icon. Keep */* for
+   the connection root. Both fields show the automatic *.kaveo-vault* suffix on the right.
 4. Fill in **Password** and **Confirm password**. Click either eye to show or hide that entry.
 5. Turn on **Generate a recovery key** and click **Create vault**. Save the key somewhere
    safe using **Copy** or write it down. Tick **I have written it down** and click **Done**.

@@ -31,12 +31,11 @@ Kaveo files completed downloads from outside your library using [templates](nami
 - **Select all** and **Copy all errors** include errors outside the visible list.
 - Keep the private folder separate. Kaveo skips private subtitles and disc folders containing it.
 - **Hardlink (keep original)** keeps torrents seeding. It skips destinations on other drives.
-- **Auto** collects [conflicts](fix-an-import.md) across folders. It reports missing naming fields
-  once per file each session. Unfinished downloads stay behind.
+- **Auto** collects [conflicts](fix-an-import.md) across folders. It counts files needing review without listing missing fields. Unfinished downloads stay behind.
 - A file copied to another drive or a share is deleted here once checked beside the folder's
   [mark](../sources/folder-mark.md).
 - Kaveo explains unavailable folders. If your **Folder** leaves the category, **Auto** waits.
   **Import…** shows **Default**.
 - **Later** or **Esc** discards your choices without moving files. Click **Import…** to rescan unresolved files.
-- Files with unknown titles or missing season or episode numbers stay put. Choose **Review…** or **Don't ask again**.
+- Unresolved files stay put. Choose **Review…** or **Don't ask again**.
   If busy, retry **Review…** after import finishes. Your chosen action stays selected.

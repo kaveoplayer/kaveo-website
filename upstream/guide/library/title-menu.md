@@ -6,8 +6,7 @@ order: 20
 
 ## What it is for
 
-Right-click a card for the everyday actions on a title — play, tag, or manage its file — without
-opening its page.
+Right-click a card to play, tag or manage a title.
 
 ![A card's right-click menu: Play, Details, list and tag actions, Versions, Correct match, Write metadata beside the file, Subtitles, file actions including Exclude from library, and Delete file from disk](../images/library/title-menu-menu.webp)
 
@@ -19,7 +18,7 @@ opening its page.
 3. Choose **Details** to open the title's own page.
 4. Choose **Add to My list**, **Add to favorites**, **Mark as watched**, **Mark as Anime**,
    **Mark as Adult** or **Add to saga…** to file or tag it.
-5. For a local file, choose **Properties…**, **Rename / normalize…**, **Open containing folder**,
+5. Open [Properties…](properties.md) for local or server copies. Local files also offer **Rename / normalize…**, **Open containing folder**,
    **Exclude from library…** or **Delete file from disk…**.
 
 ## Good to know

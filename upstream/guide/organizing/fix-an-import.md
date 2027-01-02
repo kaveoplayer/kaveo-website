@@ -6,13 +6,13 @@ order: 40
 
 ## What it is for
 
-Resolve *Need you* before importing.
+Assign or edit files under *Need you* to see missing details.
 
 ![Anime and Morevna selected for season 1](../images/organizing/fix-an-import-conflict.webp)
 
 ## How to use it
 
-Filter with **All formats** or **Search by filename** (case-insensitive, extensions included). **Regex** enables patterns. Selection and **Import** affect visible files only.
+Use **All formats** or **Search by filename** (case-insensitive, including extensions). **Regex** enables patterns. Selection and **Import** affect visible files only.
 
 1. **Shift**+click files or select a whole date.
 2. Under **Goes to**, choose a category or **Don't import**. For photos, choose a personal category with a local folder.
@@ -30,8 +30,8 @@ Filter with **All formats** or **Search by filename** (case-insensitive, extensi
 - **Rename** keeps both. Hover for the new name.
 - **Overwrite…** requires **Confirm overwrite**.
 
-Select **Apply to all**, then choose an action for this and all remaining comparisons, including identical and different files.
-**Confirm multiple overwrites** affects up to the number shown.
+**Apply to all** includes remaining comparisons, identical or different.
+**Confirm multiple overwrites** covers at most the number shown.
 
 **Auto** resumes after your last choice. **Cancel** stops Auto or returns to the manual list.
 Reassign skipped files to compare again.

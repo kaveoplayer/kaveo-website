@@ -21,5 +21,7 @@ invisible until the server looks for it. Kaveo can ask the server to look.
 ## Good to know
 
 - Only a Jellyfin administrator account can ask for a scan; any other account is told so.
-- The library updates by itself when the server finishes. **Reload** only asks the server again for
-  what it already lists.
+- The library updates by itself when the server finishes.
+- **Sources** › **Reload** fetches what each Jellyfin server already lists, rereads network
+  library folders and tests connections without a library folder. If asked, confirm the listed
+  connections only on a trusted network. **Cancel** skips those connections.

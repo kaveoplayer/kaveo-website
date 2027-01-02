@@ -6,15 +6,15 @@ order: 10
 
 ## What it is for
 
-Every settings page shares one Save and Revert bar, so you always know whether a change is only on
-screen or already kept.
+**Save** and **Revert** apply to every settings section, even after you switch pages.
+If the bar shows only **Not saved**, hover over it for the full message.
 
-![The bar across the bottom of the settings screen after one option was changed: it reads Unsaved changes — preview only, with Revert and Save live at the right-hand end.](../images/settings/saving-bar.webp)
+![The bar explains that Save and Revert apply to all sections. Both buttons are active on the right.](../images/settings/saving-bar.webp)
 
 ## How to use it
 
 1. Edit a setting to preview the picture, sound or language.
-2. Click **Save** to keep your changes. If Kaveo cannot write the settings file, check free space
+2. Click **Save** to keep all your changes. If Kaveo cannot write the settings file, check free space
    and permissions, then try again. Passwords are saved separately.
 3. Click **Revert** to undo unsaved changes across all pages.
 4. When you leave with unsaved changes, choose **Save**, **Discard** or **Stay**.
